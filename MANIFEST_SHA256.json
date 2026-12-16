@@ -3,10 +3,10 @@
   "repo_url": "https://github.com/raozeng/PharMOT-DDI",
   "packaged_at": "2026-12-17T02:53:43.956117+08:00",
   "counts": {
-    "code_files": 18,
+    "code_files": 20,
     "data_files": 8,
-    "protocol_files": 5,
-    "data_and_protocol_files": 13,
+    "protocol_files": 4,
+    "data_and_protocol_files": 12,
     "pharmot_pt": 20,
     "sota_pth": 181,
     "total_checkpoints": 201,
@@ -230,7 +230,6 @@
     "protocols/drugbank_one_cold_fold1_580cf773185734ac.npz": "ba6131a705ab003206ebca7a6cbb7aa5e6c3009fe17e953dd08ccee131808a37",
     "protocols/drugbank_two_cold_fold1_e0f1c4e7ca63b00c.npz": "b763b45d9cd98845f3761a2800450fe002d0e2c2233a985389cb66060e605076",
     "protocols/drugbank_warm_fold1_0ff3d3307873b93b.npz": "2e97741e9ca59e632001a9155301bfa28ad7550972db51543eb97551909e1fdf",
-    "protocols/drugbank_warm_fold2_fbd5f947b9264d21.npz": "f2d57132227d7dcee12944d54c4e8c71dc1233b233a7f78134f82cb383a1ac7a",
-    "protocols/twosides_warm_fold1_d32716ac6be52220.npz": "6b96b8cc5a41bd62d7f33a2239fa01e895e5e20e9728f3cc7329e77ff4fe26a1"
+    "protocols/drugbank_warm_fold2_fbd5f947b9264d21.npz": "f2d57132227d7dcee12944d54c4e8c71dc1233b233a7f78134f82cb383a1ac7a"
   }
 }

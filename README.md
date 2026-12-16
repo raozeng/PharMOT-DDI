@@ -49,14 +49,16 @@ All metrics below are five-fold mean $\pm$ std (%) from `results/locked_facts.js
 ```text
 PharMOT-DDI/
 ├── pharmot_ddi/                 # Core PharMOT-DDI model (dataset.py, model.py, train.py, test.py, run.py)
-├── ablation/                    # Controlled 9-variant DrugBank One-Cold ablation suite (F0-F4, M1-M4)
+├── ablation/                    # Controlled 9-variant DrugBank One-Cold ablation suite (CLI F0-F4 = paper C0-C4; M1-M4)
 ├── baselines/                   # 9 same-protocol SOTA baselines (prepare_data.py .. run_all.sh)
 ├── scripts/
-│   └── generate_all_figures.py  # Reproduces all publication figures and LaTeX tables from locked_facts.json
+│   ├── extract_interpretability_and_cases.py  # Reproduces Fold-1 regime-wide interpretability from saved checkpoints
+│   ├── extract_detailed_cases.py              # Reproduces Fold-1 BRICS Partial OT plans & baseline case probabilities
+│   └── generate_all_figures.py                # Reproduces all publication figures and LaTeX tables from locked_facts.json
 ├── data/
 │   ├── raw/                     # DrugBank, TWOSIDES Top-200, and single-drug ChEMBL/DrugCentral KBs (5 files)
 │   └── processed/               # Pre-processed full graph tensors (drugbank.pt, twosides.pt, dataset_manifest.json)
-├── protocols/                   # Deterministic 5-fold split & negative-sampling caches (5 .npz files)
+├── protocols/                   # Deterministic DrugBank split caches (4 .npz files; remaining folds regenerate deterministically)
 ├── checkpoints/
 │   ├── best.pth                 # Canonical best baseline checkpoint (3.02 MB)
 │   ├── pharmot_ddi/             # All 20 GPU-trained PharMOT-DDI fold checkpoints (.pt: 15 DrugBank + 5 TWOSIDES)
@@ -127,7 +129,7 @@ python3 pharmot_ddi/run.py cv --dataset twosides --batch-size 1024
 python3 pharmot_ddi/run.py queue
 ```
 
-### 3. Run Controlled Ablation Experiments (`F0`–`F4`, `M1`–`M4`)
+### 3. Run Controlled Ablation Experiments (CLI `F0`–`F4` = Paper `C0`–`C4`; `M1`–`M4`)
 
 ```bash
 # Inspect all 9 ablation variants
@@ -168,7 +170,7 @@ python3 scripts/generate_all_figures.py
 
 ## Integrity Verification
 
-All **20 PharMOT-DDI `.pt` checkpoints**, **181 SOTA baseline `.pth` checkpoints**, and **13 dataset and protocol files** are checksummed in [`MANIFEST_SHA256.json`](MANIFEST_SHA256.json).
+All **20 PharMOT-DDI `.pt` checkpoints**, **181 SOTA baseline `.pth` checkpoints**, and **12 dataset and protocol files** are checksummed in [`MANIFEST_SHA256.json`](MANIFEST_SHA256.json).
 
 ---
 

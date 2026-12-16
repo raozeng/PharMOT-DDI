@@ -303,7 +303,7 @@ def cross_validate(argv_list: list[str] | None = None) -> None:
             root = Path(a.output_dir).resolve() if a.output_dir else (RUNS_DIR / a.dataset / exp_name)
             resumed = (ctl.resume == 'auto')
             if not resumed and (root / 'cv_manifest.json').is_file() and json.loads((root / 'cv_manifest.json').read_text(encoding='utf-8')).get('complete'):
-                raise FileExistsError(f'{root} 已完成；如需重跑请换 --output-dir')
+                raise FileExistsError(f'{root} is already complete; pass a different --output-dir to re-run')
 
         root.mkdir(parents=True, exist_ok=True)
         sel = ['warm'] if tasks_scope == 'warm' else (['one_cold', 'two_cold'] if tasks_scope == 'cold' else (['one_cold', 'two_cold', 'warm'] if exec_order == 'cold_first' else ['warm', 'one_cold', 'two_cold']))
@@ -457,7 +457,7 @@ def run_queue() -> None:
 
     def _exec_db():
         if _done(db_dir):
-            print(f'[DrugBank CV] 已完成 ({db_dir})，跳过。', flush=True)
+            print(f'[DrugBank CV] Already completed ({db_dir}); skipping.', flush=True)
             return
         cmd = [sys.executable, '-B', '-u', launcher, 'cv', '--dataset', 'drugbank', '--tasks', 'all', '--order', q.order,
                '--batch-size', str(q.db_batch_size), '--epochs', str(q.epochs), '--patience', str(q.patience),
@@ -470,7 +470,7 @@ def run_queue() -> None:
 
     def _exec_ts():
         if _done(ts_dir):
-            print(f'[TWOSIDES CV] 已完成 ({ts_dir})，跳过。', flush=True)
+            print(f'[TWOSIDES CV] Already completed ({ts_dir}); skipping.', flush=True)
             return
         cmd = [sys.executable, '-B', '-u', launcher, 'cv', '--dataset', 'twosides',
                '--batch-size', str(q.ts_batch_size), '--epochs', str(q.epochs), '--patience', str(q.patience),

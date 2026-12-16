@@ -49,25 +49,25 @@ class AblationSpec:
 
 ABLATION_SPECS: Tuple[AblationSpec, ...] = (
     AblationSpec('F0', 'F0_base_2d_only', 'table1_features', 'Base-2D-Only',
-                 '纯净2D下界：仅保留168d/14d分子图与关系ID，关闭全部增强特征',
+                 'Base 2D molecular graph lower bound: retains 168d/14d graph and relation IDs only',
                  use_elec_3d=False, use_multiscale_fps=False, use_pkpd_oof=False,
                  use_kr_loo_nbr=False, use_rel_prior=False),
     AblationSpec('F1', 'F1_wo_elec_3d_proxy', 'table1_features', 'w/o Elec & 3D-Proxy',
-                 '去原子10d偏电荷/溶剂化/电拓扑态、键4d偶极差及20d全局理化描述符', use_elec_3d=False),
+                 'Removes 10d atomic electronic/solvation proxies, 4d bond features, and 20d global ADME descriptors', use_elec_3d=False),
     AblationSpec('F2', 'F2_wo_pkpd_oof_smiles_only', 'table1_features', 'w/o PK/PD & OOF Bridge (SMILES-Only)',
-                 '去193d单药药理潜空间、折内SVD与5折岭回归折外桥接及蒸馏（纯SMILES模型）', use_pkpd_oof=False),
+                 'Removes 193d single-drug mediators, seen-drug SVD, 5-fold ridge OOF bridge, distillation, and Expert 3 (SMILES-only)', use_pkpd_oof=False),
     AblationSpec('F3', 'F3_wo_5view_kr_loo_nbr', 'table1_features', 'w/o 5-View KR-LOO Nbr',
-                 '去61d结构—药理五视图留一核岭传播与纯药理已知伙伴原型邻域', use_kr_loo_nbr=False),
+                 'Removes 61d five-view KR-LOO/partner-prototype neighborhood channel and gate context inputs', use_kr_loo_nbr=False),
     AblationSpec('F4', 'F4_wo_spectral_rel_prior', 'table1_features', 'w/o Spectral Rel-Prior',
-                 '去32d训练折关系文本TF-IDF+有向度分布+共现光谱先验', use_rel_prior=False),
+                 'Removes 32d fold-specific spectral relation prior', use_rel_prior=False),
     AblationSpec('M1', 'M1_standard_gine_wo_gli', 'table2_mechanisms', 'Standard-GINE (w/o GLI)',
-                 '将3层双向门控全局—局部GLI-GINEConv替换为标准局部GINEConv', use_gli_gnn=False),
+                 'Replaces 3-layer bidirectional GLI-GINE encoder with standard local GINEConv', use_gli_gnn=False),
     AblationSpec('M2', 'M2_cross_attn_wo_dustbin_ot', 'table2_mechanisms', 'Cross-Attn (w/o Dustbin Partial-OT)',
-                 '将带垃圾桶拒配槽的BRICS部分最优传输替换为双向Softmax交叉注意力', ot_mode='cross_attn'),
+                 'Replaces BRICS dustbin partial optimal transport with bidirectional dense softmax cross-attention', ot_mode='cross_attn'),
     AblationSpec('M3', 'M3_concat_mlp_replace_pkpd', 'table2_mechanisms', 'Concat-MLP (replace PK/PD-Role)',
-                 '保留相同193d药理特征，将有向PK/对称PD角色交叉替换为等参数量拼接MLP', pkpd_mode='concat_mlp'),
+                 'Retains identical 193d mediator inputs while replacing directed PK/PD role-crossing with a concatenation MLP', pkpd_mode='concat_mlp'),
     AblationSpec('M4', 'M4_equal_sum_wo_gate_calib', 'table2_mechanisms', 'Equal-Sum (w/o Gate & Bank-Calib)',
-                 '去掉观测自适应门控、16槽异药零点校准与40/30/30端点遮蔽，改为等权相加', use_gate_and_calib=False),
+                 'Disables context-aware soft gating, 16-drug EMA calibration banks, and paired 40/30/30 endpoint masking (equal-weight sum)', use_gate_and_calib=False),
 )
 
 ABLATION_ORDER: Tuple[str, ...] = tuple(s.code for s in ABLATION_SPECS)
@@ -77,7 +77,7 @@ _SPEC_LOOKUP = {k: s for s in ABLATION_SPECS for k in (s.code.upper(), s.slug.up
 def get_ablation_spec(name: str) -> AblationSpec:
     key = str(name or '').strip().upper()
     if key not in _SPEC_LOOKUP:
-        raise ValueError(f'未知消融编号 "{name}"，可选: {", ".join(ABLATION_ORDER)}')
+        raise ValueError(f'Unknown ablation code "{name}"; expected one of: {", ".join(ABLATION_ORDER)}')
     return _SPEC_LOOKUP[key]
 
 

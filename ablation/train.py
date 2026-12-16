@@ -348,7 +348,7 @@ def run_train_epoch(model: RouteAModel, ema_model: RouteAModel, packed_graphs: P
 
 def parse_args(argv=None):
     p = argparse.ArgumentParser()
-    p.add_argument('--ablation', default='F0', help=f'消融编号 ({", ".join(ABLATION_ORDER)})')
+    p.add_argument('--ablation', default='F0', help=f'Ablation code ({", ".join(ABLATION_ORDER)})')
     p.add_argument('--data-dir', default=str(PROJECT_DIR / 'data' / 'raw'))
     p.add_argument('--data-path', default=None)
     p.add_argument('--fold', type=int, choices=range(1, 6), default=1)

@@ -172,7 +172,7 @@ def run_single_ablation_cv(argv_list: list[str] | None = None) -> dict:
 
     s_file = task_dir / 'cv_summary.json'
     if not resumed and s_file.is_file() and json.loads(s_file.read_text(encoding='utf-8')).get('complete'):
-        print(f'[SKIP] [{spec.code}] {spec.paper_name} 已完成五折。', flush=True)
+        print(f'[SKIP] [{spec.code}] {spec.paper_name} already completed 5 folds.', flush=True)
         return json.loads(s_file.read_text(encoding='utf-8'))
 
     cfg_dict = {**vars(a), 'ablation': spec.code, 'resume': None, 'output_dir': str(task_dir)}
@@ -226,7 +226,7 @@ def run_single_ablation_cv(argv_list: list[str] | None = None) -> dict:
 
         summary = _write_cv_summary(spec, task_dir, list(existing.values()))
         m = summary['metrics']
-        print(f"\n★ [{spec.code}] {spec.paper_name} 五折汇总 | Acc={m['accuracy']['mean']:.4f}±{(m['accuracy']['std'] or 0.0):.4f} | F1={m['f1']['mean']:.4f} | macroAP={m['macro_ap']['mean']:.4f} | macroAUC={m['macro_auc']['mean']:.4f}", flush=True)
+        print(f"\n[{spec.code}] {spec.paper_name} 5-Fold Summary | Acc={m['accuracy']['mean']:.4f}+/-{(m['accuracy']['std'] or 0.0):.4f} | F1={m['f1']['mean']:.4f} | macroAP={m['macro_ap']['mean']:.4f} | macroAUC={m['macro_auc']['mean']:.4f}", flush=True)
         return summary
     except BaseException:
         _terminate_children(procs)
@@ -318,7 +318,7 @@ def export_ablation_tables(argv_list: list[str] | None = None) -> None:
         sf = RUNS_DIR / sp.table_group / sp.slug / 'cv_summary.json'
         sd = json.loads(sf.read_text(encoding='utf-8')) if sf.is_file() else None
         (t1 if sp.table_group == 'table1_features' else t2).append(_row(sp.code, sp.paper_name, sp.zh_desc, sd))
-    full_r = _row('FULL', 'Full v10 (Lean Unified Model)', 'v10 完整精简模型（去 ChemBERTa 四尺度正交协同）', full_s, is_full=True)
+    full_r = _row('FULL', 'PharMOT-DDI (Full Model)', 'Full zero-pretraining PharMOT-DDI architecture', full_s, is_full=True)
     t1.append(full_r); t2.append(full_r)
 
     cols = ['code', 'variant', 'folds', 'acc', 'delta_acc', 'f1', 'macro_ap', 'micro_ap', 'macro_auc', 'zh_desc']
@@ -328,7 +328,7 @@ def export_ablation_tables(argv_list: list[str] | None = None) -> None:
             w.writeheader(); w.writerows(rows)
 
     def _md(title: str, rows: list[dict]) -> str:
-        ls = [f'## {title}', '', '| 编号 | 模型变体 | 折数 | Acc (%) | ΔAcc (%) | F1 (%) | macroAP (%) | microAP (%) | macroAUC (%) | 说明 |',
+        ls = [f'## {title}', '', '| Code | Variant | Folds | Acc (%) | dAcc (%) | F1 (%) | Macro-AP (%) | Micro-AP (%) | Macro-AUC (%) | Description |',
               '| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |']
         for r in rows:
             b = '**' if r['code'] == 'FULL' else ''
@@ -337,9 +337,9 @@ def export_ablation_tables(argv_list: list[str] | None = None) -> None:
         return '\n'.join(ls)
 
     md = '\n'.join([
-        '# DrugBank Task 2 (`one_cold`) 五折交叉验证消融实验汇总 (`v10` 精简架构)', '',
-        _md('表 1：特征与跨模态输入消融（固定其余模块不变）', t1),
-        _md('表 2：固定全部输入特征的核心机制替换消融', t2),
+        '# DrugBank One-Cold (S1) 5-Fold Cross-Validation Ablation Summary', '',
+        _md('Table 1: Input-Channel Ablations', t1),
+        _md('Table 2: Iso-Feature Mechanism Replacement Ablations', t2),
     ])
     md_path = RUNS_DIR / 'ablation_tables.md'
     md_path.write_text(md, encoding='utf-8')
@@ -349,7 +349,7 @@ def export_ablation_tables(argv_list: list[str] | None = None) -> None:
 def list_ablations() -> None:
     from train import RUNS_DIR
 
-    print('=== DrugBank Task2 (`one_cold`) v10 消融实验清单（共 9 组 × 5 折） ===')
+    print('=== DrugBank One-Cold (S1) Ablation Suite (9 variants x 5 folds) ===')
     for s in ABLATION_SPECS:
         sf = RUNS_DIR / s.table_group / s.slug / 'cv_summary.json'
         folds = json.loads(sf.read_text(encoding='utf-8')).get('folds', 0) if sf.is_file() else 0
