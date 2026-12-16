@@ -1,0 +1,711 @@
+{
+  "schema": "unipkpd_ddi_processed_v1",
+  "feature_schema": "v09_unified_pkpd_synergy_v1",
+  "framework_name": "PharMOT-DDI",
+  "mode": "full",
+  "generated_at": "2026-11-23T03:03:29.913553+08:00",
+  "split_seed": 42,
+  "val_fraction": 0.2,
+  "truncated": false,
+  "raw_files": {
+    "drugbank.tab": {
+      "file": "drugbank.tab",
+      "relative_path": "./data/raw/drugbank.tab",
+      "size_bytes": 44377118,
+      "size_mb": 42.321,
+      "sha256": "dc971b334052bee4a77e2c0b520bd7d015e6141f32edb9fdb9ebd56d37f1f86a"
+    },
+    "drugbank_knowledge_v1.npz": {
+      "file": "drugbank_knowledge_v1.npz",
+      "relative_path": "./data/raw/drugbank_knowledge_v1.npz",
+      "size_bytes": 2522386,
+      "size_mb": 2.406,
+      "sha256": "68af7c5b2f849960cc245edeeeee639e2296a32aae90da0e5cdfb97ad460a6a7",
+      "contains_ddi_pairs": false,
+      "num_drugs": 1706,
+      "chemberta_dim": 384,
+      "pharma_covered_drugs": 1562,
+      "pharma_vocab_size": 2661,
+      "pharma_nnz": 28681
+    },
+    "twosides_top200.csv": {
+      "file": "twosides_top200.csv",
+      "relative_path": "./data/raw/twosides_top200.csv",
+      "size_bytes": 341769504,
+      "size_mb": 325.937,
+      "sha256": "27b8c38c840e52e2a35e7edc345bfb7e184e710bdeb013ef277d74c6146a94ec"
+    },
+    "twosides_knowledge_v2.npz": {
+      "file": "twosides_knowledge_v2.npz",
+      "relative_path": "./data/raw/twosides_knowledge_v2.npz",
+      "size_bytes": 937884,
+      "size_mb": 0.894,
+      "sha256": "57cf0413c11b46a70a08099192964a03adcf2e1ad3d70bfc96e0f673fb408de2",
+      "contains_ddi_pairs": false,
+      "num_drugs": 645,
+      "chemberta_dim": 384,
+      "pharma_covered_drugs": 363,
+      "pharma_vocab_size": 996,
+      "pharma_nnz": 7401
+    },
+    "twosides_knowledge_v1.npz": {
+      "file": "twosides_knowledge_v1.npz",
+      "relative_path": "./data/raw/twosides_knowledge_v1.npz",
+      "size_bytes": 947418,
+      "size_mb": 0.904,
+      "sha256": "96dcfe6cb13fa74e38eb7d3461aee0cc0158bcf7755dc93c5918e04ed2bafde8",
+      "contains_ddi_pairs": false,
+      "num_drugs": 645,
+      "chemberta_dim": 384,
+      "pharma_covered_drugs": 307,
+      "pharma_vocab_size": 1011,
+      "pharma_nnz": 7323
+    }
+  },
+  "datasets": [
+    {
+      "dataset_name": "drugbank",
+      "file": "drugbank.pt",
+      "size_mb": 76.272,
+      "sha256": "54b06d16c64cb07712124272ee33e00a7d7b2be701b368e4b4e8ea1988d245b8",
+      "raw_file": "drugbank.tab",
+      "raw_sha256": "dc971b334052bee4a77e2c0b520bd7d015e6141f32edb9fdb9ebd56d37f1f86a",
+      "symmetric": false,
+      "num_drugs": 1706,
+      "num_relations": 86,
+      "num_positives": 191808,
+      "num_unordered_pairs": 191402,
+      "raw_rows": 191808,
+      "duplicate_rows_removed": 0,
+      "tensor_compounds": 1706,
+      "table1_compounds": 1706,
+      "tensor_proteins": 0,
+      "table1_proteins": 0,
+      "tensor_relations": 86,
+      "table1_relations": 86,
+      "tensor_interactions": 191808,
+      "table1_active": 191808,
+      "table1_inactive": 0,
+      "truncated": false,
+      "knowledge_bank": {
+        "file": "drugbank_knowledge_v1.npz",
+        "sha256": "68af7c5b2f849960cc245edeeeee639e2296a32aae90da0e5cdfb97ad460a6a7",
+        "contains_ddi_pairs": false,
+        "schema": "drugbank_single_drug_knowledge_v1",
+        "num_drugs": 1706,
+        "chemberta_dim": 384,
+        "pharma_covered_drugs": 1562,
+        "pharma_coverage_ratio": 0.915592,
+        "pharma_vocab_size": 2661,
+        "pharma_nnz": 28681,
+        "exact_id_order_match": true,
+        "sources": [
+          "DeepChem/ChemBERTa-77M-MTR (SMILES-only)",
+          "ChEMBL ATC & Drug Mechanisms (single-drug)",
+          "DrugCentral CYP/Transporter/Target Bioactivity & FDA PharmClass (single-drug)"
+        ]
+      },
+      "mol_stats": {
+        "total_drugs": 1706,
+        "valid_smiles": 1706,
+        "invalid_smiles": 0,
+        "valid_smiles_ratio": 1.0,
+        "total_atoms": 46757,
+        "total_directed_edges": 99506,
+        "mean_atoms_per_drug": 27.407,
+        "mean_motifs_per_drug": 5.663,
+        "max_motifs_per_drug": 109,
+        "node_dim": 178,
+        "edge_dim": 18,
+        "global_desc_dim": 20,
+        "fp_dim": 1024,
+        "view0_dim": 2048,
+        "view1_dim": 2215
+      },
+      "split_modes": [
+        "warm",
+        "one_cold",
+        "two_cold"
+      ],
+      "splits_summary": {
+        "warm": {
+          "fold_1": {
+            "fold": 1,
+            "folds": 5,
+            "unit": "unordered_pair",
+            "unit_counts": [
+              122497,
+              30624,
+              38281
+            ],
+            "positive_counts": [
+              122754,
+              30672,
+              38341
+            ],
+            "excluded_positives": 41,
+            "excluded_val_unseen_endpoint": 16,
+            "excluded_test_unseen_endpoint": 25,
+            "actual_training_drugs": 1671,
+            "validation_fraction_of_development": 0.2,
+            "active_relations_per_split": [
+              86,
+              83,
+              83
+            ]
+          },
+          "fold_2": {
+            "fold": 2,
+            "folds": 5,
+            "unit": "unordered_pair",
+            "unit_counts": [
+              122497,
+              30624,
+              38281
+            ],
+            "positive_counts": [
+              122764,
+              30666,
+              38338
+            ],
+            "excluded_positives": 40,
+            "excluded_val_unseen_endpoint": 23,
+            "excluded_test_unseen_endpoint": 17,
+            "actual_training_drugs": 1673,
+            "validation_fraction_of_development": 0.2,
+            "active_relations_per_split": [
+              86,
+              83,
+              85
+            ]
+          },
+          "fold_3": {
+            "fold": 3,
+            "folds": 5,
+            "unit": "unordered_pair",
+            "unit_counts": [
+              122498,
+              30624,
+              38280
+            ],
+            "positive_counts": [
+              122765,
+              30667,
+              38345
+            ],
+            "excluded_positives": 31,
+            "excluded_val_unseen_endpoint": 14,
+            "excluded_test_unseen_endpoint": 17,
+            "actual_training_drugs": 1678,
+            "validation_fraction_of_development": 0.2,
+            "active_relations_per_split": [
+              86,
+              86,
+              85
+            ]
+          },
+          "fold_4": {
+            "fold": 4,
+            "folds": 5,
+            "unit": "unordered_pair",
+            "unit_counts": [
+              122498,
+              30624,
+              38280
+            ],
+            "positive_counts": [
+              122757,
+              30687,
+              38330
+            ],
+            "excluded_positives": 34,
+            "excluded_val_unseen_endpoint": 16,
+            "excluded_test_unseen_endpoint": 18,
+            "actual_training_drugs": 1682,
+            "validation_fraction_of_development": 0.2,
+            "active_relations_per_split": [
+              86,
+              84,
+              83
+            ]
+          },
+          "fold_5": {
+            "fold": 5,
+            "folds": 5,
+            "unit": "unordered_pair",
+            "unit_counts": [
+              122498,
+              30624,
+              38280
+            ],
+            "positive_counts": [
+              122736,
+              30675,
+              38354
+            ],
+            "excluded_positives": 43,
+            "excluded_val_unseen_endpoint": 20,
+            "excluded_test_unseen_endpoint": 23,
+            "actual_training_drugs": 1672,
+            "validation_fraction_of_development": 0.2,
+            "active_relations_per_split": [
+              86,
+              83,
+              83
+            ]
+          }
+        },
+        "one_cold": {
+          "fold_1": {
+            "fold": 1,
+            "folds": 5,
+            "unit": "drug",
+            "unit_counts": [
+              1092,
+              272,
+              342
+            ],
+            "positive_counts": [
+              84267,
+              40999,
+              44664
+            ],
+            "excluded_positives": 21878,
+            "excluded_val_unseen_endpoint": 2,
+            "excluded_test_unseen_endpoint": 14,
+            "actual_training_drugs": 1077,
+            "validation_fraction_of_development": 0.2,
+            "active_relations_per_split": [
+              85,
+              84,
+              85
+            ]
+          },
+          "fold_2": {
+            "fold": 2,
+            "folds": 5,
+            "unit": "drug",
+            "unit_counts": [
+              1092,
+              273,
+              341
+            ],
+            "positive_counts": [
+              81712,
+              37329,
+              49740
+            ],
+            "excluded_positives": 23027,
+            "excluded_val_unseen_endpoint": 10,
+            "excluded_test_unseen_endpoint": 6,
+            "actual_training_drugs": 1081,
+            "validation_fraction_of_development": 0.2,
+            "active_relations_per_split": [
+              79,
+              76,
+              81
+            ]
+          },
+          "fold_3": {
+            "fold": 3,
+            "folds": 5,
+            "unit": "drug",
+            "unit_counts": [
+              1092,
+              273,
+              341
+            ],
+            "positive_counts": [
+              78879,
+              38438,
+              49664
+            ],
+            "excluded_positives": 24827,
+            "excluded_val_unseen_endpoint": 8,
+            "excluded_test_unseen_endpoint": 2,
+            "actual_training_drugs": 1083,
+            "validation_fraction_of_development": 0.2,
+            "active_relations_per_split": [
+              81,
+              79,
+              83
+            ]
+          },
+          "fold_4": {
+            "fold": 4,
+            "folds": 5,
+            "unit": "drug",
+            "unit_counts": [
+              1092,
+              273,
+              341
+            ],
+            "positive_counts": [
+              72082,
+              39713,
+              51415
+            ],
+            "excluded_positives": 28598,
+            "excluded_val_unseen_endpoint": 5,
+            "excluded_test_unseen_endpoint": 11,
+            "actual_training_drugs": 1080,
+            "validation_fraction_of_development": 0.2,
+            "active_relations_per_split": [
+              80,
+              79,
+              84
+            ]
+          },
+          "fold_5": {
+            "fold": 5,
+            "folds": 5,
+            "unit": "drug",
+            "unit_counts": [
+              1092,
+              273,
+              341
+            ],
+            "positive_counts": [
+              72082,
+              42746,
+              48125
+            ],
+            "excluded_positives": 28855,
+            "excluded_val_unseen_endpoint": 6,
+            "excluded_test_unseen_endpoint": 12,
+            "actual_training_drugs": 1076,
+            "validation_fraction_of_development": 0.2,
+            "active_relations_per_split": [
+              78,
+              83,
+              82
+            ]
+          }
+        },
+        "two_cold": {
+          "fold_1": {
+            "fold": 1,
+            "folds": 5,
+            "unit": "drug",
+            "unit_counts": [
+              1092,
+              272,
+              342
+            ],
+            "positive_counts": [
+              84267,
+              4928,
+              5967
+            ],
+            "excluded_positives": 96646,
+            "excluded_val_unseen_endpoint": 0,
+            "excluded_test_unseen_endpoint": 0,
+            "actual_training_drugs": 1077,
+            "validation_fraction_of_development": 0.2,
+            "active_relations_per_split": [
+              85,
+              51,
+              57
+            ]
+          },
+          "fold_2": {
+            "fold": 2,
+            "folds": 5,
+            "unit": "drug",
+            "unit_counts": [
+              1092,
+              273,
+              341
+            ],
+            "positive_counts": [
+              81712,
+              4232,
+              7425
+            ],
+            "excluded_positives": 98439,
+            "excluded_val_unseen_endpoint": 0,
+            "excluded_test_unseen_endpoint": 0,
+            "actual_training_drugs": 1081,
+            "validation_fraction_of_development": 0.2,
+            "active_relations_per_split": [
+              79,
+              51,
+              57
+            ]
+          },
+          "fold_3": {
+            "fold": 3,
+            "folds": 5,
+            "unit": "drug",
+            "unit_counts": [
+              1092,
+              273,
+              341
+            ],
+            "positive_counts": [
+              78879,
+              4748,
+              7846
+            ],
+            "excluded_positives": 100335,
+            "excluded_val_unseen_endpoint": 0,
+            "excluded_test_unseen_endpoint": 0,
+            "actual_training_drugs": 1083,
+            "validation_fraction_of_development": 0.2,
+            "active_relations_per_split": [
+              81,
+              49,
+              60
+            ]
+          },
+          "fold_4": {
+            "fold": 4,
+            "folds": 5,
+            "unit": "drug",
+            "unit_counts": [
+              1092,
+              273,
+              341
+            ],
+            "positive_counts": [
+              72082,
+              5454,
+              9097
+            ],
+            "excluded_positives": 105175,
+            "excluded_val_unseen_endpoint": 0,
+            "excluded_test_unseen_endpoint": 0,
+            "actual_training_drugs": 1080,
+            "validation_fraction_of_development": 0.2,
+            "active_relations_per_split": [
+              80,
+              51,
+              59
+            ]
+          },
+          "fold_5": {
+            "fold": 5,
+            "folds": 5,
+            "unit": "drug",
+            "unit_counts": [
+              1092,
+              273,
+              341
+            ],
+            "positive_counts": [
+              72082,
+              6263,
+              8144
+            ],
+            "excluded_positives": 105319,
+            "excluded_val_unseen_endpoint": 0,
+            "excluded_test_unseen_endpoint": 0,
+            "actual_training_drugs": 1076,
+            "validation_fraction_of_development": 0.2,
+            "active_relations_per_split": [
+              78,
+              56,
+              60
+            ]
+          }
+        }
+      }
+    },
+    {
+      "dataset_name": "twosides",
+      "file": "twosides.pt",
+      "size_mb": 101.253,
+      "sha256": "272a0c778fe18be0e33da0f3fa7dda646da8d6888c2652f633230bd017156a6f",
+      "raw_file": "twosides_top200.csv",
+      "raw_sha256": "27b8c38c840e52e2a35e7edc345bfb7e184e710bdeb013ef277d74c6146a94ec",
+      "symmetric": true,
+      "num_drugs": 645,
+      "num_relations": 200,
+      "num_positives": 2542931,
+      "num_unordered_pairs": 63426,
+      "raw_rows": 2542931,
+      "duplicate_rows_removed": 0,
+      "tensor_compounds": 645,
+      "table1_compounds": 645,
+      "tensor_proteins": 0,
+      "table1_proteins": 0,
+      "tensor_relations": 200,
+      "table1_relations": 200,
+      "tensor_interactions": 2542931,
+      "table1_active": 2542931,
+      "table1_inactive": 0,
+      "truncated": false,
+      "knowledge_bank": {
+        "file": "twosides_knowledge_v2.npz",
+        "sha256": "57cf0413c11b46a70a08099192964a03adcf2e1ad3d70bfc96e0f673fb408de2",
+        "contains_ddi_pairs": false,
+        "schema": "twosides_single_drug_knowledge_v2",
+        "num_drugs": 645,
+        "chemberta_dim": 384,
+        "pharma_covered_drugs": 363,
+        "pharma_coverage_ratio": 0.562791,
+        "pharma_vocab_size": 996,
+        "pharma_nnz": 7401,
+        "exact_id_order_match": true,
+        "sources": [
+          "DeepChem/ChemBERTa-77M-MTR (SMILES)",
+          "ChEMBL + DrugCentral via Neutralized InChIKey + PubChem CID + InChIKey-14 (single-drug)"
+        ]
+      },
+      "mol_stats": {
+        "total_drugs": 645,
+        "valid_smiles": 645,
+        "invalid_smiles": 0,
+        "valid_smiles_ratio": 1.0,
+        "total_atoms": 17036,
+        "total_directed_edges": 36268,
+        "mean_atoms_per_drug": 26.412,
+        "mean_motifs_per_drug": 5.231,
+        "max_motifs_per_drug": 42,
+        "node_dim": 178,
+        "edge_dim": 18,
+        "global_desc_dim": 20,
+        "fp_dim": 1024,
+        "view0_dim": 2048,
+        "view1_dim": 2215
+      },
+      "split_modes": [
+        "warm"
+      ],
+      "splits_summary": {
+        "warm": {
+          "fold_1": {
+            "fold": 1,
+            "folds": 5,
+            "unit": "unordered_pair",
+            "unit_counts": [
+              40592,
+              10148,
+              12686
+            ],
+            "positive_counts": [
+              1626941,
+              403570,
+              512326
+            ],
+            "excluded_positives": 94,
+            "excluded_val_unseen_endpoint": 69,
+            "excluded_test_unseen_endpoint": 25,
+            "actual_training_drugs": 641,
+            "validation_fraction_of_development": 0.2,
+            "active_relations_per_split": [
+              200,
+              200,
+              200
+            ],
+            "twosides_neg_mode": "pair_free"
+          },
+          "fold_2": {
+            "fold": 2,
+            "folds": 5,
+            "unit": "unordered_pair",
+            "unit_counts": [
+              40593,
+              10148,
+              12685
+            ],
+            "positive_counts": [
+              1624580,
+              405072,
+              513254
+            ],
+            "excluded_positives": 25,
+            "excluded_val_unseen_endpoint": 6,
+            "excluded_test_unseen_endpoint": 19,
+            "actual_training_drugs": 642,
+            "validation_fraction_of_development": 0.2,
+            "active_relations_per_split": [
+              200,
+              200,
+              200
+            ],
+            "twosides_neg_mode": "pair_free"
+          },
+          "fold_3": {
+            "fold": 3,
+            "folds": 5,
+            "unit": "unordered_pair",
+            "unit_counts": [
+              40593,
+              10148,
+              12685
+            ],
+            "positive_counts": [
+              1628727,
+              405916,
+              508198
+            ],
+            "excluded_positives": 90,
+            "excluded_val_unseen_endpoint": 44,
+            "excluded_test_unseen_endpoint": 46,
+            "actual_training_drugs": 641,
+            "validation_fraction_of_development": 0.2,
+            "active_relations_per_split": [
+              200,
+              200,
+              200
+            ],
+            "twosides_neg_mode": "pair_free"
+          },
+          "fold_4": {
+            "fold": 4,
+            "folds": 5,
+            "unit": "unordered_pair",
+            "unit_counts": [
+              40593,
+              10148,
+              12685
+            ],
+            "positive_counts": [
+              1628697,
+              410083,
+              503986
+            ],
+            "excluded_positives": 165,
+            "excluded_val_unseen_endpoint": 16,
+            "excluded_test_unseen_endpoint": 149,
+            "actual_training_drugs": 641,
+            "validation_fraction_of_development": 0.2,
+            "active_relations_per_split": [
+              200,
+              200,
+              200
+            ],
+            "twosides_neg_mode": "pair_free"
+          },
+          "fold_5": {
+            "fold": 5,
+            "folds": 5,
+            "unit": "unordered_pair",
+            "unit_counts": [
+              40593,
+              10148,
+              12685
+            ],
+            "positive_counts": [
+              1630903,
+              407068,
+              504906
+            ],
+            "excluded_positives": 54,
+            "excluded_val_unseen_endpoint": 32,
+            "excluded_test_unseen_endpoint": 22,
+            "actual_training_drugs": 642,
+            "validation_fraction_of_development": 0.2,
+            "active_relations_per_split": [
+              200,
+              200,
+              200
+            ],
+            "twosides_neg_mode": "pair_free"
+          }
+        }
+      }
+    }
+  ]
+}
