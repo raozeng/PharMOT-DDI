@@ -1,0 +1,162 @@
+========================================================================
+[START] 2026-11-23 18:38:03 +0800 | scope=all | host=zeng-2 | CUDA_VISIBLE_DEVICES=all
+[CMD]   python3 -B -u run.py all --group all 
+========================================================================
+[RESUME-SKIP] Verified full processed datasets already present in data/processed (all processed .pt tensors and SHA-256 digests verified).
+
+==================== [1/9] BASELINE: SSI-DDI (Briefings in Bioinformatics 2021) ====================
+[SSI-DDI] SSI-DDI__drugbank__warm__fold1 | mode=full | device=cuda (amp=True) | params=888,666 | train=245508 val=61344 test=76682 | epochs=100 batch_size=256 | kb=smiles_only
+Epoch 001/100 | SSI-DDI__drugbank__warm__fold1 | lr=8.00e-04 | time=15.2s | tr_loss=0.6611 tr_acc=0.5922 | val_acc=0.6783 val_f1=0.7206 val_mAP=0.7763 val_mAUC=0.7767 | pat=0/12  [BEST]
+Epoch 002/100 | SSI-DDI__drugbank__warm__fold1 | lr=8.00e-04 | time=14.7s | tr_loss=0.5513 tr_acc=0.7130 | val_acc=0.7416 val_f1=0.7260 val_mAP=0.8663 val_mAUC=0.8645 | pat=0/12  [BEST]
+Epoch 003/100 | SSI-DDI__drugbank__warm__fold1 | lr=7.99e-04 | time=14.7s | tr_loss=0.4860 tr_acc=0.7625 | val_acc=0.8021 val_f1=0.8098 val_mAP=0.9159 val_mAUC=0.9179 | pat=0/12  [BEST]
+Epoch 004/100 | SSI-DDI__drugbank__warm__fold1 | lr=7.98e-04 | time=14.8s | tr_loss=0.4461 tr_acc=0.7896 | val_acc=0.8221 val_f1=0.8353 val_mAP=0.9282 val_mAUC=0.9342 | pat=0/12  [BEST]
+Epoch 005/100 | SSI-DDI__drugbank__warm__fold1 | lr=7.97e-04 | time=14.8s | tr_loss=0.4156 tr_acc=0.8095 | val_acc=0.8359 val_f1=0.8444 val_mAP=0.9419 val_mAUC=0.9458 | pat=0/12  [BEST]
+Epoch 006/100 | SSI-DDI__drugbank__warm__fold1 | lr=7.95e-04 | time=14.8s | tr_loss=0.3906 tr_acc=0.8252 | val_acc=0.8504 val_f1=0.8542 val_mAP=0.9529 val_mAUC=0.9566 | pat=0/12  [BEST]
+Epoch 007/100 | SSI-DDI__drugbank__warm__fold1 | lr=7.93e-04 | time=14.9s | tr_loss=0.3727 tr_acc=0.8344 | val_acc=0.8625 val_f1=0.8695 val_mAP=0.9568 val_mAUC=0.9594 | pat=0/12  [BEST]
+Epoch 008/100 | SSI-DDI__drugbank__warm__fold1 | lr=7.90e-04 | time=14.9s | tr_loss=0.3549 tr_acc=0.8443 | val_acc=0.8700 val_f1=0.8767 val_mAP=0.9643 val_mAUC=0.9673 | pat=0/12  [BEST]
+Epoch 009/100 | SSI-DDI__drugbank__warm__fold1 | lr=7.87e-04 | time=14.9s | tr_loss=0.3440 tr_acc=0.8518 | val_acc=0.8779 val_f1=0.8838 val_mAP=0.9688 val_mAUC=0.9705 | pat=0/12  [BEST]
+Epoch 010/100 | SSI-DDI__drugbank__warm__fold1 | lr=7.84e-04 | time=14.9s | tr_loss=0.3294 tr_acc=0.8597 | val_acc=0.8839 val_f1=0.8891 val_mAP=0.9692 val_mAUC=0.9705 | pat=0/12  [BEST]
+Epoch 011/100 | SSI-DDI__drugbank__warm__fold1 | lr=7.80e-04 | time=14.9s | tr_loss=0.3180 tr_acc=0.8656 | val_acc=0.8872 val_f1=0.8936 val_mAP=0.9735 val_mAUC=0.9735 | pat=0/12  [BEST]
+Epoch 012/100 | SSI-DDI__drugbank__warm__fold1 | lr=7.76e-04 | time=14.9s | tr_loss=0.3093 tr_acc=0.8702 | val_acc=0.8933 val_f1=0.8979 val_mAP=0.9773 val_mAUC=0.9781 | pat=0/12  [BEST]
+Epoch 013/100 | SSI-DDI__drugbank__warm__fold1 | lr=7.72e-04 | time=14.8s | tr_loss=0.3023 tr_acc=0.8740 | val_acc=0.8916 val_f1=0.8975 val_mAP=0.9764 val_mAUC=0.9757 | pat=1/12
+Epoch 014/100 | SSI-DDI__drugbank__warm__fold1 | lr=7.67e-04 | time=14.9s | tr_loss=0.2933 tr_acc=0.8778 | val_acc=0.9002 val_f1=0.9051 val_mAP=0.9796 val_mAUC=0.9796 | pat=0/12  [BEST]
+Epoch 015/100 | SSI-DDI__drugbank__warm__fold1 | lr=7.62e-04 | time=14.9s | tr_loss=0.2845 tr_acc=0.8818 | val_acc=0.8998 val_f1=0.9046 val_mAP=0.9793 val_mAUC=0.9785 | pat=1/12
+Epoch 016/100 | SSI-DDI__drugbank__warm__fold1 | lr=7.56e-04 | time=14.9s | tr_loss=0.2787 tr_acc=0.8856 | val_acc=0.9051 val_f1=0.9093 val_mAP=0.9782 val_mAUC=0.9776 | pat=0/12  [BEST]
+Epoch 017/100 | SSI-DDI__drugbank__warm__fold1 | lr=7.51e-04 | time=14.9s | tr_loss=0.2760 tr_acc=0.8873 | val_acc=0.9068 val_f1=0.9111 val_mAP=0.9814 val_mAUC=0.9822 | pat=0/12  [BEST]
+Epoch 018/100 | SSI-DDI__drugbank__warm__fold1 | lr=7.44e-04 | time=14.9s | tr_loss=0.2689 tr_acc=0.8905 | val_acc=0.9097 val_f1=0.9135 val_mAP=0.9832 val_mAUC=0.9831 | pat=0/12  [BEST]
+Epoch 019/100 | SSI-DDI__drugbank__warm__fold1 | lr=7.38e-04 | time=14.9s | tr_loss=0.2636 tr_acc=0.8933 | val_acc=0.9090 val_f1=0.9136 val_mAP=0.9835 val_mAUC=0.9841 | pat=1/12
+Epoch 020/100 | SSI-DDI__drugbank__warm__fold1 | lr=7.31e-04 | time=14.8s | tr_loss=0.2570 tr_acc=0.8966 | val_acc=0.9131 val_f1=0.9170 val_mAP=0.9854 val_mAUC=0.9853 | pat=0/12  [BEST]
+Epoch 021/100 | SSI-DDI__drugbank__warm__fold1 | lr=7.24e-04 | time=14.9s | tr_loss=0.2540 tr_acc=0.8976 | val_acc=0.9155 val_f1=0.9189 val_mAP=0.9844 val_mAUC=0.9832 | pat=0/12  [BEST]
+Epoch 022/100 | SSI-DDI__drugbank__warm__fold1 | lr=7.16e-04 | time=14.9s | tr_loss=0.2502 tr_acc=0.8991 | val_acc=0.9187 val_f1=0.9218 val_mAP=0.9872 val_mAUC=0.9874 | pat=0/12  [BEST]
+Epoch 023/100 | SSI-DDI__drugbank__warm__fold1 | lr=7.08e-04 | time=14.8s | tr_loss=0.2459 tr_acc=0.9017 | val_acc=0.9188 val_f1=0.9223 val_mAP=0.9873 val_mAUC=0.9870 | pat=0/12  [BEST]
+Epoch 024/100 | SSI-DDI__drugbank__warm__fold1 | lr=7.00e-04 | time=14.5s | tr_loss=0.2407 tr_acc=0.9039 | val_acc=0.9206 val_f1=0.9243 val_mAP=0.9863 val_mAUC=0.9857 | pat=0/12  [BEST]
+Epoch 025/100 | SSI-DDI__drugbank__warm__fold1 | lr=6.92e-04 | time=14.5s | tr_loss=0.2405 tr_acc=0.9041 | val_acc=0.9194 val_f1=0.9230 val_mAP=0.9871 val_mAUC=0.9860 | pat=1/12
+Epoch 026/100 | SSI-DDI__drugbank__warm__fold1 | lr=6.83e-04 | time=14.5s | tr_loss=0.2337 tr_acc=0.9068 | val_acc=0.9252 val_f1=0.9281 val_mAP=0.9879 val_mAUC=0.9886 | pat=0/12  [BEST]
+Epoch 027/100 | SSI-DDI__drugbank__warm__fold1 | lr=6.74e-04 | time=14.5s | tr_loss=0.2327 tr_acc=0.9073 | val_acc=0.9237 val_f1=0.9270 val_mAP=0.9871 val_mAUC=0.9859 | pat=1/12
+Epoch 028/100 | SSI-DDI__drugbank__warm__fold1 | lr=6.65e-04 | time=14.5s | tr_loss=0.2279 tr_acc=0.9104 | val_acc=0.9254 val_f1=0.9289 val_mAP=0.9849 val_mAUC=0.9839 | pat=0/12  [BEST]
+Epoch 029/100 | SSI-DDI__drugbank__warm__fold1 | lr=6.55e-04 | time=14.5s | tr_loss=0.2267 tr_acc=0.9107 | val_acc=0.9275 val_f1=0.9303 val_mAP=0.9874 val_mAUC=0.9860 | pat=0/12  [BEST]
+Epoch 030/100 | SSI-DDI__drugbank__warm__fold1 | lr=6.45e-04 | time=14.5s | tr_loss=0.2208 tr_acc=0.9132 | val_acc=0.9281 val_f1=0.9310 val_mAP=0.9863 val_mAUC=0.9852 | pat=0/12  [BEST]
+Epoch 031/100 | SSI-DDI__drugbank__warm__fold1 | lr=6.35e-04 | time=14.4s | tr_loss=0.2206 tr_acc=0.9137 | val_acc=0.9278 val_f1=0.9309 val_mAP=0.9862 val_mAUC=0.9848 | pat=1/12
+Epoch 032/100 | SSI-DDI__drugbank__warm__fold1 | lr=6.25e-04 | time=14.3s | tr_loss=0.2145 tr_acc=0.9162 | val_acc=0.9305 val_f1=0.9335 val_mAP=0.9886 val_mAUC=0.9886 | pat=0/12  [BEST]
+Epoch 033/100 | SSI-DDI__drugbank__warm__fold1 | lr=6.15e-04 | time=14.4s | tr_loss=0.2110 tr_acc=0.9179 | val_acc=0.9316 val_f1=0.9344 val_mAP=0.9892 val_mAUC=0.9885 | pat=0/12  [BEST]
+Epoch 034/100 | SSI-DDI__drugbank__warm__fold1 | lr=6.04e-04 | time=14.4s | tr_loss=0.2106 tr_acc=0.9183 | val_acc=0.9328 val_f1=0.9353 val_mAP=0.9891 val_mAUC=0.9888 | pat=0/12  [BEST]
+Epoch 035/100 | SSI-DDI__drugbank__warm__fold1 | lr=5.93e-04 | time=14.6s | tr_loss=0.2089 tr_acc=0.9188 | val_acc=0.9343 val_f1=0.9366 val_mAP=0.9896 val_mAUC=0.9895 | pat=0/12  [BEST]
+Epoch 036/100 | SSI-DDI__drugbank__warm__fold1 | lr=5.82e-04 | time=14.4s | tr_loss=0.2041 tr_acc=0.9204 | val_acc=0.9352 val_f1=0.9375 val_mAP=0.9900 val_mAUC=0.9893 | pat=0/12  [BEST]
+Epoch 037/100 | SSI-DDI__drugbank__warm__fold1 | lr=5.71e-04 | time=14.5s | tr_loss=0.2030 tr_acc=0.9211 | val_acc=0.9347 val_f1=0.9372 val_mAP=0.9898 val_mAUC=0.9893 | pat=1/12
+Epoch 038/100 | SSI-DDI__drugbank__warm__fold1 | lr=5.59e-04 | time=14.5s | tr_loss=0.2019 tr_acc=0.9215 | val_acc=0.9359 val_f1=0.9384 val_mAP=0.9906 val_mAUC=0.9898 | pat=0/12  [BEST]
+Epoch 039/100 | SSI-DDI__drugbank__warm__fold1 | lr=5.48e-04 | time=14.5s | tr_loss=0.1992 tr_acc=0.9229 | val_acc=0.9382 val_f1=0.9402 val_mAP=0.9905 val_mAUC=0.9898 | pat=0/12  [BEST]
+Epoch 040/100 | SSI-DDI__drugbank__warm__fold1 | lr=5.36e-04 | time=14.4s | tr_loss=0.1978 tr_acc=0.9234 | val_acc=0.9401 val_f1=0.9421 val_mAP=0.9904 val_mAUC=0.9888 | pat=0/12  [BEST]
+Epoch 041/100 | SSI-DDI__drugbank__warm__fold1 | lr=5.24e-04 | time=14.3s | tr_loss=0.1933 tr_acc=0.9253 | val_acc=0.9400 val_f1=0.9419 val_mAP=0.9907 val_mAUC=0.9900 | pat=1/12
+Epoch 042/100 | SSI-DDI__drugbank__warm__fold1 | lr=5.12e-04 | time=14.4s | tr_loss=0.1918 tr_acc=0.9263 | val_acc=0.9412 val_f1=0.9432 val_mAP=0.9913 val_mAUC=0.9906 | pat=0/12  [BEST]
+Epoch 043/100 | SSI-DDI__drugbank__warm__fold1 | lr=5.00e-04 | time=14.2s | tr_loss=0.1899 tr_acc=0.9270 | val_acc=0.9413 val_f1=0.9432 val_mAP=0.9907 val_mAUC=0.9901 | pat=0/12  [BEST]
+Epoch 044/100 | SSI-DDI__drugbank__warm__fold1 | lr=4.88e-04 | time=14.3s | tr_loss=0.1871 tr_acc=0.9283 | val_acc=0.9430 val_f1=0.9448 val_mAP=0.9914 val_mAUC=0.9904 | pat=0/12  [BEST]
+Epoch 045/100 | SSI-DDI__drugbank__warm__fold1 | lr=4.75e-04 | time=14.4s | tr_loss=0.1852 tr_acc=0.9296 | val_acc=0.9437 val_f1=0.9454 val_mAP=0.9911 val_mAUC=0.9905 | pat=0/12  [BEST]
+Epoch 046/100 | SSI-DDI__drugbank__warm__fold1 | lr=4.63e-04 | time=14.4s | tr_loss=0.1843 tr_acc=0.9291 | val_acc=0.9423 val_f1=0.9443 val_mAP=0.9917 val_mAUC=0.9908 | pat=1/12
+Epoch 047/100 | SSI-DDI__drugbank__warm__fold1 | lr=4.51e-04 | time=14.4s | tr_loss=0.1813 tr_acc=0.9307 | val_acc=0.9434 val_f1=0.9452 val_mAP=0.9917 val_mAUC=0.9909 | pat=2/12
+Epoch 048/100 | SSI-DDI__drugbank__warm__fold1 | lr=4.38e-04 | time=14.4s | tr_loss=0.1787 tr_acc=0.9319 | val_acc=0.9450 val_f1=0.9468 val_mAP=0.9923 val_mAUC=0.9914 | pat=0/12  [BEST]
+Epoch 049/100 | SSI-DDI__drugbank__warm__fold1 | lr=4.26e-04 | time=14.3s | tr_loss=0.1763 tr_acc=0.9330 | val_acc=0.9442 val_f1=0.9461 val_mAP=0.9924 val_mAUC=0.9914 | pat=1/12
+Epoch 050/100 | SSI-DDI__drugbank__warm__fold1 | lr=4.13e-04 | time=14.5s | tr_loss=0.1762 tr_acc=0.9331 | val_acc=0.9454 val_f1=0.9473 val_mAP=0.9918 val_mAUC=0.9909 | pat=0/12  [BEST]
+Epoch 051/100 | SSI-DDI__drugbank__warm__fold1 | lr=4.01e-04 | time=14.5s | tr_loss=0.1757 tr_acc=0.9331 | val_acc=0.9462 val_f1=0.9480 val_mAP=0.9924 val_mAUC=0.9913 | pat=0/12  [BEST]
+Epoch 052/100 | SSI-DDI__drugbank__warm__fold1 | lr=3.88e-04 | time=14.5s | tr_loss=0.1731 tr_acc=0.9347 | val_acc=0.9454 val_f1=0.9472 val_mAP=0.9925 val_mAUC=0.9915 | pat=1/12
+Epoch 053/100 | SSI-DDI__drugbank__warm__fold1 | lr=3.75e-04 | time=16.1s | tr_loss=0.1734 tr_acc=0.9346 | val_acc=0.9481 val_f1=0.9497 val_mAP=0.9922 val_mAUC=0.9912 | pat=0/12  [BEST]
+Epoch 054/100 | SSI-DDI__drugbank__warm__fold1 | lr=3.63e-04 | time=20.3s | tr_loss=0.1713 tr_acc=0.9353 | val_acc=0.9483 val_f1=0.9498 val_mAP=0.9926 val_mAUC=0.9916 | pat=0/12  [BEST]
+Epoch 055/100 | SSI-DDI__drugbank__warm__fold1 | lr=3.50e-04 | time=20.2s | tr_loss=0.1693 tr_acc=0.9360 | val_acc=0.9479 val_f1=0.9496 val_mAP=0.9936 val_mAUC=0.9928 | pat=1/12
+Epoch 056/100 | SSI-DDI__drugbank__warm__fold1 | lr=3.38e-04 | time=20.2s | tr_loss=0.1668 tr_acc=0.9375 | val_acc=0.9490 val_f1=0.9506 val_mAP=0.9936 val_mAUC=0.9930 | pat=0/12  [BEST]
+Epoch 057/100 | SSI-DDI__drugbank__warm__fold1 | lr=3.26e-04 | time=20.2s | tr_loss=0.1647 tr_acc=0.9381 | val_acc=0.9498 val_f1=0.9513 val_mAP=0.9937 val_mAUC=0.9929 | pat=0/12  [BEST]
+Epoch 058/100 | SSI-DDI__drugbank__warm__fold1 | lr=3.13e-04 | time=20.2s | tr_loss=0.1652 tr_acc=0.9379 | val_acc=0.9497 val_f1=0.9512 val_mAP=0.9941 val_mAUC=0.9932 | pat=1/12
+Epoch 059/100 | SSI-DDI__drugbank__warm__fold1 | lr=3.01e-04 | time=20.2s | tr_loss=0.1621 tr_acc=0.9386 | val_acc=0.9503 val_f1=0.9517 val_mAP=0.9942 val_mAUC=0.9933 | pat=0/12  [BEST]
+Epoch 060/100 | SSI-DDI__drugbank__warm__fold1 | lr=2.89e-04 | time=20.2s | tr_loss=0.1596 tr_acc=0.9399 | val_acc=0.9504 val_f1=0.9519 val_mAP=0.9940 val_mAUC=0.9933 | pat=0/12  [BEST]
+Epoch 061/100 | SSI-DDI__drugbank__warm__fold1 | lr=2.77e-04 | time=20.3s | tr_loss=0.1604 tr_acc=0.9400 | val_acc=0.9510 val_f1=0.9525 val_mAP=0.9942 val_mAUC=0.9933 | pat=0/12  [BEST]
+Epoch 062/100 | SSI-DDI__drugbank__warm__fold1 | lr=2.65e-04 | time=20.3s | tr_loss=0.1593 tr_acc=0.9404 | val_acc=0.9504 val_f1=0.9519 val_mAP=0.9938 val_mAUC=0.9931 | pat=1/12
+Epoch 063/100 | SSI-DDI__drugbank__warm__fold1 | lr=2.53e-04 | time=20.6s | tr_loss=0.1594 tr_acc=0.9407 | val_acc=0.9517 val_f1=0.9531 val_mAP=0.9941 val_mAUC=0.9932 | pat=0/12  [BEST]
+Epoch 064/100 | SSI-DDI__drugbank__warm__fold1 | lr=2.42e-04 | time=20.8s | tr_loss=0.1565 tr_acc=0.9414 | val_acc=0.9518 val_f1=0.9532 val_mAP=0.9943 val_mAUC=0.9934 | pat=0/12  [BEST]
+Epoch 065/100 | SSI-DDI__drugbank__warm__fold1 | lr=2.30e-04 | time=20.6s | tr_loss=0.1537 tr_acc=0.9427 | val_acc=0.9516 val_f1=0.9530 val_mAP=0.9944 val_mAUC=0.9936 | pat=1/12
+Epoch 066/100 | SSI-DDI__drugbank__warm__fold1 | lr=2.19e-04 | time=20.8s | tr_loss=0.1532 tr_acc=0.9430 | val_acc=0.9519 val_f1=0.9532 val_mAP=0.9945 val_mAUC=0.9936 | pat=0/12  [BEST]
+Epoch 067/100 | SSI-DDI__drugbank__warm__fold1 | lr=2.08e-04 | time=20.8s | tr_loss=0.1534 tr_acc=0.9426 | val_acc=0.9529 val_f1=0.9542 val_mAP=0.9940 val_mAUC=0.9930 | pat=0/12  [BEST]
+Epoch 068/100 | SSI-DDI__drugbank__warm__fold1 | lr=1.97e-04 | time=20.8s | tr_loss=0.1520 tr_acc=0.9439 | val_acc=0.9530 val_f1=0.9543 val_mAP=0.9944 val_mAUC=0.9936 | pat=0/12  [BEST]
+Epoch 069/100 | SSI-DDI__drugbank__warm__fold1 | lr=1.86e-04 | time=20.6s | tr_loss=0.1512 tr_acc=0.9439 | val_acc=0.9541 val_f1=0.9553 val_mAP=0.9948 val_mAUC=0.9938 | pat=0/12  [BEST]
+Epoch 070/100 | SSI-DDI__drugbank__warm__fold1 | lr=1.76e-04 | time=20.7s | tr_loss=0.1497 tr_acc=0.9440 | val_acc=0.9532 val_f1=0.9546 val_mAP=0.9948 val_mAUC=0.9938 | pat=1/12
+Epoch 071/100 | SSI-DDI__drugbank__warm__fold1 | lr=1.66e-04 | time=20.8s | tr_loss=0.1495 tr_acc=0.9452 | val_acc=0.9539 val_f1=0.9552 val_mAP=0.9946 val_mAUC=0.9937 | pat=2/12
+Epoch 072/100 | SSI-DDI__drugbank__warm__fold1 | lr=1.56e-04 | time=20.8s | tr_loss=0.1479 tr_acc=0.9451 | val_acc=0.9542 val_f1=0.9554 val_mAP=0.9946 val_mAUC=0.9936 | pat=0/12  [BEST]
+Epoch 073/100 | SSI-DDI__drugbank__warm__fold1 | lr=1.46e-04 | time=20.8s | tr_loss=0.1477 tr_acc=0.9451 | val_acc=0.9547 val_f1=0.9559 val_mAP=0.9947 val_mAUC=0.9937 | pat=0/12  [BEST]
+Epoch 074/100 | SSI-DDI__drugbank__warm__fold1 | lr=1.36e-04 | time=20.9s | tr_loss=0.1465 tr_acc=0.9457 | val_acc=0.9550 val_f1=0.9562 val_mAP=0.9949 val_mAUC=0.9940 | pat=0/12  [BEST]
+Epoch 075/100 | SSI-DDI__drugbank__warm__fold1 | lr=1.27e-04 | time=21.3s | tr_loss=0.1468 tr_acc=0.9459 | val_acc=0.9560 val_f1=0.9571 val_mAP=0.9949 val_mAUC=0.9940 | pat=0/12  [BEST]
+Epoch 076/100 | SSI-DDI__drugbank__warm__fold1 | lr=1.18e-04 | time=20.9s | tr_loss=0.1468 tr_acc=0.9456 | val_acc=0.9548 val_f1=0.9560 val_mAP=0.9951 val_mAUC=0.9941 | pat=1/12
+Epoch 077/100 | SSI-DDI__drugbank__warm__fold1 | lr=1.09e-04 | time=20.9s | tr_loss=0.1432 tr_acc=0.9473 | val_acc=0.9552 val_f1=0.9563 val_mAP=0.9947 val_mAUC=0.9938 | pat=2/12
+Epoch 078/100 | SSI-DDI__drugbank__warm__fold1 | lr=1.01e-04 | time=21.0s | tr_loss=0.1425 tr_acc=0.9474 | val_acc=0.9551 val_f1=0.9563 val_mAP=0.9948 val_mAUC=0.9939 | pat=3/12
+Epoch 079/100 | SSI-DDI__drugbank__warm__fold1 | lr=9.27e-05 | time=21.2s | tr_loss=0.1424 tr_acc=0.9476 | val_acc=0.9556 val_f1=0.9568 val_mAP=0.9951 val_mAUC=0.9941 | pat=4/12
+Epoch 080/100 | SSI-DDI__drugbank__warm__fold1 | lr=8.48e-05 | time=21.3s | tr_loss=0.1433 tr_acc=0.9472 | val_acc=0.9560 val_f1=0.9572 val_mAP=0.9952 val_mAUC=0.9943 | pat=5/12  [BEST]
+Epoch 081/100 | SSI-DDI__drugbank__warm__fold1 | lr=7.73e-05 | time=21.1s | tr_loss=0.1415 tr_acc=0.9479 | val_acc=0.9560 val_f1=0.9572 val_mAP=0.9953 val_mAUC=0.9943 | pat=0/12  [BEST]
+Epoch 082/100 | SSI-DDI__drugbank__warm__fold1 | lr=7.01e-05 | time=21.0s | tr_loss=0.1405 tr_acc=0.9484 | val_acc=0.9561 val_f1=0.9572 val_mAP=0.9952 val_mAUC=0.9942 | pat=0/12  [BEST]
+Epoch 083/100 | SSI-DDI__drugbank__warm__fold1 | lr=6.32e-05 | time=20.9s | tr_loss=0.1422 tr_acc=0.9470 | val_acc=0.9566 val_f1=0.9577 val_mAP=0.9951 val_mAUC=0.9941 | pat=0/12  [BEST]
+Epoch 084/100 | SSI-DDI__drugbank__warm__fold1 | lr=5.66e-05 | time=21.0s | tr_loss=0.1402 tr_acc=0.9487 | val_acc=0.9568 val_f1=0.9579 val_mAP=0.9951 val_mAUC=0.9941 | pat=0/12  [BEST]
+Epoch 085/100 | SSI-DDI__drugbank__warm__fold1 | lr=5.04e-05 | time=21.1s | tr_loss=0.1401 tr_acc=0.9485 | val_acc=0.9563 val_f1=0.9575 val_mAP=0.9948 val_mAUC=0.9938 | pat=1/12
+Epoch 086/100 | SSI-DDI__drugbank__warm__fold1 | lr=4.45e-05 | time=21.0s | tr_loss=0.1400 tr_acc=0.9487 | val_acc=0.9566 val_f1=0.9577 val_mAP=0.9949 val_mAUC=0.9939 | pat=2/12
+Epoch 087/100 | SSI-DDI__drugbank__warm__fold1 | lr=3.90e-05 | time=21.0s | tr_loss=0.1367 tr_acc=0.9496 | val_acc=0.9569 val_f1=0.9580 val_mAP=0.9952 val_mAUC=0.9942 | pat=0/12  [BEST]
+Epoch 088/100 | SSI-DDI__drugbank__warm__fold1 | lr=3.39e-05 | time=21.2s | tr_loss=0.1376 tr_acc=0.9495 | val_acc=0.9570 val_f1=0.9581 val_mAP=0.9948 val_mAUC=0.9938 | pat=0/12  [BEST]
+Epoch 089/100 | SSI-DDI__drugbank__warm__fold1 | lr=2.91e-05 | time=21.4s | tr_loss=0.1368 tr_acc=0.9503 | val_acc=0.9569 val_f1=0.9580 val_mAP=0.9952 val_mAUC=0.9943 | pat=1/12
+Epoch 090/100 | SSI-DDI__drugbank__warm__fold1 | lr=2.46e-05 | time=21.6s | tr_loss=0.1373 tr_acc=0.9495 | val_acc=0.9569 val_f1=0.9580 val_mAP=0.9949 val_mAUC=0.9939 | pat=2/12
+Epoch 091/100 | SSI-DDI__drugbank__warm__fold1 | lr=2.06e-05 | time=21.6s | tr_loss=0.1385 tr_acc=0.9489 | val_acc=0.9572 val_f1=0.9583 val_mAP=0.9952 val_mAUC=0.9943 | pat=0/12  [BEST]
+Epoch 092/100 | SSI-DDI__drugbank__warm__fold1 | lr=1.69e-05 | time=21.4s | tr_loss=0.1384 tr_acc=0.9489 | val_acc=0.9572 val_f1=0.9583 val_mAP=0.9952 val_mAUC=0.9942 | pat=0/12  [BEST]
+Epoch 093/100 | SSI-DDI__drugbank__warm__fold1 | lr=1.36e-05 | time=21.4s | tr_loss=0.1365 tr_acc=0.9499 | val_acc=0.9574 val_f1=0.9585 val_mAP=0.9952 val_mAUC=0.9942 | pat=0/12  [BEST]
+Epoch 094/100 | SSI-DDI__drugbank__warm__fold1 | lr=1.06e-05 | time=21.4s | tr_loss=0.1365 tr_acc=0.9500 | val_acc=0.9574 val_f1=0.9585 val_mAP=0.9952 val_mAUC=0.9943 | pat=0/12  [BEST]
+Epoch 095/100 | SSI-DDI__drugbank__warm__fold1 | lr=8.08e-06 | time=21.5s | tr_loss=0.1373 tr_acc=0.9500 | val_acc=0.9574 val_f1=0.9585 val_mAP=0.9952 val_mAUC=0.9943 | pat=1/12
+Epoch 096/100 | SSI-DDI__drugbank__warm__fold1 | lr=5.92e-06 | time=21.4s | tr_loss=0.1365 tr_acc=0.9499 | val_acc=0.9575 val_f1=0.9585 val_mAP=0.9952 val_mAUC=0.9943 | pat=0/12  [BEST]
+Epoch 097/100 | SSI-DDI__drugbank__warm__fold1 | lr=4.15e-06 | time=21.4s | tr_loss=0.1371 tr_acc=0.9496 | val_acc=0.9574 val_f1=0.9585 val_mAP=0.9952 val_mAUC=0.9943 | pat=1/12
+Epoch 098/100 | SSI-DDI__drugbank__warm__fold1 | lr=2.77e-06 | time=21.2s | tr_loss=0.1371 tr_acc=0.9500 | val_acc=0.9575 val_f1=0.9586 val_mAP=0.9952 val_mAUC=0.9943 | pat=0/12  [BEST]
+Epoch 099/100 | SSI-DDI__drugbank__warm__fold1 | lr=1.79e-06 | time=21.0s | tr_loss=0.1355 tr_acc=0.9504 | val_acc=0.9574 val_f1=0.9585 val_mAP=0.9952 val_mAUC=0.9943 | pat=1/12
+Epoch 100/100 | SSI-DDI__drugbank__warm__fold1 | lr=1.20e-06 | time=20.9s | tr_loss=0.1366 tr_acc=0.9497 | val_acc=0.9574 val_f1=0.9585 val_mAP=0.9952 val_mAUC=0.9943 | pat=2/12
+[DONE] SSI-DDI__drugbank__warm__fold1 | best_epoch=98 | best_val_acc=0.9575 | saved=checkpoints/best_SSI-DDI_drugbank_warm_fold1.pth (+ checkpoints/best.pth)
+
+[TEST COMPLETE] [SSI-DDI] drugbank/warm fold=1 | best_epoch=98 | samples=76682 | time=1.0s
+Stage           loss      acc       F1  macroAP  microAP macroAUC  patience
+Test          0.1238   0.9577   0.9587   0.9924   0.9892   0.9905        --
+[SSI-DDI] SSI-DDI__drugbank__warm__fold2 | mode=full | device=cuda (amp=True) | params=888,666 | train=245528 val=61332 test=76676 | epochs=100 batch_size=256 | kb=smiles_only
+Epoch 001/100 | SSI-DDI__drugbank__warm__fold2 | lr=8.00e-04 | time=20.3s | tr_loss=0.6656 tr_acc=0.5853 | val_acc=0.6563 val_f1=0.6592 val_mAP=0.7289 val_mAUC=0.7241 | pat=0/12  [BEST]
+Epoch 002/100 | SSI-DDI__drugbank__warm__fold2 | lr=8.00e-04 | time=20.2s | tr_loss=0.5597 tr_acc=0.7058 | val_acc=0.7537 val_f1=0.7669 val_mAP=0.8521 val_mAUC=0.8446 | pat=0/12  [BEST]
+Epoch 003/100 | SSI-DDI__drugbank__warm__fold2 | lr=7.99e-04 | time=20.5s | tr_loss=0.4935 tr_acc=0.7576 | val_acc=0.7923 val_f1=0.8038 val_mAP=0.8949 val_mAUC=0.8934 | pat=0/12  [BEST]
+Epoch 004/100 | SSI-DDI__drugbank__warm__fold2 | lr=7.98e-04 | time=20.5s | tr_loss=0.4525 tr_acc=0.7853 | val_acc=0.8180 val_f1=0.8292 val_mAP=0.9133 val_mAUC=0.9112 | pat=0/12  [BEST]
+Epoch 005/100 | SSI-DDI__drugbank__warm__fold2 | lr=7.97e-04 | time=20.5s | tr_loss=0.4236 tr_acc=0.8045 | val_acc=0.8366 val_f1=0.8427 val_mAP=0.9275 val_mAUC=0.9278 | pat=0/12  [BEST]
+Epoch 006/100 | SSI-DDI__drugbank__warm__fold2 | lr=7.95e-04 | time=20.5s | tr_loss=0.3991 tr_acc=0.8200 | val_acc=0.8473 val_f1=0.8571 val_mAP=0.9366 val_mAUC=0.9357 | pat=0/12  [BEST]
+Epoch 007/100 | SSI-DDI__drugbank__warm__fold2 | lr=7.93e-04 | time=20.4s | tr_loss=0.3798 tr_acc=0.8312 | val_acc=0.8593 val_f1=0.8639 val_mAP=0.9407 val_mAUC=0.9391 | pat=0/12  [BEST]
+Epoch 008/100 | SSI-DDI__drugbank__warm__fold2 | lr=7.90e-04 | time=20.6s | tr_loss=0.3608 tr_acc=0.8416 | val_acc=0.8646 val_f1=0.8735 val_mAP=0.9503 val_mAUC=0.9480 | pat=0/12  [BEST]
+Epoch 009/100 | SSI-DDI__drugbank__warm__fold2 | lr=7.87e-04 | time=20.5s | tr_loss=0.3474 tr_acc=0.8494 | val_acc=0.8749 val_f1=0.8801 val_mAP=0.9489 val_mAUC=0.9450 | pat=0/12  [BEST]
+Epoch 010/100 | SSI-DDI__drugbank__warm__fold2 | lr=7.84e-04 | time=20.2s | tr_loss=0.3368 tr_acc=0.8555 | val_acc=0.8808 val_f1=0.8872 val_mAP=0.9566 val_mAUC=0.9530 | pat=0/12  [BEST]
+Epoch 011/100 | SSI-DDI__drugbank__warm__fold2 | lr=7.80e-04 | time=20.8s | tr_loss=0.3246 tr_acc=0.8624 | val_acc=0.8871 val_f1=0.8928 val_mAP=0.9575 val_mAUC=0.9527 | pat=0/12  [BEST]
+Epoch 012/100 | SSI-DDI__drugbank__warm__fold2 | lr=7.76e-04 | time=20.6s | tr_loss=0.3141 tr_acc=0.8672 | val_acc=0.8916 val_f1=0.8963 val_mAP=0.9624 val_mAUC=0.9576 | pat=0/12  [BEST]
+Epoch 013/100 | SSI-DDI__drugbank__warm__fold2 | lr=7.72e-04 | time=20.7s | tr_loss=0.3051 tr_acc=0.8726 | val_acc=0.8986 val_f1=0.9029 val_mAP=0.9682 val_mAUC=0.9646 | pat=0/12  [BEST]
+Epoch 014/100 | SSI-DDI__drugbank__warm__fold2 | lr=7.67e-04 | time=20.6s | tr_loss=0.2967 tr_acc=0.8765 | val_acc=0.9018 val_f1=0.9052 val_mAP=0.9769 val_mAUC=0.9789 | pat=0/12  [BEST]
+Epoch 015/100 | SSI-DDI__drugbank__warm__fold2 | lr=7.62e-04 | time=20.5s | tr_loss=0.2909 tr_acc=0.8800 | val_acc=0.9045 val_f1=0.9091 val_mAP=0.9789 val_mAUC=0.9818 | pat=0/12  [BEST]
+Epoch 016/100 | SSI-DDI__drugbank__warm__fold2 | lr=7.56e-04 | time=20.9s | tr_loss=0.2851 tr_acc=0.8829 | val_acc=0.9047 val_f1=0.9094 val_mAP=0.9791 val_mAUC=0.9813 | pat=0/12  [BEST]
+Epoch 017/100 | SSI-DDI__drugbank__warm__fold2 | lr=7.51e-04 | time=25.8s | tr_loss=0.2775 tr_acc=0.8863 | val_acc=0.9057 val_f1=0.9106 val_mAP=0.9812 val_mAUC=0.9831 | pat=0/12  [BEST]
+Epoch 018/100 | SSI-DDI__drugbank__warm__fold2 | lr=7.44e-04 | time=21.0s | tr_loss=0.2721 tr_acc=0.8890 | val_acc=0.9108 val_f1=0.9150 val_mAP=0.9816 val_mAUC=0.9835 | pat=0/12  [BEST]
+Epoch 019/100 | SSI-DDI__drugbank__warm__fold2 | lr=7.38e-04 | time=20.8s | tr_loss=0.2669 tr_acc=0.8917 | val_acc=0.9143 val_f1=0.9179 val_mAP=0.9799 val_mAUC=0.9802 | pat=0/12  [BEST]
+Epoch 020/100 | SSI-DDI__drugbank__warm__fold2 | lr=7.31e-04 | time=20.7s | tr_loss=0.2637 tr_acc=0.8932 | val_acc=0.9157 val_f1=0.9196 val_mAP=0.9835 val_mAUC=0.9850 | pat=0/12  [BEST]
+Epoch 021/100 | SSI-DDI__drugbank__warm__fold2 | lr=7.24e-04 | time=20.8s | tr_loss=0.2553 tr_acc=0.8973 | val_acc=0.9187 val_f1=0.9218 val_mAP=0.9818 val_mAUC=0.9822 | pat=0/12  [BEST]
+Epoch 022/100 | SSI-DDI__drugbank__warm__fold2 | lr=7.16e-04 | time=20.7s | tr_loss=0.2514 tr_acc=0.8993 | val_acc=0.9208 val_f1=0.9241 val_mAP=0.9852 val_mAUC=0.9863 | pat=0/12  [BEST]
+Epoch 023/100 | SSI-DDI__drugbank__warm__fold2 | lr=7.08e-04 | time=20.8s | tr_loss=0.2460 tr_acc=0.9019 | val_acc=0.9221 val_f1=0.9254 val_mAP=0.9839 val_mAUC=0.9853 | pat=0/12  [BEST]
+Epoch 024/100 | SSI-DDI__drugbank__warm__fold2 | lr=7.00e-04 | time=21.0s | tr_loss=0.2444 tr_acc=0.9022 | val_acc=0.9236 val_f1=0.9266 val_mAP=0.9829 val_mAUC=0.9846 | pat=0/12  [BEST]
+Epoch 025/100 | SSI-DDI__drugbank__warm__fold2 | lr=6.92e-04 | time=20.9s | tr_loss=0.2395 tr_acc=0.9052 | val_acc=0.9249 val_f1=0.9277 val_mAP=0.9847 val_mAUC=0.9862 | pat=0/12  [BEST]
+Epoch 026/100 | SSI-DDI__drugbank__warm__fold2 | lr=6.83e-04 | time=20.8s | tr_loss=0.2360 tr_acc=0.9067 | val_acc=0.9256 val_f1=0.9284 val_mAP=0.9767 val_mAUC=0.9724 | pat=0/12  [BEST]
+Epoch 027/100 | SSI-DDI__drugbank__warm__fold2 | lr=6.74e-04 | time=20.4s | tr_loss=0.2327 tr_acc=0.9077 | val_acc=0.9272 val_f1=0.9299 val_mAP=0.9803 val_mAUC=0.9750 | pat=0/12  [BEST]
+Epoch 028/100 | SSI-DDI__drugbank__warm__fold2 | lr=6.65e-04 | time=20.8s | tr_loss=0.2295 tr_acc=0.9090 | val_acc=0.9287 val_f1=0.9316 val_mAP=0.9850 val_mAUC=0.9870 | pat=0/12  [BEST]
+Epoch 029/100 | SSI-DDI__drugbank__warm__fold2 | lr=6.55e-04 | time=21.0s | tr_loss=0.2247 tr_acc=0.9122 | val_acc=0.9305 val_f1=0.9329 val_mAP=0.9808 val_mAUC=0.9760 | pat=0/12  [BEST]
+Traceback (most recent call last):
+  File "/home/zeng/YjDDI-1-5/gpu_upload_package/run.py", line 429, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/zeng/YjDDI-1-5/gpu_upload_package/run.py", line 363, in main
+    run_benchmark_suite(
+  File "/home/zeng/YjDDI-1-5/gpu_upload_package/run.py", line 164, in run_benchmark_suite
+    _run_and_test_fold(
+  File "/home/zeng/YjDDI-1-5/gpu_upload_package/run.py", line 113, in _run_and_test_fold
+    records = {split: train_single(a)}
+                      ^^^^^^^^^^^^^^^
+  File "/home/zeng/YjDDI-1-5/gpu_upload_package/train.py", line 766, in train_single
+    train_ds.resample(epoch)
+  File "/home/zeng/YjDDI-1-5/gpu_upload_package/dataset.py", line 1305, in resample
+    self._generate(epoch)
+  File "/home/zeng/YjDDI-1-5/gpu_upload_package/dataset.py", line 1298, in _generate
+    samples[cursor] = (*triple, 0)
+    ~~~~~~~^^^^^^^^
+ValueError: setting an array element with a sequence. The requested array would exceed the maximum number of dimension of 0.

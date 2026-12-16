@@ -1,0 +1,285 @@
+{
+  "ablation_code": "M4",
+  "ablation_slug": "M4_equal_sum_wo_gate_calib",
+  "table_group": "table2_mechanisms",
+  "paper_name": "Equal-Sum (w/o Gate & Bank-Calib)",
+  "zh_desc": "去掉观测自适应门控、16槽异药零点校准与40/30/30端点遮蔽，改为等权相加",
+  "dataset": "drugbank",
+  "split": "one_cold",
+  "task": "task2_one_cold",
+  "folds": 5,
+  "complete": true,
+  "standard_deviation": "sample (ddof=1); fold variability, not a confidence interval",
+  "metrics": {
+    "loss": {
+      "mean": 1.1468212055420475,
+      "std": 0.09499770926856155
+    },
+    "accuracy": {
+      "mean": 0.6408287024273758,
+      "std": 0.009223275032698276
+    },
+    "f1": {
+      "mean": 0.4481697857213261,
+      "std": 0.021911481046524673
+    },
+    "macro_ap": {
+      "mean": 0.9120056631910599,
+      "std": 0.01421000532452231
+    },
+    "micro_ap": {
+      "mean": 0.8686478563682919,
+      "std": 0.012679472803225485
+    },
+    "macro_auc": {
+      "mean": 0.8951558865713511,
+      "std": 0.017689307647605856
+    },
+    "micro_auc": {
+      "mean": 0.8452757151560811,
+      "std": 0.016673543386168468
+    }
+  },
+  "val_metrics": {
+    "loss": {
+      "mean": 1.1697791292794142,
+      "std": 0.09675018270264063
+    },
+    "accuracy": {
+      "mean": 0.6372684629272787,
+      "std": 0.010909838008955331
+    },
+    "f1": {
+      "mean": 0.4394259382919577,
+      "std": 0.027457509468676925
+    },
+    "macro_ap": {
+      "mean": 0.9206531648948274,
+      "std": 0.002158747029527771
+    },
+    "micro_ap": {
+      "mean": 0.8632361816741704,
+      "std": 0.005418730527999514
+    },
+    "macro_auc": {
+      "mean": 0.903091355388268,
+      "std": 0.006594236480581827
+    },
+    "micro_auc": {
+      "mean": 0.8393838048008214,
+      "std": 0.013287808504188564
+    }
+  },
+  "fold_results": [
+    {
+      "loss": 1.099570531087784,
+      "accuracy": 0.6464826258284077,
+      "f1": 0.46157780771001344,
+      "macro_ap": 0.9203966303082451,
+      "micro_ap": 0.873400602818925,
+      "macro_auc": 0.9069485172091757,
+      "micro_auc": 0.8522677554590425,
+      "evaluated_relations": 85,
+      "samples": 89328,
+      "ablation_code": "M4",
+      "ablation_slug": "M4_equal_sum_wo_gate_calib",
+      "table_group": "table2_mechanisms",
+      "paper_name": "Equal-Sum (w/o Gate & Bank-Calib)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 1,
+      "seed": 42,
+      "best_epoch": 9,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 1.179336593987228,
+        "accuracy": 0.6252591526622601,
+        "f1": 0.40909965001346105,
+        "macro_ap": 0.9202088692691965,
+        "micro_ap": 0.8597885637666378,
+        "macro_auc": 0.9008043802043395,
+        "micro_auc": 0.8397287191643324,
+        "evaluated_relations": 84,
+        "samples": 81998
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table2_mechanisms/M4_equal_sum_wo_gate_calib/best_fold_1.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold1_580cf773185734ac.npz",
+      "seconds": 16.68258237838745,
+      "test_checkpoint_sha256": "d6358ec47e89100907a6d0bd64339dc95d345436c08f133bd8524d2b69d6efc5",
+      "test_protocol_sha256": "ba6131a705ab003206ebca7a6cbb7aa5e6c3009fe17e953dd08ccee131808a37"
+    },
+    {
+      "loss": 1.2176940281152318,
+      "accuracy": 0.6517893043827905,
+      "f1": 0.4748013827400085,
+      "macro_ap": 0.9050695133735089,
+      "micro_ap": 0.8703101657185063,
+      "macro_auc": 0.8866623224124726,
+      "micro_auc": 0.840466488870393,
+      "evaluated_relations": 81,
+      "samples": 99480,
+      "ablation_code": "M4",
+      "ablation_slug": "M4_equal_sum_wo_gate_calib",
+      "table_group": "table2_mechanisms",
+      "paper_name": "Equal-Sum (w/o Gate & Bank-Calib)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 2,
+      "seed": 43,
+      "best_epoch": 40,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 1.2736430093423254,
+        "accuracy": 0.6490931983176619,
+        "f1": 0.4689666355860056,
+        "macro_ap": 0.9210282213273654,
+        "micro_ap": 0.8584390165654104,
+        "macro_auc": 0.9043665658208546,
+        "micro_auc": 0.8264230037963622,
+        "evaluated_relations": 76,
+        "samples": 74658
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table2_mechanisms/M4_equal_sum_wo_gate_calib/best_fold_2.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold2_407b7acb190b54a0.npz",
+      "seconds": 17.396284341812134,
+      "test_checkpoint_sha256": "c5944755e3f193923441877890436f7d5382cbdef601162fba6ff3f481f6017c",
+      "test_protocol_sha256": "25971fa502e4a913999a9a40ad7413573384ab49754747adf0313270a7b16f7b"
+    },
+    {
+      "loss": 1.2769727894637888,
+      "accuracy": 0.6360945554123711,
+      "f1": 0.43757390925499473,
+      "macro_ap": 0.8983216288154819,
+      "micro_ap": 0.8516163885904952,
+      "macro_auc": 0.8777539633366495,
+      "micro_auc": 0.8212019763954237,
+      "evaluated_relations": 83,
+      "samples": 99328,
+      "ablation_code": "M4",
+      "ablation_slug": "M4_equal_sum_wo_gate_calib",
+      "table_group": "table2_mechanisms",
+      "paper_name": "Equal-Sum (w/o Gate & Bank-Calib)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 3,
+      "seed": 44,
+      "best_epoch": 23,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 1.2037941163152435,
+        "accuracy": 0.6484338415110047,
+        "f1": 0.4673958025421224,
+        "macro_ap": 0.9206683843819501,
+        "micro_ap": 0.8605557135002508,
+        "macro_auc": 0.8973160405885822,
+        "micro_auc": 0.8283004559891648,
+        "evaluated_relations": 79,
+        "samples": 76876
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table2_mechanisms/M4_equal_sum_wo_gate_calib/best_fold_3.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold3_ab4decca529dea80.npz",
+      "seconds": 17.406506538391113,
+      "test_checkpoint_sha256": "c478aa21b50b0c6421d550e63bb6e85e4d0972ea605d52a288297bae93d42d67",
+      "test_protocol_sha256": "75c3d12baaa57c558797a109f78a316a5d1c2326c2dfbf873cf95ec37a46b83d"
+    },
+    {
+      "loss": 1.0762612945171672,
+      "accuracy": 0.6417874161236993,
+      "f1": 0.44903148605190335,
+      "macro_ap": 0.9327344571305746,
+      "micro_ap": 0.8856029343568539,
+      "macro_auc": 0.920070229522757,
+      "micro_auc": 0.8667297388032272,
+      "evaluated_relations": 84,
+      "samples": 102830,
+      "ablation_code": "M4",
+      "ablation_slug": "M4_equal_sum_wo_gate_calib",
+      "table_group": "table2_mechanisms",
+      "paper_name": "Equal-Sum (w/o Gate & Bank-Calib)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 4,
+      "seed": 45,
+      "best_epoch": 13,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 1.1813181782827935,
+        "accuracy": 0.629894492987183,
+        "f1": 0.41985395697651473,
+        "macro_ap": 0.9176551955476913,
+        "micro_ap": 0.86589825077036,
+        "macro_auc": 0.8990453751370394,
+        "micro_auc": 0.8430329777409935,
+        "evaluated_relations": 79,
+        "samples": 79426
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table2_mechanisms/M4_equal_sum_wo_gate_calib/best_fold_4.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold4_5bb4e6a1154ab989.npz",
+      "seconds": 17.72716212272644,
+      "test_checkpoint_sha256": "7772999154de01468c50eb1b5cebacb7a39e0766e60b174c6eb29cb82f596084",
+      "test_protocol_sha256": "29f8f729133bb675ae47218f40b7fa167ab9258740788a88ced23b2357f96f3c"
+    },
+    {
+      "loss": 1.0636073845262652,
+      "accuracy": 0.6279896103896104,
+      "f1": 0.4178643428497106,
+      "macro_ap": 0.9035060863274887,
+      "micro_ap": 0.8623091903566791,
+      "macro_auc": 0.8843444003757013,
+      "micro_auc": 0.8457126162523191,
+      "evaluated_relations": 82,
+      "samples": 96250,
+      "ablation_code": "M4",
+      "ablation_slug": "M4_equal_sum_wo_gate_calib",
+      "table_group": "table2_mechanisms",
+      "paper_name": "Equal-Sum (w/o Gate & Bank-Calib)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 5,
+      "seed": 46,
+      "best_epoch": 7,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 1.0108037484694805,
+        "accuracy": 0.6336616291582838,
+        "f1": 0.4318136463416847,
+        "macro_ap": 0.9237051539479337,
+        "micro_ap": 0.8714993637681926,
+        "macro_auc": 0.9139244151905243,
+        "micro_auc": 0.8594338673132542,
+        "evaluated_relations": 83,
+        "samples": 85492
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table2_mechanisms/M4_equal_sum_wo_gate_calib/best_fold_5.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold5_4f0c09f909a3a2c9.npz",
+      "seconds": 17.00765824317932,
+      "test_checkpoint_sha256": "852a53cbbe7ea4dba46161942a5c735f06559862069013978471fbc8de29ea89",
+      "test_protocol_sha256": "9b85ff2e6927fc60ab76a7595a3d7479838e345a947586d1830389663aa91351"
+    }
+  ]
+}

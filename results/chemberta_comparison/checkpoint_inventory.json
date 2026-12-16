@@ -1,0 +1,85 @@
+{
+  "checkpoints": {
+    "drugbank/cv_all/task1_warm/best_fold_1.pt": {
+      "size_bytes": 66189425,
+      "sha256": "331500ef6fa2a40212c9056599302f9827c8c21bb04ffdcaae48d8b27aa05dd9"
+    },
+    "drugbank/cv_all/task1_warm/best_fold_2.pt": {
+      "size_bytes": 66189425,
+      "sha256": "8ec71ad2a25ad19f6ee152b19b3018f4df82ed1c4f948fe6fcdc1e843ee0ec2c"
+    },
+    "drugbank/cv_all/task1_warm/best_fold_3.pt": {
+      "size_bytes": 66189425,
+      "sha256": "9b18eea56184950fefaa4e9a120db18c3ac5b42b38e6c7a154bf191d1a31bfd7"
+    },
+    "drugbank/cv_all/task1_warm/best_fold_4.pt": {
+      "size_bytes": 66189425,
+      "sha256": "e88136cfa4600c68df72b3ede911761fb707cd3877084ce0070a28785e8a1914"
+    },
+    "drugbank/cv_all/task1_warm/best_fold_5.pt": {
+      "size_bytes": 66189425,
+      "sha256": "42841b76317ceda72f9eff81f16afdb838ccf03e6dc0116013b743615c8cba0b"
+    },
+    "drugbank/cv_all/task23_shared/best_task2_fold_1.pt": {
+      "size_bytes": 66189617,
+      "sha256": "889aa115dd7cad62d1873aacb87e6bb2fb4a4ad0dc0719c18fa760372d31407b"
+    },
+    "drugbank/cv_all/task23_shared/best_task2_fold_2.pt": {
+      "size_bytes": 66189617,
+      "sha256": "e41f8d3a2fbf3686255f2451881b3f1ca518d9590c91ed6499567f3dc377abc2"
+    },
+    "drugbank/cv_all/task23_shared/best_task2_fold_3.pt": {
+      "size_bytes": 66189617,
+      "sha256": "4b891d2032b11e8735d6289f6390b491aea22518480df7200639d749b1cab634"
+    },
+    "drugbank/cv_all/task23_shared/best_task2_fold_4.pt": {
+      "size_bytes": 66189617,
+      "sha256": "553b22cd29ceb1950ac38316918ca9287dc84706120ea20234dda60c4a62dbb0"
+    },
+    "drugbank/cv_all/task23_shared/best_task2_fold_5.pt": {
+      "size_bytes": 66189617,
+      "sha256": "24a33b371121a401022fa318a1177875d4e0c6721e392ed31bb3701730ef9fc4"
+    },
+    "drugbank/cv_all/task23_shared/best_task3_fold_1.pt": {
+      "size_bytes": 66189617,
+      "sha256": "e5494d3223231dbac0c804b0d363b0d3b0f7f276c933ed623cc37ed287422bc0"
+    },
+    "drugbank/cv_all/task23_shared/best_task3_fold_2.pt": {
+      "size_bytes": 66189617,
+      "sha256": "52f6143786eb8f003c68ac02ecd063c5e3ef174c14e7ec404d1899ca4d2b8187"
+    },
+    "drugbank/cv_all/task23_shared/best_task3_fold_3.pt": {
+      "size_bytes": 66189617,
+      "sha256": "9d3cdf5a0bce3301eeba96e4e8d660285aec15d979f8df1439863af8f855e4c6"
+    },
+    "drugbank/cv_all/task23_shared/best_task3_fold_4.pt": {
+      "size_bytes": 66189617,
+      "sha256": "9239e327b7c09b2de012c27e70cbeb82c22d38d1617fdcce86ca45ce0cd64b2b"
+    },
+    "drugbank/cv_all/task23_shared/best_task3_fold_5.pt": {
+      "size_bytes": 66189617,
+      "sha256": "2f3266a4e3c2e066ae92d277ca6bd4588f7c150e3ff9409c8657655ee4cbf4c6"
+    },
+    "twosides/cv_warm/task1_warm/best_fold_1.pt": {
+      "size_bytes": 66248241,
+      "sha256": "4e2d409e27f9c349c70d3945f90a73a80e8c277f43257c913d64085aaa47a205"
+    },
+    "twosides/cv_warm/task1_warm/best_fold_2.pt": {
+      "size_bytes": 66248241,
+      "sha256": "f0481ad326ab366127024bfba56c5399b25619fb41f3875210978895c0773f3a"
+    },
+    "twosides/cv_warm/task1_warm/best_fold_3.pt": {
+      "size_bytes": 66248241,
+      "sha256": "8dd5e1da9f9e6d3fc5ae1842afb2d6cbb502b3d806bb326925495be9e286110c"
+    },
+    "twosides/cv_warm/task1_warm/best_fold_4.pt": {
+      "size_bytes": 66248241,
+      "sha256": "68e1424b025ff3081209e9052564f37c0546aefc0e72e99001f2e21909b33815"
+    },
+    "twosides/cv_warm/task1_warm/best_fold_5.pt": {
+      "size_bytes": 66248241,
+      "sha256": "5c6c4f60c1bd62b4c6ffe4961743eb717f4a0da9e6abb66913b1e17393200332"
+    }
+  },
+  "count": 20
+}

@@ -1,0 +1,41 @@
+\begin{table}[H]
+\centering
+\caption{Same-protocol benchmark performance of nine cross-paradigm state-of-the-art DDI baselines across DrugBank (Warm-Start S0, One-Cold S1, Two-Cold S2) and TWOSIDES Top-200 (Warm Pair-Free) under unified 5-fold cross-validation (mean $\pm$ SD).}
+\label{tab:sota_baselines}
+\renewcommand{\arraystretch}{1.18}
+\setlength{\aboverulesep}{2.5pt}
+\setlength{\belowrulesep}{2.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccc@{\hspace{1.4em}}cccc}
+\toprule
+& \multicolumn{4}{c}{\textbf{DrugBank Warm-Start (S0)}} & \multicolumn{4}{c}{\textbf{TWOSIDES Top-200 (Warm Pair-Free)}} \\
+\cmidrule(lr){2-5} \cmidrule(lr){6-9}
+\textbf{Method} & \textbf{Accuracy} & \textbf{F1} & \textbf{Macro-AP} & \textbf{Macro-AUC} & \textbf{Accuracy} & \textbf{F1} & \textbf{Macro-AP} & \textbf{Macro-AUC} \\
+\midrule
+SSI-DDI~\citep{nyamabo2021ssiddi} & 0.9587 $\pm$ 0.0010 & 0.9597 $\pm$ 0.0010 & 0.9899 $\pm$ 0.0026 & 0.9878 $\pm$ 0.0040 & 0.9474 $\pm$ 0.0017 & 0.9451 $\pm$ 0.0018 & 0.9897 $\pm$ 0.0005 & 0.9868 $\pm$ 0.0006 \\
+GMPNN-CS~\citep{nyamabo2022gmpnn} & 0.9741 $\pm$ 0.0007 & 0.9743 $\pm$ 0.0007 & 0.9920 $\pm$ 0.0039 & 0.9892 $\pm$ 0.0063 & 0.9496 $\pm$ 0.0012 & 0.9471 $\pm$ 0.0014 & 0.9911 $\pm$ 0.0005 & 0.9881 $\pm$ 0.0006 \\
+SA-DDI~\citep{yang2022saddi} & 0.9705 $\pm$ 0.0013 & 0.9705 $\pm$ 0.0013 & 0.9902 $\pm$ 0.0026 & 0.9880 $\pm$ 0.0038 & 0.9467 $\pm$ 0.0020 & 0.9438 $\pm$ 0.0022 & 0.9878 $\pm$ 0.0009 & 0.9827 $\pm$ 0.0012 \\
+DSN-DDI~\citep{li2023dsnddi} & 0.9621 $\pm$ 0.0012 & 0.9629 $\pm$ 0.0011 & 0.9908 $\pm$ 0.0022 & 0.9895 $\pm$ 0.0031 & 0.9515 $\pm$ 0.0015 & 0.9491 $\pm$ 0.0017 & 0.9914 $\pm$ 0.0003 & 0.9883 $\pm$ 0.0004 \\
+MeTDDI~\citep{zhong2024metddi} & 0.9783 $\pm$ 0.0007 & 0.9784 $\pm$ 0.0007 & 0.9910 $\pm$ 0.0030 & 0.9898 $\pm$ 0.0032 & 0.9463 $\pm$ 0.0016 & 0.9434 $\pm$ 0.0018 & 0.9898 $\pm$ 0.0004 & 0.9857 $\pm$ 0.0005 \\
+MRCGNN~\citep{xiong2023mrcgnn} & 0.9826 $\pm$ 0.0006 & 0.9826 $\pm$ 0.0006 & 0.9922 $\pm$ 0.0018 & 0.9894 $\pm$ 0.0033 & 0.9470 $\pm$ 0.0011 & 0.9442 $\pm$ 0.0012 & 0.9877 $\pm$ 0.0007 & 0.9824 $\pm$ 0.0009 \\
+SumGNN~\citep{yu2021sumgnn} & 0.9788 $\pm$ 0.0006 & 0.9786 $\pm$ 0.0007 & 0.9904 $\pm$ 0.0021 & 0.9875 $\pm$ 0.0036 & 0.9468 $\pm$ 0.0013 & 0.9439 $\pm$ 0.0014 & 0.9854 $\pm$ 0.0007 & 0.9784 $\pm$ 0.0010 \\
+EmerGNN~\citep{zhang2023emergnn} & 0.9768 $\pm$ 0.0009 & 0.9769 $\pm$ 0.0009 & 0.9905 $\pm$ 0.0024 & 0.9888 $\pm$ 0.0026 & 0.9415 $\pm$ 0.0009 & 0.9382 $\pm$ 0.0014 & 0.9864 $\pm$ 0.0011 & 0.9810 $\pm$ 0.0012 \\
+TIGER~\citep{su2024tiger} & 0.9791 $\pm$ 0.0004 & 0.9789 $\pm$ 0.0005 & 0.9904 $\pm$ 0.0009 & 0.9882 $\pm$ 0.0014 & 0.9460 $\pm$ 0.0020 & 0.9430 $\pm$ 0.0022 & 0.9893 $\pm$ 0.0009 & 0.9846 $\pm$ 0.0011 \\
+\midrule\addlinespace[4pt]
+& \multicolumn{4}{c}{\textbf{DrugBank One-Cold (S1)}} & \multicolumn{4}{c}{\textbf{DrugBank Two-Cold (S2)}} \\
+\cmidrule(lr){2-5} \cmidrule(lr){6-9}
+\textbf{Method} & \textbf{Accuracy} & \textbf{F1} & \textbf{Macro-AP} & \textbf{Macro-AUC} & \textbf{Accuracy} & \textbf{F1} & \textbf{Macro-AP} & \textbf{Macro-AUC} \\
+\midrule
+SSI-DDI & 0.7332 $\pm$ 0.0105 & 0.6950 $\pm$ 0.0185 & 0.8539 $\pm$ 0.0123 & 0.8345 $\pm$ 0.0171 & 0.6432 $\pm$ 0.0075 & 0.5758 $\pm$ 0.0242 & 0.7678 $\pm$ 0.0358 & 0.7444 $\pm$ 0.0467 \\
+GMPNN-CS & 0.7185 $\pm$ 0.0118 & 0.6679 $\pm$ 0.0263 & 0.8508 $\pm$ 0.0138 & 0.8331 $\pm$ 0.0171 & 0.6232 $\pm$ 0.0180 & 0.5552 $\pm$ 0.0518 & 0.7332 $\pm$ 0.0370 & 0.7049 $\pm$ 0.0419 \\
+SA-DDI & 0.7395 $\pm$ 0.0109 & 0.6997 $\pm$ 0.0254 & 0.8764 $\pm$ 0.0159 & 0.8668 $\pm$ 0.0167 & 0.6413 $\pm$ 0.0162 & 0.5856 $\pm$ 0.0431 & 0.7602 $\pm$ 0.0362 & 0.7303 $\pm$ 0.0352 \\
+DSN-DDI & 0.7441 $\pm$ 0.0085 & 0.7115 $\pm$ 0.0152 & 0.8662 $\pm$ 0.0191 & 0.8545 $\pm$ 0.0270 & 0.6417 $\pm$ 0.0115 & 0.5607 $\pm$ 0.0380 & 0.7779 $\pm$ 0.0250 & 0.7585 $\pm$ 0.0325 \\
+MeTDDI & 0.7366 $\pm$ 0.0163 & 0.6958 $\pm$ 0.0294 & 0.8384 $\pm$ 0.0125 & 0.8216 $\pm$ 0.0163 & 0.6393 $\pm$ 0.0171 & 0.5721 $\pm$ 0.0493 & 0.7260 $\pm$ 0.0090 & 0.7026 $\pm$ 0.0094 \\
+MRCGNN & 0.5111 $\pm$ 0.0055 & 0.0745 $\pm$ 0.0387 & 0.6442 $\pm$ 0.0264 & 0.6445 $\pm$ 0.0338 & 0.5021 $\pm$ 0.0021 & 0.0565 $\pm$ 0.0282 & 0.5967 $\pm$ 0.0054 & 0.5458 $\pm$ 0.0199 \\
+SumGNN & 0.5079 $\pm$ 0.0011 & 0.0420 $\pm$ 0.0089 & 0.6797 $\pm$ 0.0212 & 0.6664 $\pm$ 0.0270 & 0.5140 $\pm$ 0.0059 & 0.1805 $\pm$ 0.0723 & 0.6075 $\pm$ 0.0164 & 0.5557 $\pm$ 0.0352 \\
+EmerGNN & 0.5571 $\pm$ 0.0046 & 0.2279 $\pm$ 0.0196 & 0.7802 $\pm$ 0.0447 & 0.7639 $\pm$ 0.0473 & 0.5062 $\pm$ 0.0034 & 0.0594 $\pm$ 0.0400 & 0.5953 $\pm$ 0.0234 & 0.5591 $\pm$ 0.0284 \\
+TIGER & 0.6086 $\pm$ 0.0202 & 0.3776 $\pm$ 0.0525 & 0.8225 $\pm$ 0.0177 & 0.8047 $\pm$ 0.0220 & 0.5298 $\pm$ 0.0111 & 0.2483 $\pm$ 0.1758 & 0.6713 $\pm$ 0.0432 & 0.6296 $\pm$ 0.0408 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

@@ -1,0 +1,285 @@
+{
+  "ablation_code": "F2",
+  "ablation_slug": "F2_wo_pkpd_oof_smiles_only",
+  "table_group": "table1_features",
+  "paper_name": "w/o PK/PD & OOF Bridge (SMILES-Only)",
+  "zh_desc": "去193d单药药理潜空间、折内SVD与5折岭回归折外桥接及蒸馏（纯SMILES模型）",
+  "dataset": "drugbank",
+  "split": "one_cold",
+  "task": "task2_one_cold",
+  "folds": 5,
+  "complete": true,
+  "standard_deviation": "sample (ddof=1); fold variability, not a confidence interval",
+  "metrics": {
+    "loss": {
+      "mean": 0.49215373411249763,
+      "std": 0.02325764315630953
+    },
+    "accuracy": {
+      "mean": 0.7751423077269842,
+      "std": 0.013350623218376125
+    },
+    "f1": {
+      "mean": 0.7619764775499542,
+      "std": 0.018558193079048216
+    },
+    "macro_ap": {
+      "mean": 0.8766664592203648,
+      "std": 0.012350790332542586
+    },
+    "micro_ap": {
+      "mean": 0.8599409820329171,
+      "std": 0.011010600877560051
+    },
+    "macro_auc": {
+      "mean": 0.8542088809841054,
+      "std": 0.01577208224235013
+    },
+    "micro_auc": {
+      "mean": 0.8440311049825662,
+      "std": 0.015793198461330583
+    }
+  },
+  "val_metrics": {
+    "loss": {
+      "mean": 0.5071009215142398,
+      "std": 0.02493135448059782
+    },
+    "accuracy": {
+      "mean": 0.7687823445401281,
+      "std": 0.010750919825020256
+    },
+    "f1": {
+      "mean": 0.755332960815535,
+      "std": 0.01778902062613148
+    },
+    "macro_ap": {
+      "mean": 0.8958042360484403,
+      "std": 0.009392989605292962
+    },
+    "micro_ap": {
+      "mean": 0.8535656179629143,
+      "std": 0.011436347641023118
+    },
+    "macro_auc": {
+      "mean": 0.8765672360931899,
+      "std": 0.014547390802541584
+    },
+    "micro_auc": {
+      "mean": 0.8364120626613036,
+      "std": 0.01440894156489606
+    }
+  },
+  "fold_results": [
+    {
+      "loss": 0.5025995218815736,
+      "accuracy": 0.7715050152247895,
+      "f1": 0.7521703760366202,
+      "macro_ap": 0.8823519204829421,
+      "micro_ap": 0.8541646547551385,
+      "macro_auc": 0.8615837385859242,
+      "micro_auc": 0.8380096272559713,
+      "evaluated_relations": 85,
+      "samples": 89328,
+      "ablation_code": "F2",
+      "ablation_slug": "F2_wo_pkpd_oof_smiles_only",
+      "table_group": "table1_features",
+      "paper_name": "w/o PK/PD & OOF Bridge (SMILES-Only)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 1,
+      "seed": 42,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.5470160220671829,
+        "accuracy": 0.7507866045513305,
+        "f1": 0.7245028648466465,
+        "macro_ap": 0.8822253254231638,
+        "micro_ap": 0.8345647328063461,
+        "macro_auc": 0.8545748244032622,
+        "micro_auc": 0.8126059044447106,
+        "evaluated_relations": 84,
+        "samples": 81998
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table1_features/F2_wo_pkpd_oof_smiles_only/best_fold_1.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold1_580cf773185734ac.npz",
+      "seconds": 15.92177128791809,
+      "test_checkpoint_sha256": "467869f94b5b2429638fe13b62921e2bcf7b7f659545f6cbe65d52571b426d5f",
+      "test_protocol_sha256": "9523eecef1de72c4b366d65d293ca044c71f4aaef88eb6a4f0ac3bf55a3d50b7"
+    },
+    {
+      "loss": 0.4735331774237264,
+      "accuracy": 0.7860675512665862,
+      "f1": 0.7781137268803303,
+      "macro_ap": 0.8622357006689337,
+      "micro_ap": 0.8681705285208565,
+      "macro_auc": 0.8374408347878808,
+      "micro_auc": 0.8569768071414056,
+      "evaluated_relations": 81,
+      "samples": 99480,
+      "ablation_code": "F2",
+      "ablation_slug": "F2_wo_pkpd_oof_smiles_only",
+      "table_group": "table1_features",
+      "paper_name": "w/o PK/PD & OOF Bridge (SMILES-Only)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 2,
+      "seed": 43,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.5092102538394795,
+        "accuracy": 0.7782153285649227,
+        "f1": 0.7638821549781821,
+        "macro_ap": 0.8998654837015052,
+        "micro_ap": 0.8588096384589488,
+        "macro_auc": 0.8866758099188504,
+        "micro_auc": 0.8363695525183736,
+        "evaluated_relations": 76,
+        "samples": 74658
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table1_features/F2_wo_pkpd_oof_smiles_only/best_fold_2.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold2_407b7acb190b54a0.npz",
+      "seconds": 16.558159351348877,
+      "test_checkpoint_sha256": "aba282c5fec18d5bd94470cb2f3797be706f853e38f702e4527194b2e9cddd2c",
+      "test_protocol_sha256": "25971fa502e4a913999a9a40ad7413573384ab49754747adf0313270a7b16f7b"
+    },
+    {
+      "loss": 0.523061991390801,
+      "accuracy": 0.7579031088917526,
+      "f1": 0.7393137839449293,
+      "macro_ap": 0.8683098576655164,
+      "micro_ap": 0.8459354539167263,
+      "macro_auc": 0.8483091327070235,
+      "micro_auc": 0.8238935491866165,
+      "evaluated_relations": 83,
+      "samples": 99328,
+      "ablation_code": "F2",
+      "ablation_slug": "F2_wo_pkpd_oof_smiles_only",
+      "table_group": "table1_features",
+      "paper_name": "w/o PK/PD & OOF Bridge (SMILES-Only)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 3,
+      "seed": 44,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.4836731138133973,
+        "accuracy": 0.7743509027524845,
+        "f1": 0.7613662938659843,
+        "macro_ap": 0.8930133238683248,
+        "micro_ap": 0.8631413348000467,
+        "macro_auc": 0.8710334381336456,
+        "micro_auc": 0.8488557045926103,
+        "evaluated_relations": 79,
+        "samples": 76876
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table1_features/F2_wo_pkpd_oof_smiles_only/best_fold_3.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold3_ab4decca529dea80.npz",
+      "seconds": 16.68540859222412,
+      "test_checkpoint_sha256": "5c2c48b22ca7c628e872406aba4dd19722df72cbc990cd4e98e696eaa5ecc9ef",
+      "test_protocol_sha256": "75c3d12baaa57c558797a109f78a316a5d1c2326c2dfbf873cf95ec37a46b83d"
+    },
+    {
+      "loss": 0.46506906811172927,
+      "accuracy": 0.7909267723427016,
+      "f1": 0.7838188418184195,
+      "macro_ap": 0.8939788743768728,
+      "micro_ap": 0.8734939994839204,
+      "macro_auc": 0.8777885604324075,
+      "micro_auc": 0.8629063047223272,
+      "evaluated_relations": 84,
+      "samples": 102830,
+      "ablation_code": "F2",
+      "ablation_slug": "F2_wo_pkpd_oof_smiles_only",
+      "table_group": "table1_features",
+      "paper_name": "w/o PK/PD & OOF Bridge (SMILES-Only)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 4,
+      "seed": 45,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.5069362227305797,
+        "accuracy": 0.7676327650895173,
+        "f1": 0.7573813592743526,
+        "macro_ap": 0.9078105645803062,
+        "micro_ap": 0.8515214941671694,
+        "macro_auc": 0.8915349253576987,
+        "micro_auc": 0.8374319551611153,
+        "evaluated_relations": 79,
+        "samples": 79426
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table1_features/F2_wo_pkpd_oof_smiles_only/best_fold_4.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold4_5bb4e6a1154ab989.npz",
+      "seconds": 16.749003410339355,
+      "test_checkpoint_sha256": "9d41c089afd618490901606676bdafe1689d9f3c0818b1036af50cc9fc65b8a2",
+      "test_protocol_sha256": "29f8f729133bb675ae47218f40b7fa167ab9258740788a88ced23b2357f96f3c"
+    },
+    {
+      "loss": 0.4965049117546577,
+      "accuracy": 0.7693090909090909,
+      "f1": 0.7564656590694716,
+      "macro_ap": 0.8764559429075588,
+      "micro_ap": 0.8579402734879438,
+      "macro_auc": 0.8459221384072911,
+      "micro_auc": 0.8383692366065104,
+      "evaluated_relations": 82,
+      "samples": 96250,
+      "ablation_code": "F2",
+      "ablation_slug": "F2_wo_pkpd_oof_smiles_only",
+      "table_group": "table1_features",
+      "paper_name": "w/o PK/PD & OOF Bridge (SMILES-Only)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 5,
+      "seed": 46,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.4886689951205596,
+        "accuracy": 0.7729261217423853,
+        "f1": 0.7695321311125094,
+        "macro_ap": 0.8961064826689014,
+        "micro_ap": 0.8597908895820604,
+        "macro_auc": 0.8790171826524922,
+        "micro_auc": 0.8467971965897082,
+        "evaluated_relations": 83,
+        "samples": 85492
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table1_features/F2_wo_pkpd_oof_smiles_only/best_fold_5.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold5_4f0c09f909a3a2c9.npz",
+      "seconds": 16.226392030715942,
+      "test_checkpoint_sha256": "dafafa54e04cbcf6647773a0f35b682644f059ee116f273b0fbd739480fb1489",
+      "test_protocol_sha256": "9b85ff2e6927fc60ab76a7595a3d7479838e345a947586d1830389663aa91351"
+    }
+  ]
+}

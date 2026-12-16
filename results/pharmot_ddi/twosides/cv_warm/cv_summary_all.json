@@ -1,0 +1,266 @@
+{
+  "dataset": "twosides",
+  "complete": true,
+  "tasks": {
+    "warm": {
+      "dataset": "twosides",
+      "split": "warm",
+      "task": "task1_warm",
+      "folds": 5,
+      "complete": true,
+      "standard_deviation": "sample (ddof=1); fold variability, not a confidence interval",
+      "metrics": {
+        "loss": {
+          "mean": 0.14503522109131214,
+          "std": 0.005600864345768397
+        },
+        "accuracy": {
+          "mean": 0.953546060536287,
+          "std": 0.0017323806311821566
+        },
+        "f1": {
+          "mean": 0.9513380063988276,
+          "std": 0.0019446964654751425
+        },
+        "macro_ap": {
+          "mean": 0.9922932100642055,
+          "std": 0.0005235998796562613
+        },
+        "micro_ap": {
+          "mean": 0.9913796718475946,
+          "std": 0.0004879774684349669
+        },
+        "macro_auc": {
+          "mean": 0.9890272713919246,
+          "std": 0.0005804796216679053
+        },
+        "micro_auc": {
+          "mean": 0.987711371335607,
+          "std": 0.0006565483219251696
+        }
+      },
+      "val_metrics": {
+        "loss": {
+          "mean": 0.14602016422977399,
+          "std": 0.005829992427851897
+        },
+        "accuracy": {
+          "mean": 0.953893047503436,
+          "std": 0.0010330510955718231
+        },
+        "f1": {
+          "mean": 0.9517200518853894,
+          "std": 0.0011795056531539744
+        },
+        "macro_ap": {
+          "mean": 0.9919115694389787,
+          "std": 0.00043617203438760027
+        },
+        "micro_ap": {
+          "mean": 0.9909592291610959,
+          "std": 0.00040252082964170377
+        },
+        "macro_auc": {
+          "mean": 0.9884391424231835,
+          "std": 0.0006126171606417863
+        },
+        "micro_auc": {
+          "mean": 0.9870720348434613,
+          "std": 0.0007520667530217007
+        }
+      },
+      "fold_results": [
+        {
+          "loss": 0.14753796339958145,
+          "accuracy": 0.9530406420911686,
+          "f1": 0.9507735842686629,
+          "macro_ap": 0.9918005459295826,
+          "micro_ap": 0.9908853409851602,
+          "macro_auc": 0.9883854439321249,
+          "micro_auc": 0.9871079007806798,
+          "evaluated_relations": 200,
+          "samples": 1024652,
+          "dataset": "twosides",
+          "split": "warm",
+          "task": "task1_warm",
+          "negative_ratio": 1,
+          "threshold": 0.5,
+          "fold": 1,
+          "seed": 42,
+          "best_epoch": 4,
+          "split_seed": 42,
+          "eval_seed": 42,
+          "val_fraction": 0.2,
+          "val": {
+            "loss": 0.14827382860099575,
+            "accuracy": 0.9534653220011399,
+            "f1": 0.9512383840639353,
+            "macro_ap": 0.9916874874317734,
+            "micro_ap": 0.9907757013536302,
+            "macro_auc": 0.9882616874542464,
+            "micro_auc": 0.9869896546921815,
+            "evaluated_relations": 200,
+            "samples": 807140
+          },
+          "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_lean_pkpd_synergy/runs/twosides/cv_warm/task1_warm/best_fold_1.pt",
+          "protocol_file": "/home/zeng/YjDDI-1-5/protocols/twosides_warm_pair_free_fold1_d7d0fb65105794e6.npz",
+          "seconds": 79.54578757286072,
+          "test_checkpoint_sha256": "f89f80550a0000850fbd96f6bc67ff4670f07a2790fc69d8dbd8483048340f1e",
+          "test_protocol_sha256": "1c3e6f9d533c6d99b409c8f5dd11b23245e9943518d468346f4da4b2c1c66695"
+        },
+        {
+          "loss": 0.13655653326728615,
+          "accuracy": 0.9557041932454496,
+          "f1": 0.9538207795320532,
+          "macro_ap": 0.991898503397466,
+          "micro_ap": 0.9911558485080141,
+          "macro_auc": 0.9889392669289304,
+          "micro_auc": 0.9879847221790519,
+          "evaluated_relations": 200,
+          "samples": 1026508,
+          "dataset": "twosides",
+          "split": "warm",
+          "task": "task1_warm",
+          "negative_ratio": 1,
+          "threshold": 0.5,
+          "fold": 2,
+          "seed": 43,
+          "best_epoch": 3,
+          "split_seed": 42,
+          "eval_seed": 42,
+          "val_fraction": 0.2,
+          "val": {
+            "loss": 0.13872153560600115,
+            "accuracy": 0.9548475332780345,
+            "f1": 0.9528830474286613,
+            "macro_ap": 0.9914956085477086,
+            "micro_ap": 0.9906821402273295,
+            "macro_auc": 0.9883652017719328,
+            "micro_auc": 0.9873210817115812,
+            "evaluated_relations": 200,
+            "samples": 810144
+          },
+          "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_lean_pkpd_synergy/runs/twosides/cv_warm/task1_warm/best_fold_2.pt",
+          "protocol_file": "/home/zeng/YjDDI-1-5/protocols/twosides_warm_pair_free_fold2_c13b55432fa12349.npz",
+          "seconds": 99.66312599182129,
+          "test_checkpoint_sha256": "2447e67eecced8c90b5270df5a65b40dfba06161813b08cd934789e451963c30",
+          "test_protocol_sha256": "05be9d8bdfb1e539ccf8f3cb71ad12c13ab21a062e649d2fa2ad6d125ba43572"
+        },
+        {
+          "loss": 0.14224771318893076,
+          "accuracy": 0.9548089524161842,
+          "f1": 0.9526938509833648,
+          "macro_ap": 0.9930031528953697,
+          "micro_ap": 0.9921354725088877,
+          "macro_auc": 0.9899774286278509,
+          "micro_auc": 0.9887054735979364,
+          "evaluated_relations": 200,
+          "samples": 1016396,
+          "dataset": "twosides",
+          "split": "warm",
+          "task": "task1_warm",
+          "negative_ratio": 1,
+          "threshold": 0.5,
+          "fold": 3,
+          "seed": 44,
+          "best_epoch": 5,
+          "split_seed": 42,
+          "eval_seed": 42,
+          "val_fraction": 0.2,
+          "val": {
+            "loss": 0.14577358800330395,
+            "accuracy": 0.9542269829225751,
+            "f1": 0.9520553247490516,
+            "macro_ap": 0.9926077657326644,
+            "micro_ap": 0.9916696971690608,
+            "macro_auc": 0.9895014496402763,
+            "micro_auc": 0.9881625557683325,
+            "evaluated_relations": 200,
+            "samples": 811832
+          },
+          "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_lean_pkpd_synergy/runs/twosides/cv_warm/task1_warm/best_fold_3.pt",
+          "protocol_file": "/home/zeng/YjDDI-1-5/protocols/twosides_warm_pair_free_fold3_c53cbfb889be8c57.npz",
+          "seconds": 78.8857033252716,
+          "test_checkpoint_sha256": "f948804228b48f7a17747d572fc6e46fc30392d556cd344f0c61ba2b317c519c",
+          "test_protocol_sha256": "a91392041b72993adc00e999b6c6c2d7f3fc8c1f2b75e750c536c73b88780ecb"
+        },
+        {
+          "loss": 0.15017773725487363,
+          "accuracy": 0.95287765930006,
+          "f1": 0.9505512466815886,
+          "macro_ap": 0.9926805516332331,
+          "micro_ap": 0.9915683153410045,
+          "macro_auc": 0.9889402247064666,
+          "micro_auc": 0.9871836127494139,
+          "evaluated_relations": 200,
+          "samples": 1007972,
+          "dataset": "twosides",
+          "split": "warm",
+          "task": "task1_warm",
+          "negative_ratio": 1,
+          "threshold": 0.5,
+          "fold": 4,
+          "seed": 45,
+          "best_epoch": 12,
+          "split_seed": 42,
+          "eval_seed": 42,
+          "val_fraction": 0.2,
+          "val": {
+            "loss": 0.15430265620240882,
+            "accuracy": 0.9523023387948293,
+            "f1": 0.9499172969678968,
+            "macro_ap": 0.9920439328923168,
+            "micro_ap": 0.9908630587165409,
+            "macro_auc": 0.9879747111058335,
+            "micro_auc": 0.986116248035716,
+            "evaluated_relations": 200,
+            "samples": 820166
+          },
+          "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_lean_pkpd_synergy/runs/twosides/cv_warm/task1_warm/best_fold_4.pt",
+          "protocol_file": "/home/zeng/YjDDI-1-5/protocols/twosides_warm_pair_free_fold4_2c66bda21c1c4580.npz",
+          "seconds": 78.41739630699158,
+          "test_checkpoint_sha256": "70a03ea2aa3bf58a0211e533727f41d63f03de704a5e90a80530ab4667e25d7d",
+          "test_protocol_sha256": "a155145cd618027daf2fdcff21342db4f65ce9bf6b31439cd966f469bd580aee"
+        },
+        {
+          "loss": 0.14865615834588877,
+          "accuracy": 0.9512988556285724,
+          "f1": 0.9488505705284682,
+          "macro_ap": 0.9920832964653757,
+          "micro_ap": 0.9911533818949061,
+          "macro_auc": 0.9888939927642503,
+          "micro_auc": 0.9875751473709534,
+          "evaluated_relations": 200,
+          "samples": 1009812,
+          "dataset": "twosides",
+          "split": "warm",
+          "task": "task1_warm",
+          "negative_ratio": 1,
+          "threshold": 0.5,
+          "fold": 5,
+          "seed": 46,
+          "best_epoch": 4,
+          "split_seed": 42,
+          "eval_seed": 42,
+          "val_fraction": 0.2,
+          "val": {
+            "loss": 0.1430292127361602,
+            "accuracy": 0.954623060520601,
+            "f1": 0.9525062062174021,
+            "macro_ap": 0.9917230525904305,
+            "micro_ap": 0.9908055483389181,
+            "macro_auc": 0.9880926621436287,
+            "micro_auc": 0.9867706340094954,
+            "evaluated_relations": 200,
+            "samples": 814136
+          },
+          "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_lean_pkpd_synergy/runs/twosides/cv_warm/task1_warm/best_fold_5.pt",
+          "protocol_file": "/home/zeng/YjDDI-1-5/protocols/twosides_warm_pair_free_fold5_fa48cf9266596c87.npz",
+          "seconds": 78.54743194580078,
+          "test_checkpoint_sha256": "c8d2b3a035a824014936cb45f8ee770d0ae6a7463f51356b3500c259e2d3fcb9",
+          "test_protocol_sha256": "3bbff47359a33ccb68ccbc9a1d446a5edd6f087f25f35876024f6c0c78f49f30"
+        }
+      ]
+    }
+  }
+}

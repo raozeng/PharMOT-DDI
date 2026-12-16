@@ -1,0 +1,25 @@
+\begin{table}[H]
+\centering
+\caption{Feature channel ablation study on DrugBank One-Cold (S1, 5-fold cross-validation, mean $\pm$ SD). Metrics are reported in \% except BCE Loss.}
+\label{tab:ablation_features}
+\renewcommand{\arraystretch}{1.18}
+\setlength{\aboverulesep}{2.5pt}
+\setlength{\belowrulesep}{2.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccccccc}
+\toprule
+\textbf{Code} & \textbf{Variant} & \textbf{Acc (\%)} & \textbf{$\Delta$Acc} & \textbf{F1 (\%)} & \textbf{Macro-AP (\%)} & \textbf{Micro-AP (\%)} & \textbf{Macro-AUC (\%)} & \textbf{BCE Loss} \\
+\midrule
+F0 & Base 2D Graph Only & 75.15 $\pm$ 1.55 & $-6.43^{***}$ & 72.79 $\pm$ 3.32 & 86.48 $\pm$ 2.16 & 83.18 $\pm$ 1.49 & 85.56 $\pm$ 2.01 & 0.6002 $\pm$ 0.0733 \\
+F1 & w/o Electronic \& Steric Features & 81.69 $\pm$ 1.48 & $+0.10$ & 80.73 $\pm$ 2.03 & 92.05 $\pm$ 1.23 & 89.64 $\pm$ 0.97 & 90.94 $\pm$ 1.56 & 0.4321 $\pm$ 0.0325 \\
+F2 & w/o PK/PD Mediators \& OOF Bridge (SMILES Only) & 77.51 $\pm$ 1.34 & $-4.07^{***}$ & 76.20 $\pm$ 1.86 & 87.67 $\pm$ 1.24 & 85.99 $\pm$ 1.10 & 85.42 $\pm$ 1.58 & 0.4922 $\pm$ 0.0233 \\
+F3 & w/o 5-View KR-LOO Propagation & 79.50 $\pm$ 1.36 & $-2.08^{***}$ & 77.34 $\pm$ 1.84 & 90.81 $\pm$ 1.38 & 88.09 $\pm$ 0.96 & 89.78 $\pm$ 1.56 & 0.5437 $\pm$ 0.0330 \\
+F4 & w/o Spectral Relation Prior & 81.68 $\pm$ 1.50 & $+0.10$ & 80.62 $\pm$ 2.12 & 91.99 $\pm$ 1.11 & 89.68 $\pm$ 0.98 & 90.98 $\pm$ 1.44 & 0.4370 $\pm$ 0.0359 \\
+\midrule
+\textbf{Full} & \textbf{PharMOT-DDI (Ours)} & 81.58 $\pm$ 1.49 & $0.00$ & 80.54 $\pm$ 2.15 & \textbf{92.20 $\pm$ 1.23} & \textbf{89.70 $\pm$ 0.99} & \textbf{91.28 $\pm$ 1.61} & 0.4328 $\pm$ 0.0340 \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{3pt}
+\begin{minipage}{\textwidth}\footnotesize\textit{Notes:} $\Delta$Acc denotes percentage-point change relative to full PharMOT-DDI ($^{***}$ paired two-sided $t$-test $p < 0.001$). Fixed-threshold Acc, F1, and Loss differences for F1 and F4 are statistically indistinguishable noise ties ($p > 0.30$) and are intentionally left unbolded; \textbf{bold} highlights full-model optimality on threshold-free Macro-AP, Micro-AP, and Macro-AUC.\end{minipage}
+\end{table}

@@ -1,0 +1,24 @@
+\begin{table}[H]
+\centering
+\caption{Iso-feature mechanism replacement ablation study on DrugBank One-Cold (S1, 5-fold cross-validation, mean $\pm$ SD). All variants consume identical multi-modal input features to isolate architectural inductive bias.}
+\label{tab:ablation_mechanisms}
+\renewcommand{\arraystretch}{1.18}
+\setlength{\aboverulesep}{2.5pt}
+\setlength{\belowrulesep}{2.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccccccc}
+\toprule
+\textbf{Code} & \textbf{Variant} & \textbf{Acc (\%)} & \textbf{$\Delta$Acc} & \textbf{F1 (\%)} & \textbf{Macro-AP (\%)} & \textbf{Micro-AP (\%)} & \textbf{Macro-AUC (\%)} & \textbf{BCE Loss} \\
+\midrule
+M1 & Standard GINE (w/o Global--Local Interaction) & 81.66 $\pm$ 1.25 & $+0.08$ & 80.63 $\pm$ 1.76 & 92.04 $\pm$ 1.49 & 89.56 $\pm$ 0.91 & 90.95 $\pm$ 1.85 & 0.4378 $\pm$ 0.0309 \\
+M2 & Dense Cross-Attention (w/o Dustbin Partial OT) & 81.75 $\pm$ 1.33 & $+0.17$ & 80.66 $\pm$ 1.85 & 92.23 $\pm$ 1.49 & 89.80 $\pm$ 1.00 & 91.14 $\pm$ 1.71 & 0.4334 $\pm$ 0.0343 \\
+M3 & Concatenation MLP (w/o Directed PK/PD Roles) & 81.59 $\pm$ 1.51 & $+0.01$ & 80.54 $\pm$ 2.17 & 92.10 $\pm$ 1.33 & 89.62 $\pm$ 0.93 & 91.11 $\pm$ 1.56 & 0.4354 $\pm$ 0.0322 \\
+M4 & Equal-Weight Sum (w/o Soft Gate \& EMA Calibration) & 64.08 $\pm$ 0.92 & $-17.50^{***}$ & 44.82 $\pm$ 2.19 & 91.20 $\pm$ 1.42 & 86.86 $\pm$ 1.27 & 89.52 $\pm$ 1.77 & 1.1468 $\pm$ 0.0950 \\
+\midrule
+\textbf{Full} & \textbf{PharMOT-DDI (Ours)} & 81.58 $\pm$ 1.49 & $0.00$ & 80.54 $\pm$ 2.15 & 92.20 $\pm$ 1.23 & 89.70 $\pm$ 0.99 & \textbf{91.28 $\pm$ 1.61} & \textbf{0.4328 $\pm$ 0.0340} \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{3pt}
+\begin{minipage}{\textwidth}\footnotesize\textit{Notes:} $\Delta$Acc denotes percentage-point change relative to full PharMOT-DDI ($^{***}$ paired two-sided $t$-test $p < 0.001$; M4 also drops $-35.73$ pp in F1 and $+0.7140$ in BCE Loss). Differences among M1--M3 and full PharMOT-DDI on fixed-threshold Acc/F1 are statistically indistinguishable ($p \ge 0.37$) and left unbolded; \textbf{bold} marks full-model optimality on Macro-AUC and BCE Loss.\end{minipage}
+\end{table}

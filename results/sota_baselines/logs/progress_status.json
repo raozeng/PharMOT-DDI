@@ -1,0 +1,23 @@
+{
+  "status": "COMPLETED_ALL",
+  "mode": "full",
+  "current_exp_id": "MeTDDI__twosides__warm__fold5",
+  "model_name": "MeTDDI",
+  "dataset": "twosides",
+  "split": "warm",
+  "fold": 5,
+  "epoch": 28,
+  "total_epochs": 100,
+  "updated_at": "2026-12-04T18:56:52.735470+08:00",
+  "train_loss": 0.015312,
+  "train_acc": 0.994606,
+  "val_accuracy": 0.941721,
+  "best_val_accuracy": 0.947146,
+  "best_epoch": 16,
+  "patience_wait": "12/12",
+  "val_t2_accuracy": 0.605156,
+  "val_t3_accuracy": 0.52427,
+  "models": [
+    "MeTDDI"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "format": "unified_cv_v9",
+  "dataset": "twosides",
+  "tasks_scope": "warm",
+  "exec_order": "warm_first",
+  "selected_tasks": [
+    "warm"
+  ],
+  "args": {
+    "data_dir": "/home/zeng/YjDDI-1-5/data",
+    "dataset": "twosides",
+    "data_path": null,
+    "split": "warm",
+    "epochs": 80,
+    "batch_size": 1024,
+    "num_workers": 0,
+    "hidden_dim": 256,
+    "layers": 3,
+    "relation_dim": 96,
+    "rank": 32,
+    "sinkhorn_iters": 8,
+    "num_prototypes": 32,
+    "dropout": 0.15,
+    "fp_dropout": 0.2,
+    "encoder_lr_scale": 0.35,
+    "lr": 0.0004,
+    "weight_decay": 0.0003,
+    "eta_min": 1e-06,
+    "patience": 12,
+    "label_smoothing": 0.02,
+    "ema_decay": 0.993,
+    "cold_evaluation": "single",
+    "negative_ratio": 1,
+    "split_seed": 42,
+    "eval_seed": 42,
+    "protocol_dir": "/home/zeng/YjDDI-1-5/protocols",
+    "fold": 1,
+    "val_fraction": 0.2,
+    "resume": null,
+    "max_positive": null,
+    "seed": 42,
+    "model_version": null,
+    "output_dir": "/home/zeng/YjDDI-1-5/model_v09_unified_pkpd_synergy/runs/twosides/cv_warm",
+    "artifact_suffix": null,
+    "device": "cuda"
+  },
+  "source_sha256": {
+    "dataset.py": "272deabbf47d1f97b35c88a875b9a98b5eb1ac466cabc97c6c579bcd95b55155",
+    "model.py": "a7411a6cb9bd174ee15ba85d3116c5744b1ef2f6b49b31fb7bb28b959dd51d2f",
+    "train.py": "d461e2fb34cb9884dadd22eeea6c344af895c5f7cc6e0c16849ff6798b883d86",
+    "test.py": "44032825acec5b4df1d1aeb2b66e3d6bb36026fa3080de9c39c4db1da3404e39",
+    "run.py": "8c5e2e9e02a8aa235e31389b0c2c739d4a9cd8761b780ceb88c3a2782b8b004f"
+  },
+  "complete": true,
+  "summaries": {
+    "warm": {
+      "loss": {
+        "mean": 0.14095076851323182,
+        "std": 0.0039360997212755005
+      },
+      "accuracy": {
+        "mean": 0.9529650736040859,
+        "std": 0.0021956252694464015
+      },
+      "f1": {
+        "mean": 0.9507331803801702,
+        "std": 0.002330614463808424
+      },
+      "macro_ap": {
+        "mean": 0.9927399144130098,
+        "std": 0.000627229577263078
+      },
+      "micro_ap": {
+        "mean": 0.9919640069879696,
+        "std": 0.0006114764186819111
+      },
+      "macro_auc": {
+        "mean": 0.9898501089064968,
+        "std": 0.00043308658402781255
+      },
+      "micro_auc": {
+        "mean": 0.9888156537443538,
+        "std": 0.0004513069225738914
+      }
+    }
+  }
+}

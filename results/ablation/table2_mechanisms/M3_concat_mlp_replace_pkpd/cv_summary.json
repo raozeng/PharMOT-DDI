@@ -1,0 +1,285 @@
+{
+  "ablation_code": "M3",
+  "ablation_slug": "M3_concat_mlp_replace_pkpd",
+  "table_group": "table2_mechanisms",
+  "paper_name": "Concat-MLP (replace PK/PD-Role)",
+  "zh_desc": "保留相同193d药理特征，将有向PK/对称PD角色交叉替换为等参数量拼接MLP",
+  "dataset": "drugbank",
+  "split": "one_cold",
+  "task": "task2_one_cold",
+  "folds": 5,
+  "complete": true,
+  "standard_deviation": "sample (ddof=1); fold variability, not a confidence interval",
+  "metrics": {
+    "loss": {
+      "mean": 0.4354142687554222,
+      "std": 0.03224018067321122
+    },
+    "accuracy": {
+      "mean": 0.815913906767371,
+      "std": 0.015051712148465369
+    },
+    "f1": {
+      "mean": 0.8053733080977458,
+      "std": 0.021747967273721795
+    },
+    "macro_ap": {
+      "mean": 0.9210194879446519,
+      "std": 0.013270953041216197
+    },
+    "micro_ap": {
+      "mean": 0.8961992419937723,
+      "std": 0.009323983824156864
+    },
+    "macro_auc": {
+      "mean": 0.911136858794697,
+      "std": 0.015644753287539694
+    },
+    "micro_auc": {
+      "mean": 0.8872004585820993,
+      "std": 0.013341889975632444
+    }
+  },
+  "val_metrics": {
+    "loss": {
+      "mean": 0.4488318995010771,
+      "std": 0.01888059646505817
+    },
+    "accuracy": {
+      "mean": 0.808911660821486,
+      "std": 0.004820994468615681
+    },
+    "f1": {
+      "mean": 0.7975639465702901,
+      "std": 0.00428075588468693
+    },
+    "macro_ap": {
+      "mean": 0.928050649202998,
+      "std": 0.004519613981920498
+    },
+    "micro_ap": {
+      "mean": 0.8913253030662859,
+      "std": 0.005364759007644393
+    },
+    "macro_auc": {
+      "mean": 0.9153101817845151,
+      "std": 0.006220700647928076
+    },
+    "micro_auc": {
+      "mean": 0.881537552796493,
+      "std": 0.007084657838477884
+    }
+  },
+  "fold_results": [
+    {
+      "loss": 0.42412132804120034,
+      "accuracy": 0.8265045674368618,
+      "f1": 0.8232637700992131,
+      "macro_ap": 0.9338436524895051,
+      "micro_ap": 0.8986902048684228,
+      "macro_auc": 0.9264025846478493,
+      "micro_auc": 0.8905454377881327,
+      "evaluated_relations": 85,
+      "samples": 89328,
+      "ablation_code": "M3",
+      "ablation_slug": "M3_concat_mlp_replace_pkpd",
+      "table_group": "table2_mechanisms",
+      "paper_name": "Concat-MLP (replace PK/PD-Role)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 1,
+      "seed": 42,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.44146868406631573,
+        "accuracy": 0.8052635430132442,
+        "f1": 0.7970152289426181,
+        "macro_ap": 0.924913278196867,
+        "micro_ap": 0.8883506624614156,
+        "macro_auc": 0.9089778539555349,
+        "micro_auc": 0.882093513257581,
+        "evaluated_relations": 84,
+        "samples": 81998
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table2_mechanisms/M3_concat_mlp_replace_pkpd/best_fold_1.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold1_580cf773185734ac.npz",
+      "seconds": 17.272329092025757,
+      "test_checkpoint_sha256": "cf047fb81bc20b20643442dff36f3d91c60fd54e61b2109de4954f6cf3096e53",
+      "test_protocol_sha256": "ba6131a705ab003206ebca7a6cbb7aa5e6c3009fe17e953dd08ccee131808a37"
+    },
+    {
+      "loss": 0.4155290137956935,
+      "accuracy": 0.8218234821069562,
+      "f1": 0.8134308720593653,
+      "macro_ap": 0.9069560980202306,
+      "micro_ap": 0.9015607207661259,
+      "macro_auc": 0.8988656353210702,
+      "micro_auc": 0.8965409239424177,
+      "evaluated_relations": 81,
+      "samples": 99480,
+      "ablation_code": "M3",
+      "ablation_slug": "M3_concat_mlp_replace_pkpd",
+      "table_group": "table2_mechanisms",
+      "paper_name": "Concat-MLP (replace PK/PD-Role)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 2,
+      "seed": 43,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.47846795413393134,
+        "accuracy": 0.8109512711296847,
+        "f1": 0.7982734471028785,
+        "macro_ap": 0.9295272587601403,
+        "micro_ap": 0.8884534499865178,
+        "macro_auc": 0.9215321332849288,
+        "micro_auc": 0.8717840979322119,
+        "evaluated_relations": 76,
+        "samples": 74658
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table2_mechanisms/M3_concat_mlp_replace_pkpd/best_fold_2.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold2_407b7acb190b54a0.npz",
+      "seconds": 18.038594722747803,
+      "test_checkpoint_sha256": "be7040f96d0530c8a4d39de5bc46d0cd0045ba650f5b3fdcd521d48ae091e35f",
+      "test_protocol_sha256": "25971fa502e4a913999a9a40ad7413573384ab49754747adf0313270a7b16f7b"
+    },
+    {
+      "loss": 0.48674461182168466,
+      "accuracy": 0.7956366784793815,
+      "f1": 0.7765190298466382,
+      "macro_ap": 0.9195802001579633,
+      "micro_ap": 0.8817768648395268,
+      "macro_auc": 0.9097576341056425,
+      "micro_auc": 0.8659024876632958,
+      "evaluated_relations": 83,
+      "samples": 99328,
+      "ablation_code": "M3",
+      "ablation_slug": "M3_concat_mlp_replace_pkpd",
+      "table_group": "table2_mechanisms",
+      "paper_name": "Concat-MLP (replace PK/PD-Role)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 3,
+      "seed": 44,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.42693546415848443,
+        "accuracy": 0.8142463187470732,
+        "f1": 0.8010865022983702,
+        "macro_ap": 0.923434863006044,
+        "micro_ap": 0.9006595995428529,
+        "macro_auc": 0.9093845210613514,
+        "micro_auc": 0.891743490343006,
+        "evaluated_relations": 79,
+        "samples": 76876
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table2_mechanisms/M3_concat_mlp_replace_pkpd/best_fold_3.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold3_ab4decca529dea80.npz",
+      "seconds": 18.059473037719727,
+      "test_checkpoint_sha256": "3b641e6c9ecaddd74df7c96e542f320e90a5e6ced3643dd977116ecd0d850bf9",
+      "test_protocol_sha256": "75c3d12baaa57c558797a109f78a316a5d1c2326c2dfbf873cf95ec37a46b83d"
+    },
+    {
+      "loss": 0.40537692652472745,
+      "accuracy": 0.8308567538656034,
+      "f1": 0.8251309532187848,
+      "macro_ap": 0.935331328702205,
+      "micro_ap": 0.9059343786474805,
+      "macro_auc": 0.9275367922447777,
+      "micro_auc": 0.8993457128639262,
+      "evaluated_relations": 84,
+      "samples": 102830,
+      "ablation_code": "M3",
+      "ablation_slug": "M3_concat_mlp_replace_pkpd",
+      "table_group": "table2_mechanisms",
+      "paper_name": "Concat-MLP (replace PK/PD-Role)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 4,
+      "seed": 45,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.4460102307402646,
+        "accuracy": 0.8025709465414348,
+        "f1": 0.7905597627920022,
+        "macro_ap": 0.9274020270559137,
+        "micro_ap": 0.8880297807226759,
+        "macro_auc": 0.9149631532567433,
+        "micro_auc": 0.8816081759601242,
+        "evaluated_relations": 79,
+        "samples": 79426
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table2_mechanisms/M3_concat_mlp_replace_pkpd/best_fold_4.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold4_5bb4e6a1154ab989.npz",
+      "seconds": 18.13570785522461,
+      "test_checkpoint_sha256": "ef768456d7720256b42a5ebe2920b361a761cc7520e4df34d2a2de068dae1796",
+      "test_protocol_sha256": "29f8f729133bb675ae47218f40b7fa167ab9258740788a88ced23b2357f96f3c"
+    },
+    {
+      "loss": 0.445299463593805,
+      "accuracy": 0.804748051948052,
+      "f1": 0.7885219152647274,
+      "macro_ap": 0.909386160353356,
+      "micro_ap": 0.8930340408473056,
+      "macro_auc": 0.8931216476541449,
+      "micro_auc": 0.8836677306527239,
+      "evaluated_relations": 82,
+      "samples": 96250,
+      "ablation_code": "M3",
+      "ablation_slug": "M3_concat_mlp_replace_pkpd",
+      "table_group": "table2_mechanisms",
+      "paper_name": "Concat-MLP (replace PK/PD-Role)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 5,
+      "seed": 46,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.45127716440638943,
+        "accuracy": 0.8115262246759931,
+        "f1": 0.8008847917155815,
+        "macro_ap": 0.9349758189960248,
+        "micro_ap": 0.891133022617967,
+        "macro_auc": 0.9216932473640169,
+        "micro_auc": 0.8804584864895421,
+        "evaluated_relations": 83,
+        "samples": 85492
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table2_mechanisms/M3_concat_mlp_replace_pkpd/best_fold_5.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold5_4f0c09f909a3a2c9.npz",
+      "seconds": 17.689854383468628,
+      "test_checkpoint_sha256": "83f2a1a17a8a0cf436a1bfb689e82acbb9f4ec89d164716bf6f3981517fe3854",
+      "test_protocol_sha256": "9b85ff2e6927fc60ab76a7595a3d7479838e345a947586d1830389663aa91351"
+    }
+  ]
+}

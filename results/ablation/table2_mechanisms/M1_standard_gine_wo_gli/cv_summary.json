@@ -1,0 +1,285 @@
+{
+  "ablation_code": "M1",
+  "ablation_slug": "M1_standard_gine_wo_gli",
+  "table_group": "table2_mechanisms",
+  "paper_name": "Standard-GINE (w/o GLI)",
+  "zh_desc": "将3层双向门控全局—局部GLI-GINEConv替换为标准局部GINEConv",
+  "dataset": "drugbank",
+  "split": "one_cold",
+  "task": "task2_one_cold",
+  "folds": 5,
+  "complete": true,
+  "standard_deviation": "sample (ddof=1); fold variability, not a confidence interval",
+  "metrics": {
+    "loss": {
+      "mean": 0.4378243661422587,
+      "std": 0.030879301605114002
+    },
+    "accuracy": {
+      "mean": 0.8166015944011147,
+      "std": 0.012520471065530558
+    },
+    "f1": {
+      "mean": 0.8062623820192923,
+      "std": 0.017638467996081604
+    },
+    "macro_ap": {
+      "mean": 0.9203593273100273,
+      "std": 0.014871443497891046
+    },
+    "micro_ap": {
+      "mean": 0.8956048558731169,
+      "std": 0.009131422846633942
+    },
+    "macro_auc": {
+      "mean": 0.9095257432968479,
+      "std": 0.01846300752977746
+    },
+    "micro_auc": {
+      "mean": 0.8859199824073816,
+      "std": 0.013201429127904672
+    }
+  },
+  "val_metrics": {
+    "loss": {
+      "mean": 0.4563016872062095,
+      "std": 0.020909538232960954
+    },
+    "accuracy": {
+      "mean": 0.8082529789430579,
+      "std": 0.00767868025922703
+    },
+    "f1": {
+      "mean": 0.7969430476787206,
+      "std": 0.00968192846565756
+    },
+    "macro_ap": {
+      "mean": 0.9244110726199551,
+      "std": 0.0022380712950394598
+    },
+    "micro_ap": {
+      "mean": 0.8890131927928724,
+      "std": 0.006459543233925749
+    },
+    "macro_auc": {
+      "mean": 0.9112165168191765,
+      "std": 0.005499615053001656
+    },
+    "micro_auc": {
+      "mean": 0.8774820009546155,
+      "std": 0.008179517822344008
+    }
+  },
+  "fold_results": [
+    {
+      "loss": 0.4369711197583069,
+      "accuracy": 0.8217692101020957,
+      "f1": 0.8128812364106481,
+      "macro_ap": 0.9330669768895962,
+      "micro_ap": 0.8974070352251766,
+      "macro_auc": 0.9230016529917816,
+      "micro_auc": 0.8860080136153196,
+      "evaluated_relations": 85,
+      "samples": 89328,
+      "ablation_code": "M1",
+      "ablation_slug": "M1_standard_gine_wo_gli",
+      "table_group": "table2_mechanisms",
+      "paper_name": "Standard-GINE (w/o GLI)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 1,
+      "seed": 42,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.48213910910919755,
+        "accuracy": 0.7967511402717139,
+        "f1": 0.7804216073781292,
+        "macro_ap": 0.9235958445510116,
+        "micro_ap": 0.8790754268379097,
+        "macro_auc": 0.906551396789877,
+        "micro_auc": 0.8663200603085218,
+        "evaluated_relations": 84,
+        "samples": 81998
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table2_mechanisms/M1_standard_gine_wo_gli/best_fold_1.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold1_580cf773185734ac.npz",
+      "seconds": 17.30642557144165,
+      "test_checkpoint_sha256": "0a85f81102b732171ca13b8fbbf179dc077eb8dcf00104e54ebac6802361b54e",
+      "test_protocol_sha256": "ba6131a705ab003206ebca7a6cbb7aa5e6c3009fe17e953dd08ccee131808a37"
+    },
+    {
+      "loss": 0.41635800939776785,
+      "accuracy": 0.8199437072778448,
+      "f1": 0.8110229574611749,
+      "macro_ap": 0.9043118753870376,
+      "micro_ap": 0.9013687764434406,
+      "macro_auc": 0.8944180508521202,
+      "micro_auc": 0.8964183337189331,
+      "evaluated_relations": 81,
+      "samples": 99480,
+      "ablation_code": "M1",
+      "ablation_slug": "M1_standard_gine_wo_gli",
+      "table_group": "table2_mechanisms",
+      "paper_name": "Standard-GINE (w/o GLI)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 2,
+      "seed": 43,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.4749653509294911,
+        "accuracy": 0.8110048487770902,
+        "f1": 0.7989111845855661,
+        "macro_ap": 0.9266543566320184,
+        "micro_ap": 0.8899357260885244,
+        "macro_auc": 0.9204083096132726,
+        "micro_auc": 0.872993691294094,
+        "evaluated_relations": 76,
+        "samples": 74658
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table2_mechanisms/M1_standard_gine_wo_gli/best_fold_2.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold2_407b7acb190b54a0.npz",
+      "seconds": 18.108498573303223,
+      "test_checkpoint_sha256": "2dcc316ff45d0077b079c58dab6a4466376c3a643ff9763e8acec4c602274436",
+      "test_protocol_sha256": "25971fa502e4a913999a9a40ad7413573384ab49754747adf0313270a7b16f7b"
+    },
+    {
+      "loss": 0.4861334136197555,
+      "accuracy": 0.8007913176546392,
+      "f1": 0.7839965067408984,
+      "macro_ap": 0.9160182917492613,
+      "micro_ap": 0.8824149405496537,
+      "macro_auc": 0.90558190821611,
+      "micro_auc": 0.8663697633470634,
+      "evaluated_relations": 83,
+      "samples": 99328,
+      "ablation_code": "M1",
+      "ablation_slug": "M1_standard_gine_wo_gli",
+      "table_group": "table2_mechanisms",
+      "paper_name": "Standard-GINE (w/o GLI)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 3,
+      "seed": 44,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.4345211104365664,
+        "accuracy": 0.8171601019824133,
+        "f1": 0.8053940300160602,
+        "macro_ap": 0.9238685155064826,
+        "micro_ap": 0.8971260875545921,
+        "macro_auc": 0.9086541969494405,
+        "micro_auc": 0.8879362587094622,
+        "evaluated_relations": 79,
+        "samples": 76876
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table2_mechanisms/M1_standard_gine_wo_gli/best_fold_3.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold3_ab4decca529dea80.npz",
+      "seconds": 18.15428066253662,
+      "test_checkpoint_sha256": "1038f2b94b87829734e34f9538b170a9a72dd830a4b46d9fc89db12da92513a0",
+      "test_protocol_sha256": "75c3d12baaa57c558797a109f78a316a5d1c2326c2dfbf873cf95ec37a46b83d"
+    },
+    {
+      "loss": 0.40637560792902755,
+      "accuracy": 0.8327530876203443,
+      "f1": 0.8293544482149591,
+      "macro_ap": 0.938644330551588,
+      "micro_ap": 0.9057404711724514,
+      "macro_auc": 0.933791337047006,
+      "micro_auc": 0.8994711218750724,
+      "evaluated_relations": 84,
+      "samples": 102830,
+      "ablation_code": "M1",
+      "ablation_slug": "M1_standard_gine_wo_gli",
+      "table_group": "table2_mechanisms",
+      "paper_name": "Standard-GINE (w/o GLI)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 4,
+      "seed": 45,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.4444798287681976,
+        "accuracy": 0.805290459043638,
+        "f1": 0.7979830966781184,
+        "macro_ap": 0.9265810335041804,
+        "micro_ap": 0.8887341675718852,
+        "macro_auc": 0.912000103521736,
+        "micro_auc": 0.8802962495423207,
+        "evaluated_relations": 79,
+        "samples": 79426
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table2_mechanisms/M1_standard_gine_wo_gli/best_fold_4.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold4_5bb4e6a1154ab989.npz",
+      "seconds": 18.22244358062744,
+      "test_checkpoint_sha256": "fc8f53ba1d6ed494340af1b51afa8c74bc2515ab5a1f2ce559aeb29174fe0634",
+      "test_protocol_sha256": "29f8f729133bb675ae47218f40b7fa167ab9258740788a88ced23b2357f96f3c"
+    },
+    {
+      "loss": 0.4432836800064359,
+      "accuracy": 0.8077506493506493,
+      "f1": 0.7940567612687813,
+      "macro_ap": 0.9097551619726535,
+      "micro_ap": 0.8910930559748622,
+      "macro_auc": 0.8908357673772215,
+      "micro_auc": 0.8813326794805195,
+      "evaluated_relations": 82,
+      "samples": 96250,
+      "ablation_code": "M1",
+      "ablation_slug": "M1_standard_gine_wo_gli",
+      "table_group": "table2_mechanisms",
+      "paper_name": "Standard-GINE (w/o GLI)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 5,
+      "seed": 46,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.4454030367875949,
+        "accuracy": 0.8110583446404342,
+        "f1": 0.8020053197357293,
+        "macro_ap": 0.9213556129060825,
+        "micro_ap": 0.8901945559114502,
+        "macro_auc": 0.9084685772215563,
+        "micro_auc": 0.8798637449186785,
+        "evaluated_relations": 83,
+        "samples": 85492
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table2_mechanisms/M1_standard_gine_wo_gli/best_fold_5.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold5_4f0c09f909a3a2c9.npz",
+      "seconds": 17.731908321380615,
+      "test_checkpoint_sha256": "d8149cc7aa629f4b4e887839e89546c211a03db5d3d478aba6fc7744f4c8cf9b",
+      "test_protocol_sha256": "9b85ff2e6927fc60ab76a7595a3d7479838e345a947586d1830389663aa91351"
+    }
+  ]
+}

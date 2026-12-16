@@ -1,0 +1,285 @@
+{
+  "ablation_code": "M2",
+  "ablation_slug": "M2_cross_attn_wo_dustbin_ot",
+  "table_group": "table2_mechanisms",
+  "paper_name": "Cross-Attn (w/o Dustbin Partial-OT)",
+  "zh_desc": "将带垃圾桶拒配槽的BRICS部分最优传输替换为双向Softmax交叉注意力",
+  "dataset": "drugbank",
+  "split": "one_cold",
+  "task": "task2_one_cold",
+  "folds": 5,
+  "complete": true,
+  "standard_deviation": "sample (ddof=1); fold variability, not a confidence interval",
+  "metrics": {
+    "loss": {
+      "mean": 0.43341499384247495,
+      "std": 0.0343114183065922
+    },
+    "accuracy": {
+      "mean": 0.8175337085616761,
+      "std": 0.013347156933253047
+    },
+    "f1": {
+      "mean": 0.806559267677451,
+      "std": 0.018453055432505548
+    },
+    "macro_ap": {
+      "mean": 0.9223072720180839,
+      "std": 0.014947758152361266
+    },
+    "micro_ap": {
+      "mean": 0.8979542628547708,
+      "std": 0.00996253407663102
+    },
+    "macro_auc": {
+      "mean": 0.9114301620153741,
+      "std": 0.017138338532675323
+    },
+    "micro_auc": {
+      "mean": 0.8885517409971627,
+      "std": 0.014954985308873571
+    }
+  },
+  "val_metrics": {
+    "loss": {
+      "mean": 0.4565873069986045,
+      "std": 0.02491769244383129
+    },
+    "accuracy": {
+      "mean": 0.8102119478653278,
+      "std": 0.004790145959958862
+    },
+    "f1": {
+      "mean": 0.798316008452429,
+      "std": 0.006263229049802338
+    },
+    "macro_ap": {
+      "mean": 0.9254103828743981,
+      "std": 0.003894054435909737
+    },
+    "micro_ap": {
+      "mean": 0.8915909721717188,
+      "std": 0.00552654147443472
+    },
+    "macro_auc": {
+      "mean": 0.9126924727285608,
+      "std": 0.007083254810118374
+    },
+    "micro_auc": {
+      "mean": 0.8793473752762901,
+      "std": 0.008916565858631185
+    }
+  },
+  "fold_results": [
+    {
+      "loss": 0.420165922347948,
+      "accuracy": 0.825071646068422,
+      "f1": 0.8176577669902912,
+      "macro_ap": 0.9391498407562293,
+      "micro_ap": 0.9013613711693296,
+      "macro_auc": 0.929511533909472,
+      "micro_auc": 0.8928699287415653,
+      "evaluated_relations": 85,
+      "samples": 89328,
+      "ablation_code": "M2",
+      "ablation_slug": "M2_cross_attn_wo_dustbin_ot",
+      "table_group": "table2_mechanisms",
+      "paper_name": "Cross-Attn (w/o Dustbin Partial-OT)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 1,
+      "seed": 42,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.4700404201937279,
+        "accuracy": 0.8020317568721188,
+        "f1": 0.78814455189695,
+        "macro_ap": 0.9215120599592956,
+        "micro_ap": 0.8848357491640139,
+        "macro_auc": 0.9062915676240481,
+        "micro_auc": 0.871435952633361,
+        "evaluated_relations": 84,
+        "samples": 81998
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table2_mechanisms/M2_cross_attn_wo_dustbin_ot/best_fold_1.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold1_580cf773185734ac.npz",
+      "seconds": 16.99610185623169,
+      "test_checkpoint_sha256": "bf5e8ca340e2ae4095cf41ca37284b10303e606b094bb6fdd5961d5097df4d6d",
+      "test_protocol_sha256": "ba6131a705ab003206ebca7a6cbb7aa5e6c3009fe17e953dd08ccee131808a37"
+    },
+    {
+      "loss": 0.41298604730170657,
+      "accuracy": 0.8200442299959791,
+      "f1": 0.8099373606539972,
+      "macro_ap": 0.9118121398594579,
+      "micro_ap": 0.9040375626824741,
+      "macro_auc": 0.9049754246228178,
+      "micro_auc": 0.8988370873536358,
+      "evaluated_relations": 81,
+      "samples": 99480,
+      "ablation_code": "M2",
+      "ablation_slug": "M2_cross_attn_wo_dustbin_ot",
+      "table_group": "table2_mechanisms",
+      "paper_name": "Cross-Attn (w/o Dustbin Partial-OT)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 2,
+      "seed": 43,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.4902484199857152,
+        "accuracy": 0.8110852152481984,
+        "f1": 0.7966785837850305,
+        "macro_ap": 0.9283647091760168,
+        "micro_ap": 0.8896824172850737,
+        "macro_auc": 0.92054159640669,
+        "micro_auc": 0.8696688766976166,
+        "evaluated_relations": 76,
+        "samples": 74658
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table2_mechanisms/M2_cross_attn_wo_dustbin_ot/best_fold_2.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold2_407b7acb190b54a0.npz",
+      "seconds": 17.658735036849976,
+      "test_checkpoint_sha256": "70073a0f3e55bf9bfcefd8446c451bd9bad3054e69767797d30bb896b431daf9",
+      "test_protocol_sha256": "25971fa502e4a913999a9a40ad7413573384ab49754747adf0313270a7b16f7b"
+    },
+    {
+      "loss": 0.48482372809547125,
+      "accuracy": 0.8020195715206185,
+      "f1": 0.7865400271370421,
+      "macro_ap": 0.9161055174821854,
+      "micro_ap": 0.8832185462851853,
+      "macro_auc": 0.9032329706716976,
+      "micro_auc": 0.865737549137874,
+      "evaluated_relations": 83,
+      "samples": 99328,
+      "ablation_code": "M2",
+      "ablation_slug": "M2_cross_attn_wo_dustbin_ot",
+      "table_group": "table2_mechanisms",
+      "paper_name": "Cross-Attn (w/o Dustbin Partial-OT)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 3,
+      "seed": 44,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.4267352986108736,
+        "accuracy": 0.8132837296425413,
+        "f1": 0.8011415588373832,
+        "macro_ap": 0.9259659933418469,
+        "micro_ap": 0.9000596227483972,
+        "macro_auc": 0.9138836855834989,
+        "micro_auc": 0.8912271411670101,
+        "evaluated_relations": 79,
+        "samples": 76876
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table2_mechanisms/M2_cross_attn_wo_dustbin_ot/best_fold_3.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold3_ab4decca529dea80.npz",
+      "seconds": 17.688350200653076,
+      "test_checkpoint_sha256": "c9010387102d397fe2dd7f384ddac31a8ef29ef4f0621a65b5319dc0f51c9d7c",
+      "test_protocol_sha256": "75c3d12baaa57c558797a109f78a316a5d1c2326c2dfbf873cf95ec37a46b83d"
+    },
+    {
+      "loss": 0.39889649902175606,
+      "accuracy": 0.8342993289895945,
+      "f1": 0.8294718722164953,
+      "macro_ap": 0.9374240590932233,
+      "micro_ap": 0.9082416233244879,
+      "macro_auc": 0.9288624566550516,
+      "micro_auc": 0.9030488081015328,
+      "evaluated_relations": 84,
+      "samples": 102830,
+      "ablation_code": "M2",
+      "ablation_slug": "M2_cross_attn_wo_dustbin_ot",
+      "table_group": "table2_mechanisms",
+      "paper_name": "Cross-Attn (w/o Dustbin Partial-OT)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 4,
+      "seed": 45,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.43991336531818365,
+        "accuracy": 0.8106413516984363,
+        "f1": 0.8017034517311394,
+        "macro_ap": 0.9213416221908222,
+        "micro_ap": 0.890927634026608,
+        "macro_auc": 0.9045460675182714,
+        "micro_auc": 0.8836729748394051,
+        "evaluated_relations": 79,
+        "samples": 79426
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table2_mechanisms/M2_cross_attn_wo_dustbin_ot/best_fold_4.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold4_5bb4e6a1154ab989.npz",
+      "seconds": 17.742703676223755,
+      "test_checkpoint_sha256": "e260f550294b4e47e6f4374e38cd4550fc96d5737bb8d76e22cc18fd18faf84c",
+      "test_protocol_sha256": "29f8f729133bb675ae47218f40b7fa167ab9258740788a88ced23b2357f96f3c"
+    },
+    {
+      "loss": 0.45020277244549295,
+      "accuracy": 0.8062337662337662,
+      "f1": 0.7891893113894289,
+      "macro_ap": 0.9070448028993237,
+      "micro_ap": 0.8929122108123767,
+      "macro_auc": 0.8905684242178314,
+      "micro_auc": 0.8822653316512059,
+      "evaluated_relations": 82,
+      "samples": 96250,
+      "ablation_code": "M2",
+      "ablation_slug": "M2_cross_attn_wo_dustbin_ot",
+      "table_group": "table2_mechanisms",
+      "paper_name": "Cross-Attn (w/o Dustbin Partial-OT)",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 5,
+      "seed": 46,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.4559990308845221,
+        "accuracy": 0.8140176858653442,
+        "f1": 0.8039118960116419,
+        "macro_ap": 0.9298675297040092,
+        "micro_ap": 0.8924494376345012,
+        "macro_auc": 0.9181994465102956,
+        "micro_auc": 0.880731931044058,
+        "evaluated_relations": 83,
+        "samples": 85492
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table2_mechanisms/M2_cross_attn_wo_dustbin_ot/best_fold_5.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold5_4f0c09f909a3a2c9.npz",
+      "seconds": 17.316039562225342,
+      "test_checkpoint_sha256": "efcd730a498d6ad33913e5bfe1b4c67778890f41dfe056d431245c75b02a6269",
+      "test_protocol_sha256": "9b85ff2e6927fc60ab76a7595a3d7479838e345a947586d1830389663aa91351"
+    }
+  ]
+}

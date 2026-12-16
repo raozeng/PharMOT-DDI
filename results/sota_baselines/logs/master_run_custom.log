@@ -1,0 +1,178 @@
+========================================================================
+[START] 2026-12-04 14:59:14 +0800 | scope=custom | host=zeng-o | CUDA_VISIBLE_DEVICES=all
+[CMD]   python3 -B -u run.py all --skip-package --models MeTDDI --dataset twosides
+========================================================================
+[RESUME-SKIP] Verified full processed datasets already present in data/processed (all processed .pt tensors and SHA-256 digests verified).
+
+==================== [TWOSIDES] [1/1] BASELINE: MeTDDI (Nature Machine Intelligence 2024) =====================
+[MeTDDI] MeTDDI__twosides__warm__fold1 | mode=full | device=cuda (amp=True) | params=851,407 | train=3253882 val=807140 test=1024652 | epochs=100 batch_size=2048 | kb=smiles_only
+Epoch 001/100 | MeTDDI__twosides__warm__fold1 | lr=8.00e-04 | time=80.9s | tr_loss=0.3861 tr_acc=0.8149 | val_acc=0.8934 val_f1=0.8887 val_mAP=0.9685 val_mAUC=0.9624 | pat=0/12  [BEST]
+Epoch 002/100 | MeTDDI__twosides__warm__fold1 | lr=8.00e-04 | time=80.9s | tr_loss=0.2136 tr_acc=0.9112 | val_acc=0.9182 val_f1=0.9154 val_mAP=0.9789 val_mAUC=0.9740 | pat=0/12  [BEST]
+Epoch 003/100 | MeTDDI__twosides__warm__fold1 | lr=7.99e-04 | time=80.6s | tr_loss=0.1552 tr_acc=0.9379 | val_acc=0.9326 val_f1=0.9305 val_mAP=0.9834 val_mAUC=0.9786 | pat=0/12  [BEST]
+Epoch 004/100 | MeTDDI__twosides__warm__fold1 | lr=7.98e-04 | time=80.6s | tr_loss=0.1191 tr_acc=0.9537 | val_acc=0.9362 val_f1=0.9329 val_mAP=0.9851 val_mAUC=0.9803 | pat=0/12  [BEST]
+Epoch 005/100 | MeTDDI__twosides__warm__fold1 | lr=7.97e-04 | time=79.7s | tr_loss=0.0953 tr_acc=0.9639 | val_acc=0.9409 val_f1=0.9377 val_mAP=0.9864 val_mAUC=0.9817 | pat=0/12  [BEST]
+Epoch 006/100 | MeTDDI__twosides__warm__fold1 | lr=7.95e-04 | time=80.5s | tr_loss=0.0782 tr_acc=0.9707 | val_acc=0.9391 val_f1=0.9354 val_mAP=0.9871 val_mAUC=0.9826 | pat=1/12
+Epoch 007/100 | MeTDDI__twosides__warm__fold1 | lr=7.93e-04 | time=80.7s | tr_loss=0.0663 tr_acc=0.9755 | val_acc=0.9407 val_f1=0.9372 val_mAP=0.9877 val_mAUC=0.9833 | pat=2/12
+Epoch 008/100 | MeTDDI__twosides__warm__fold1 | lr=7.90e-04 | time=80.9s | tr_loss=0.0573 tr_acc=0.9789 | val_acc=0.9406 val_f1=0.9370 val_mAP=0.9878 val_mAUC=0.9834 | pat=3/12
+Epoch 009/100 | MeTDDI__twosides__warm__fold1 | lr=7.87e-04 | time=81.5s | tr_loss=0.0506 tr_acc=0.9815 | val_acc=0.9396 val_f1=0.9359 val_mAP=0.9882 val_mAUC=0.9836 | pat=4/12
+Epoch 010/100 | MeTDDI__twosides__warm__fold1 | lr=7.84e-04 | time=81.3s | tr_loss=0.0448 tr_acc=0.9837 | val_acc=0.9411 val_f1=0.9375 val_mAP=0.9880 val_mAUC=0.9833 | pat=0/12  [BEST]
+Epoch 011/100 | MeTDDI__twosides__warm__fold1 | lr=7.80e-04 | time=81.2s | tr_loss=0.0408 tr_acc=0.9852 | val_acc=0.9417 val_f1=0.9382 val_mAP=0.9884 val_mAUC=0.9838 | pat=0/12  [BEST]
+Epoch 012/100 | MeTDDI__twosides__warm__fold1 | lr=7.76e-04 | time=80.9s | tr_loss=0.0372 tr_acc=0.9865 | val_acc=0.9420 val_f1=0.9384 val_mAP=0.9891 val_mAUC=0.9847 | pat=0/12  [BEST]
+Epoch 013/100 | MeTDDI__twosides__warm__fold1 | lr=7.72e-04 | time=81.1s | tr_loss=0.0342 tr_acc=0.9877 | val_acc=0.9407 val_f1=0.9370 val_mAP=0.9888 val_mAUC=0.9843 | pat=1/12
+Epoch 014/100 | MeTDDI__twosides__warm__fold1 | lr=7.67e-04 | time=81.4s | tr_loss=0.0318 tr_acc=0.9885 | val_acc=0.9393 val_f1=0.9354 val_mAP=0.9887 val_mAUC=0.9841 | pat=2/12
+Epoch 015/100 | MeTDDI__twosides__warm__fold1 | lr=7.62e-04 | time=81.0s | tr_loss=0.0295 tr_acc=0.9894 | val_acc=0.9413 val_f1=0.9378 val_mAP=0.9888 val_mAUC=0.9842 | pat=3/12
+Epoch 016/100 | MeTDDI__twosides__warm__fold1 | lr=7.56e-04 | time=81.3s | tr_loss=0.0275 tr_acc=0.9902 | val_acc=0.9438 val_f1=0.9405 val_mAP=0.9896 val_mAUC=0.9854 | pat=0/12  [BEST]
+Epoch 017/100 | MeTDDI__twosides__warm__fold1 | lr=7.51e-04 | time=80.8s | tr_loss=0.0259 tr_acc=0.9907 | val_acc=0.9395 val_f1=0.9356 val_mAP=0.9891 val_mAUC=0.9845 | pat=1/12
+Epoch 018/100 | MeTDDI__twosides__warm__fold1 | lr=7.44e-04 | time=82.4s | tr_loss=0.0245 tr_acc=0.9913 | val_acc=0.9407 val_f1=0.9370 val_mAP=0.9895 val_mAUC=0.9852 | pat=2/12
+Epoch 019/100 | MeTDDI__twosides__warm__fold1 | lr=7.38e-04 | time=84.1s | tr_loss=0.0231 tr_acc=0.9918 | val_acc=0.9420 val_f1=0.9385 val_mAP=0.9896 val_mAUC=0.9852 | pat=3/12
+Epoch 020/100 | MeTDDI__twosides__warm__fold1 | lr=7.31e-04 | time=83.2s | tr_loss=0.0219 tr_acc=0.9922 | val_acc=0.9414 val_f1=0.9378 val_mAP=0.9897 val_mAUC=0.9853 | pat=4/12
+Epoch 021/100 | MeTDDI__twosides__warm__fold1 | lr=7.24e-04 | time=83.0s | tr_loss=0.0210 tr_acc=0.9925 | val_acc=0.9426 val_f1=0.9391 val_mAP=0.9900 val_mAUC=0.9858 | pat=5/12
+Epoch 022/100 | MeTDDI__twosides__warm__fold1 | lr=7.16e-04 | time=85.0s | tr_loss=0.0200 tr_acc=0.9929 | val_acc=0.9410 val_f1=0.9373 val_mAP=0.9899 val_mAUC=0.9856 | pat=6/12
+Epoch 023/100 | MeTDDI__twosides__warm__fold1 | lr=7.08e-04 | time=84.4s | tr_loss=0.0190 tr_acc=0.9933 | val_acc=0.9420 val_f1=0.9384 val_mAP=0.9894 val_mAUC=0.9847 | pat=7/12
+Epoch 024/100 | MeTDDI__twosides__warm__fold1 | lr=7.00e-04 | time=85.9s | tr_loss=0.0185 tr_acc=0.9935 | val_acc=0.9393 val_f1=0.9354 val_mAP=0.9899 val_mAUC=0.9857 | pat=8/12
+Epoch 025/100 | MeTDDI__twosides__warm__fold1 | lr=6.92e-04 | time=84.4s | tr_loss=0.0174 tr_acc=0.9938 | val_acc=0.9407 val_f1=0.9369 val_mAP=0.9899 val_mAUC=0.9855 | pat=9/12
+Epoch 026/100 | MeTDDI__twosides__warm__fold1 | lr=6.83e-04 | time=84.3s | tr_loss=0.0167 tr_acc=0.9941 | val_acc=0.9395 val_f1=0.9356 val_mAP=0.9893 val_mAUC=0.9847 | pat=10/12
+Epoch 027/100 | MeTDDI__twosides__warm__fold1 | lr=6.74e-04 | time=84.1s | tr_loss=0.0161 tr_acc=0.9943 | val_acc=0.9408 val_f1=0.9371 val_mAP=0.9900 val_mAUC=0.9856 | pat=11/12
+Epoch 028/100 | MeTDDI__twosides__warm__fold1 | lr=6.65e-04 | time=84.1s | tr_loss=0.0155 tr_acc=0.9945 | val_acc=0.9393 val_f1=0.9354 val_mAP=0.9901 val_mAUC=0.9857 | pat=12/12
+[MeTDDI__twosides__warm__fold1] Early stopping at epoch 28.
+[DONE] MeTDDI__twosides__warm__fold1 | best_epoch=16 | best_val_acc=0.9438 | saved=checkpoints/best_MeTDDI_twosides_warm_fold1.pth (+ checkpoints/best.pth)
+
+[TEST COMPLETE] [MeTDDI] twosides/warm fold=1 | best_epoch=16 | samples=1024652 | time=11.7s
+Stage           loss      acc       F1  macroAP  microAP macroAUC  patience
+Test          0.2777   0.9466   0.9437   0.9899   0.9892   0.9860        --
+[MeTDDI] MeTDDI__twosides__warm__fold2 | mode=full | device=cuda (amp=True) | params=851,407 | train=3249160 val=810144 test=1026508 | epochs=100 batch_size=2048 | kb=smiles_only
+Epoch 001/100 | MeTDDI__twosides__warm__fold2 | lr=8.00e-04 | time=82.9s | tr_loss=0.3801 tr_acc=0.8206 | val_acc=0.8957 val_f1=0.8923 val_mAP=0.9692 val_mAUC=0.9635 | pat=0/12  [BEST]
+Epoch 002/100 | MeTDDI__twosides__warm__fold2 | lr=8.00e-04 | time=82.8s | tr_loss=0.2150 tr_acc=0.9105 | val_acc=0.9214 val_f1=0.9187 val_mAP=0.9808 val_mAUC=0.9763 | pat=0/12  [BEST]
+Epoch 003/100 | MeTDDI__twosides__warm__fold2 | lr=7.99e-04 | time=83.1s | tr_loss=0.1566 tr_acc=0.9371 | val_acc=0.9353 val_f1=0.9331 val_mAP=0.9848 val_mAUC=0.9806 | pat=0/12  [BEST]
+Epoch 004/100 | MeTDDI__twosides__warm__fold2 | lr=7.98e-04 | time=84.0s | tr_loss=0.1206 tr_acc=0.9529 | val_acc=0.9418 val_f1=0.9395 val_mAP=0.9868 val_mAUC=0.9829 | pat=0/12  [BEST]
+Epoch 005/100 | MeTDDI__twosides__warm__fold2 | lr=7.97e-04 | time=83.7s | tr_loss=0.0965 tr_acc=0.9631 | val_acc=0.9428 val_f1=0.9399 val_mAP=0.9877 val_mAUC=0.9837 | pat=0/12  [BEST]
+Epoch 006/100 | MeTDDI__twosides__warm__fold2 | lr=7.95e-04 | time=84.2s | tr_loss=0.0793 tr_acc=0.9702 | val_acc=0.9456 val_f1=0.9429 val_mAP=0.9887 val_mAUC=0.9850 | pat=0/12  [BEST]
+Epoch 007/100 | MeTDDI__twosides__warm__fold2 | lr=7.93e-04 | time=85.0s | tr_loss=0.0675 tr_acc=0.9748 | val_acc=0.9445 val_f1=0.9414 val_mAP=0.9887 val_mAUC=0.9846 | pat=1/12
+Epoch 008/100 | MeTDDI__twosides__warm__fold2 | lr=7.90e-04 | time=84.8s | tr_loss=0.0587 tr_acc=0.9784 | val_acc=0.9471 val_f1=0.9444 val_mAP=0.9891 val_mAUC=0.9850 | pat=0/12  [BEST]
+Epoch 009/100 | MeTDDI__twosides__warm__fold2 | lr=7.87e-04 | time=85.5s | tr_loss=0.0517 tr_acc=0.9810 | val_acc=0.9459 val_f1=0.9430 val_mAP=0.9895 val_mAUC=0.9857 | pat=1/12
+Epoch 010/100 | MeTDDI__twosides__warm__fold2 | lr=7.84e-04 | time=84.2s | tr_loss=0.0464 tr_acc=0.9831 | val_acc=0.9456 val_f1=0.9426 val_mAP=0.9893 val_mAUC=0.9852 | pat=2/12
+Epoch 011/100 | MeTDDI__twosides__warm__fold2 | lr=7.80e-04 | time=83.9s | tr_loss=0.0424 tr_acc=0.9846 | val_acc=0.9465 val_f1=0.9436 val_mAP=0.9898 val_mAUC=0.9858 | pat=3/12
+Epoch 012/100 | MeTDDI__twosides__warm__fold2 | lr=7.76e-04 | time=84.7s | tr_loss=0.0383 tr_acc=0.9862 | val_acc=0.9455 val_f1=0.9424 val_mAP=0.9895 val_mAUC=0.9853 | pat=4/12
+Epoch 013/100 | MeTDDI__twosides__warm__fold2 | lr=7.72e-04 | time=83.4s | tr_loss=0.0359 tr_acc=0.9870 | val_acc=0.9448 val_f1=0.9416 val_mAP=0.9900 val_mAUC=0.9860 | pat=5/12
+Epoch 014/100 | MeTDDI__twosides__warm__fold2 | lr=7.67e-04 | time=83.8s | tr_loss=0.0331 tr_acc=0.9880 | val_acc=0.9462 val_f1=0.9432 val_mAP=0.9902 val_mAUC=0.9864 | pat=6/12
+Epoch 015/100 | MeTDDI__twosides__warm__fold2 | lr=7.62e-04 | time=85.4s | tr_loss=0.0308 tr_acc=0.9890 | val_acc=0.9471 val_f1=0.9442 val_mAP=0.9903 val_mAUC=0.9864 | pat=7/12
+Epoch 016/100 | MeTDDI__twosides__warm__fold2 | lr=7.56e-04 | time=83.2s | tr_loss=0.0290 tr_acc=0.9896 | val_acc=0.9446 val_f1=0.9414 val_mAP=0.9905 val_mAUC=0.9866 | pat=8/12
+Epoch 017/100 | MeTDDI__twosides__warm__fold2 | lr=7.51e-04 | time=83.8s | tr_loss=0.0273 tr_acc=0.9903 | val_acc=0.9455 val_f1=0.9424 val_mAP=0.9906 val_mAUC=0.9868 | pat=9/12
+Epoch 018/100 | MeTDDI__twosides__warm__fold2 | lr=7.44e-04 | time=85.0s | tr_loss=0.0260 tr_acc=0.9907 | val_acc=0.9469 val_f1=0.9440 val_mAP=0.9906 val_mAUC=0.9866 | pat=10/12
+Epoch 019/100 | MeTDDI__twosides__warm__fold2 | lr=7.38e-04 | time=84.7s | tr_loss=0.0245 tr_acc=0.9912 | val_acc=0.9494 val_f1=0.9468 val_mAP=0.9912 val_mAUC=0.9875 | pat=0/12  [BEST]
+Epoch 020/100 | MeTDDI__twosides__warm__fold2 | lr=7.31e-04 | time=84.2s | tr_loss=0.0233 tr_acc=0.9917 | val_acc=0.9484 val_f1=0.9456 val_mAP=0.9910 val_mAUC=0.9871 | pat=1/12
+Epoch 021/100 | MeTDDI__twosides__warm__fold2 | lr=7.24e-04 | time=83.8s | tr_loss=0.0222 tr_acc=0.9921 | val_acc=0.9447 val_f1=0.9414 val_mAP=0.9910 val_mAUC=0.9873 | pat=2/12
+Epoch 022/100 | MeTDDI__twosides__warm__fold2 | lr=7.16e-04 | time=85.2s | tr_loss=0.0213 tr_acc=0.9924 | val_acc=0.9487 val_f1=0.9460 val_mAP=0.9913 val_mAUC=0.9877 | pat=3/12
+Epoch 023/100 | MeTDDI__twosides__warm__fold2 | lr=7.08e-04 | time=83.8s | tr_loss=0.0204 tr_acc=0.9928 | val_acc=0.9466 val_f1=0.9436 val_mAP=0.9909 val_mAUC=0.9871 | pat=4/12
+Epoch 024/100 | MeTDDI__twosides__warm__fold2 | lr=7.00e-04 | time=85.0s | tr_loss=0.0193 tr_acc=0.9931 | val_acc=0.9469 val_f1=0.9440 val_mAP=0.9913 val_mAUC=0.9877 | pat=5/12
+Epoch 025/100 | MeTDDI__twosides__warm__fold2 | lr=6.92e-04 | time=82.7s | tr_loss=0.0185 tr_acc=0.9934 | val_acc=0.9485 val_f1=0.9457 val_mAP=0.9911 val_mAUC=0.9875 | pat=6/12
+Epoch 026/100 | MeTDDI__twosides__warm__fold2 | lr=6.83e-04 | time=84.9s | tr_loss=0.0179 tr_acc=0.9937 | val_acc=0.9484 val_f1=0.9456 val_mAP=0.9910 val_mAUC=0.9872 | pat=7/12
+Epoch 027/100 | MeTDDI__twosides__warm__fold2 | lr=6.74e-04 | time=83.5s | tr_loss=0.0172 tr_acc=0.9939 | val_acc=0.9468 val_f1=0.9438 val_mAP=0.9914 val_mAUC=0.9879 | pat=8/12
+Epoch 028/100 | MeTDDI__twosides__warm__fold2 | lr=6.65e-04 | time=85.4s | tr_loss=0.0166 tr_acc=0.9942 | val_acc=0.9453 val_f1=0.9421 val_mAP=0.9910 val_mAUC=0.9871 | pat=9/12
+Epoch 029/100 | MeTDDI__twosides__warm__fold2 | lr=6.55e-04 | time=89.9s | tr_loss=0.0159 tr_acc=0.9944 | val_acc=0.9475 val_f1=0.9446 val_mAP=0.9916 val_mAUC=0.9879 | pat=10/12
+Epoch 030/100 | MeTDDI__twosides__warm__fold2 | lr=6.45e-04 | time=114.0s | tr_loss=0.0154 tr_acc=0.9946 | val_acc=0.9474 val_f1=0.9444 val_mAP=0.9915 val_mAUC=0.9879 | pat=11/12
+Epoch 031/100 | MeTDDI__twosides__warm__fold2 | lr=6.35e-04 | time=114.3s | tr_loss=0.0147 tr_acc=0.9948 | val_acc=0.9475 val_f1=0.9446 val_mAP=0.9919 val_mAUC=0.9884 | pat=12/12
+[MeTDDI__twosides__warm__fold2] Early stopping at epoch 31.
+[DONE] MeTDDI__twosides__warm__fold2 | best_epoch=19 | best_val_acc=0.9494 | saved=checkpoints/best_MeTDDI_twosides_warm_fold2.pth (+ checkpoints/best.pth)
+
+[TEST COMPLETE] [MeTDDI] twosides/warm fold=2 | best_epoch=19 | samples=1026508 | time=10.6s
+Stage           loss      acc       F1  macroAP  microAP macroAUC  patience
+Test          0.2777   0.9482   0.9454   0.9904   0.9898   0.9862        --
+[MeTDDI] MeTDDI__twosides__warm__fold3 | mode=full | device=cuda (amp=True) | params=851,407 | train=3257454 val=811832 test=1016396 | epochs=100 batch_size=2048 | kb=smiles_only
+Epoch 001/100 | MeTDDI__twosides__warm__fold3 | lr=8.00e-04 | time=114.4s | tr_loss=0.3811 tr_acc=0.8190 | val_acc=0.8938 val_f1=0.8906 val_mAP=0.9677 val_mAUC=0.9608 | pat=0/12  [BEST]
+Epoch 002/100 | MeTDDI__twosides__warm__fold3 | lr=8.00e-04 | time=114.5s | tr_loss=0.2186 tr_acc=0.9087 | val_acc=0.9167 val_f1=0.9140 val_mAP=0.9785 val_mAUC=0.9734 | pat=0/12  [BEST]
+Epoch 003/100 | MeTDDI__twosides__warm__fold3 | lr=7.99e-04 | time=114.6s | tr_loss=0.1595 tr_acc=0.9360 | val_acc=0.9306 val_f1=0.9276 val_mAP=0.9830 val_mAUC=0.9783 | pat=0/12  [BEST]
+Epoch 004/100 | MeTDDI__twosides__warm__fold3 | lr=7.98e-04 | time=114.4s | tr_loss=0.1231 tr_acc=0.9519 | val_acc=0.9352 val_f1=0.9318 val_mAP=0.9846 val_mAUC=0.9798 | pat=0/12  [BEST]
+Epoch 005/100 | MeTDDI__twosides__warm__fold3 | lr=7.97e-04 | time=114.4s | tr_loss=0.0983 tr_acc=0.9623 | val_acc=0.9414 val_f1=0.9385 val_mAP=0.9865 val_mAUC=0.9820 | pat=0/12  [BEST]
+Epoch 006/100 | MeTDDI__twosides__warm__fold3 | lr=7.95e-04 | time=114.7s | tr_loss=0.0810 tr_acc=0.9694 | val_acc=0.9389 val_f1=0.9353 val_mAP=0.9871 val_mAUC=0.9827 | pat=1/12
+Epoch 007/100 | MeTDDI__twosides__warm__fold3 | lr=7.93e-04 | time=114.5s | tr_loss=0.0681 tr_acc=0.9747 | val_acc=0.9408 val_f1=0.9374 val_mAP=0.9875 val_mAUC=0.9830 | pat=2/12
+Epoch 008/100 | MeTDDI__twosides__warm__fold3 | lr=7.90e-04 | time=114.1s | tr_loss=0.0588 tr_acc=0.9782 | val_acc=0.9433 val_f1=0.9401 val_mAP=0.9885 val_mAUC=0.9843 | pat=0/12  [BEST]
+Epoch 009/100 | MeTDDI__twosides__warm__fold3 | lr=7.87e-04 | time=114.1s | tr_loss=0.0516 tr_acc=0.9810 | val_acc=0.9438 val_f1=0.9406 val_mAP=0.9886 val_mAUC=0.9843 | pat=0/12  [BEST]
+Epoch 010/100 | MeTDDI__twosides__warm__fold3 | lr=7.84e-04 | time=114.2s | tr_loss=0.0462 tr_acc=0.9831 | val_acc=0.9420 val_f1=0.9385 val_mAP=0.9888 val_mAUC=0.9847 | pat=1/12
+Epoch 011/100 | MeTDDI__twosides__warm__fold3 | lr=7.80e-04 | time=114.4s | tr_loss=0.0416 tr_acc=0.9849 | val_acc=0.9403 val_f1=0.9366 val_mAP=0.9890 val_mAUC=0.9848 | pat=2/12
+Epoch 012/100 | MeTDDI__twosides__warm__fold3 | lr=7.76e-04 | time=114.3s | tr_loss=0.0378 tr_acc=0.9863 | val_acc=0.9465 val_f1=0.9436 val_mAP=0.9895 val_mAUC=0.9855 | pat=0/12  [BEST]
+Epoch 013/100 | MeTDDI__twosides__warm__fold3 | lr=7.72e-04 | time=114.2s | tr_loss=0.0349 tr_acc=0.9874 | val_acc=0.9446 val_f1=0.9415 val_mAP=0.9891 val_mAUC=0.9846 | pat=1/12
+Epoch 014/100 | MeTDDI__twosides__warm__fold3 | lr=7.67e-04 | time=114.2s | tr_loss=0.0324 tr_acc=0.9883 | val_acc=0.9418 val_f1=0.9382 val_mAP=0.9894 val_mAUC=0.9851 | pat=2/12
+Epoch 015/100 | MeTDDI__twosides__warm__fold3 | lr=7.62e-04 | time=114.1s | tr_loss=0.0301 tr_acc=0.9892 | val_acc=0.9422 val_f1=0.9387 val_mAP=0.9894 val_mAUC=0.9850 | pat=3/12
+Epoch 016/100 | MeTDDI__twosides__warm__fold3 | lr=7.56e-04 | time=114.4s | tr_loss=0.0281 tr_acc=0.9899 | val_acc=0.9446 val_f1=0.9413 val_mAP=0.9896 val_mAUC=0.9852 | pat=4/12
+Epoch 017/100 | MeTDDI__twosides__warm__fold3 | lr=7.51e-04 | time=114.4s | tr_loss=0.0267 tr_acc=0.9904 | val_acc=0.9418 val_f1=0.9383 val_mAP=0.9895 val_mAUC=0.9850 | pat=5/12
+Epoch 018/100 | MeTDDI__twosides__warm__fold3 | lr=7.44e-04 | time=114.1s | tr_loss=0.0249 tr_acc=0.9911 | val_acc=0.9423 val_f1=0.9388 val_mAP=0.9900 val_mAUC=0.9857 | pat=6/12
+Epoch 019/100 | MeTDDI__twosides__warm__fold3 | lr=7.38e-04 | time=114.1s | tr_loss=0.0235 tr_acc=0.9916 | val_acc=0.9429 val_f1=0.9394 val_mAP=0.9898 val_mAUC=0.9854 | pat=7/12
+Epoch 020/100 | MeTDDI__twosides__warm__fold3 | lr=7.31e-04 | time=114.1s | tr_loss=0.0223 tr_acc=0.9920 | val_acc=0.9409 val_f1=0.9372 val_mAP=0.9899 val_mAUC=0.9856 | pat=8/12
+Epoch 021/100 | MeTDDI__twosides__warm__fold3 | lr=7.24e-04 | time=114.4s | tr_loss=0.0215 tr_acc=0.9923 | val_acc=0.9411 val_f1=0.9374 val_mAP=0.9898 val_mAUC=0.9854 | pat=9/12
+Epoch 022/100 | MeTDDI__twosides__warm__fold3 | lr=7.16e-04 | time=114.3s | tr_loss=0.0205 tr_acc=0.9927 | val_acc=0.9394 val_f1=0.9355 val_mAP=0.9899 val_mAUC=0.9852 | pat=10/12
+Epoch 023/100 | MeTDDI__twosides__warm__fold3 | lr=7.08e-04 | time=114.2s | tr_loss=0.0192 tr_acc=0.9932 | val_acc=0.9422 val_f1=0.9386 val_mAP=0.9902 val_mAUC=0.9861 | pat=11/12
+Epoch 024/100 | MeTDDI__twosides__warm__fold3 | lr=7.00e-04 | time=114.3s | tr_loss=0.0185 tr_acc=0.9934 | val_acc=0.9428 val_f1=0.9393 val_mAP=0.9907 val_mAUC=0.9865 | pat=12/12
+[MeTDDI__twosides__warm__fold3] Early stopping at epoch 24.
+[DONE] MeTDDI__twosides__warm__fold3 | best_epoch=12 | best_val_acc=0.9465 | saved=checkpoints/best_MeTDDI_twosides_warm_fold3.pth (+ checkpoints/best.pth)
+
+[TEST COMPLETE] [MeTDDI] twosides/warm fold=3 | best_epoch=12 | samples=1016396 | time=11.0s
+Stage           loss      acc       F1  macroAP  microAP macroAUC  patience
+Test          0.2411   0.9471   0.9442   0.9899   0.9892   0.9860        --
+[MeTDDI] MeTDDI__twosides__warm__fold4 | mode=full | device=cuda (amp=True) | params=851,407 | train=3257394 val=820166 test=1007972 | epochs=100 batch_size=2048 | kb=smiles_only
+Epoch 001/100 | MeTDDI__twosides__warm__fold4 | lr=8.00e-04 | time=114.3s | tr_loss=0.3860 tr_acc=0.8155 | val_acc=0.8928 val_f1=0.8921 val_mAP=0.9681 val_mAUC=0.9619 | pat=0/12  [BEST]
+Epoch 002/100 | MeTDDI__twosides__warm__fold4 | lr=8.00e-04 | time=113.2s | tr_loss=0.2160 tr_acc=0.9101 | val_acc=0.9215 val_f1=0.9185 val_mAP=0.9802 val_mAUC=0.9754 | pat=0/12  [BEST]
+Epoch 003/100 | MeTDDI__twosides__warm__fold4 | lr=7.99e-04 | time=113.6s | tr_loss=0.1571 tr_acc=0.9370 | val_acc=0.9345 val_f1=0.9323 val_mAP=0.9844 val_mAUC=0.9801 | pat=0/12  [BEST]
+Epoch 004/100 | MeTDDI__twosides__warm__fold4 | lr=7.98e-04 | time=114.3s | tr_loss=0.1211 tr_acc=0.9528 | val_acc=0.9361 val_f1=0.9330 val_mAP=0.9855 val_mAUC=0.9812 | pat=0/12  [BEST]
+Epoch 005/100 | MeTDDI__twosides__warm__fold4 | lr=7.97e-04 | time=114.1s | tr_loss=0.0972 tr_acc=0.9629 | val_acc=0.9415 val_f1=0.9386 val_mAP=0.9861 val_mAUC=0.9815 | pat=0/12  [BEST]
+Epoch 006/100 | MeTDDI__twosides__warm__fold4 | lr=7.95e-04 | time=114.1s | tr_loss=0.0808 tr_acc=0.9696 | val_acc=0.9419 val_f1=0.9387 val_mAP=0.9873 val_mAUC=0.9828 | pat=0/12  [BEST]
+Epoch 007/100 | MeTDDI__twosides__warm__fold4 | lr=7.93e-04 | time=114.2s | tr_loss=0.0689 tr_acc=0.9743 | val_acc=0.9431 val_f1=0.9400 val_mAP=0.9873 val_mAUC=0.9827 | pat=0/12  [BEST]
+Epoch 008/100 | MeTDDI__twosides__warm__fold4 | lr=7.90e-04 | time=113.6s | tr_loss=0.0599 tr_acc=0.9779 | val_acc=0.9452 val_f1=0.9423 val_mAP=0.9880 val_mAUC=0.9837 | pat=0/12  [BEST]
+Epoch 009/100 | MeTDDI__twosides__warm__fold4 | lr=7.87e-04 | time=114.4s | tr_loss=0.0534 tr_acc=0.9804 | val_acc=0.9406 val_f1=0.9370 val_mAP=0.9881 val_mAUC=0.9835 | pat=1/12
+Epoch 010/100 | MeTDDI__twosides__warm__fold4 | lr=7.84e-04 | time=114.1s | tr_loss=0.0482 tr_acc=0.9825 | val_acc=0.9443 val_f1=0.9412 val_mAP=0.9884 val_mAUC=0.9838 | pat=2/12
+Epoch 011/100 | MeTDDI__twosides__warm__fold4 | lr=7.80e-04 | time=114.5s | tr_loss=0.0438 tr_acc=0.9842 | val_acc=0.9423 val_f1=0.9389 val_mAP=0.9886 val_mAUC=0.9840 | pat=3/12
+Epoch 012/100 | MeTDDI__twosides__warm__fold4 | lr=7.76e-04 | time=114.3s | tr_loss=0.0400 tr_acc=0.9855 | val_acc=0.9466 val_f1=0.9437 val_mAP=0.9890 val_mAUC=0.9845 | pat=0/12  [BEST]
+Epoch 013/100 | MeTDDI__twosides__warm__fold4 | lr=7.72e-04 | time=113.7s | tr_loss=0.0368 tr_acc=0.9867 | val_acc=0.9435 val_f1=0.9401 val_mAP=0.9890 val_mAUC=0.9847 | pat=1/12
+Epoch 014/100 | MeTDDI__twosides__warm__fold4 | lr=7.67e-04 | time=114.4s | tr_loss=0.0347 tr_acc=0.9875 | val_acc=0.9446 val_f1=0.9414 val_mAP=0.9893 val_mAUC=0.9851 | pat=2/12
+Epoch 015/100 | MeTDDI__twosides__warm__fold4 | lr=7.62e-04 | time=114.2s | tr_loss=0.0321 tr_acc=0.9884 | val_acc=0.9416 val_f1=0.9380 val_mAP=0.9896 val_mAUC=0.9854 | pat=3/12
+Epoch 016/100 | MeTDDI__twosides__warm__fold4 | lr=7.56e-04 | time=114.1s | tr_loss=0.0299 tr_acc=0.9893 | val_acc=0.9454 val_f1=0.9423 val_mAP=0.9898 val_mAUC=0.9856 | pat=4/12
+Epoch 017/100 | MeTDDI__twosides__warm__fold4 | lr=7.51e-04 | time=114.4s | tr_loss=0.0285 tr_acc=0.9898 | val_acc=0.9450 val_f1=0.9419 val_mAP=0.9902 val_mAUC=0.9862 | pat=5/12
+Epoch 018/100 | MeTDDI__twosides__warm__fold4 | lr=7.44e-04 | time=113.6s | tr_loss=0.0272 tr_acc=0.9903 | val_acc=0.9430 val_f1=0.9396 val_mAP=0.9898 val_mAUC=0.9855 | pat=6/12
+Epoch 019/100 | MeTDDI__twosides__warm__fold4 | lr=7.38e-04 | time=114.4s | tr_loss=0.0255 tr_acc=0.9908 | val_acc=0.9427 val_f1=0.9392 val_mAP=0.9897 val_mAUC=0.9854 | pat=7/12
+Epoch 020/100 | MeTDDI__twosides__warm__fold4 | lr=7.31e-04 | time=114.2s | tr_loss=0.0240 tr_acc=0.9915 | val_acc=0.9465 val_f1=0.9435 val_mAP=0.9902 val_mAUC=0.9860 | pat=8/12
+Epoch 021/100 | MeTDDI__twosides__warm__fold4 | lr=7.24e-04 | time=114.2s | tr_loss=0.0231 tr_acc=0.9917 | val_acc=0.9412 val_f1=0.9375 val_mAP=0.9904 val_mAUC=0.9864 | pat=9/12
+Epoch 022/100 | MeTDDI__twosides__warm__fold4 | lr=7.16e-04 | time=114.2s | tr_loss=0.0219 tr_acc=0.9922 | val_acc=0.9440 val_f1=0.9407 val_mAP=0.9902 val_mAUC=0.9859 | pat=10/12
+Epoch 023/100 | MeTDDI__twosides__warm__fold4 | lr=7.08e-04 | time=113.7s | tr_loss=0.0210 tr_acc=0.9925 | val_acc=0.9457 val_f1=0.9426 val_mAP=0.9900 val_mAUC=0.9856 | pat=11/12
+Epoch 024/100 | MeTDDI__twosides__warm__fold4 | lr=7.00e-04 | time=114.4s | tr_loss=0.0200 tr_acc=0.9928 | val_acc=0.9447 val_f1=0.9415 val_mAP=0.9905 val_mAUC=0.9864 | pat=12/12
+[MeTDDI__twosides__warm__fold4] Early stopping at epoch 24.
+[DONE] MeTDDI__twosides__warm__fold4 | best_epoch=12 | best_val_acc=0.9466 | saved=checkpoints/best_MeTDDI_twosides_warm_fold4.pth (+ checkpoints/best.pth)
+
+[TEST COMPLETE] [MeTDDI] twosides/warm fold=4 | best_epoch=12 | samples=1007972 | time=10.6s
+Stage           loss      acc       F1  macroAP  microAP macroAUC  patience
+Test          0.2387   0.9457   0.9427   0.9896   0.9888   0.9856        --
+[MeTDDI] MeTDDI__twosides__warm__fold5 | mode=full | device=cuda (amp=True) | params=851,407 | train=3261806 val=814136 test=1009812 | epochs=100 batch_size=2048 | kb=smiles_only
+Epoch 001/100 | MeTDDI__twosides__warm__fold5 | lr=8.00e-04 | time=114.1s | tr_loss=0.3812 tr_acc=0.8181 | val_acc=0.8929 val_f1=0.8940 val_mAP=0.9696 val_mAUC=0.9637 | pat=0/12  [BEST]
+Epoch 002/100 | MeTDDI__twosides__warm__fold5 | lr=8.00e-04 | time=114.7s | tr_loss=0.2144 tr_acc=0.9108 | val_acc=0.9248 val_f1=0.9217 val_mAP=0.9819 val_mAUC=0.9776 | pat=0/12  [BEST]
+Epoch 003/100 | MeTDDI__twosides__warm__fold5 | lr=7.99e-04 | time=114.3s | tr_loss=0.1563 tr_acc=0.9371 | val_acc=0.9357 val_f1=0.9332 val_mAP=0.9849 val_mAUC=0.9809 | pat=0/12  [BEST]
+Epoch 004/100 | MeTDDI__twosides__warm__fold5 | lr=7.98e-04 | time=114.4s | tr_loss=0.1202 tr_acc=0.9530 | val_acc=0.9370 val_f1=0.9336 val_mAP=0.9861 val_mAUC=0.9820 | pat=0/12  [BEST]
+Epoch 005/100 | MeTDDI__twosides__warm__fold5 | lr=7.97e-04 | time=113.7s | tr_loss=0.0960 tr_acc=0.9634 | val_acc=0.9401 val_f1=0.9369 val_mAP=0.9872 val_mAUC=0.9832 | pat=0/12  [BEST]
+Epoch 006/100 | MeTDDI__twosides__warm__fold5 | lr=7.95e-04 | time=114.5s | tr_loss=0.0789 tr_acc=0.9704 | val_acc=0.9388 val_f1=0.9352 val_mAP=0.9876 val_mAUC=0.9835 | pat=1/12
+Epoch 007/100 | MeTDDI__twosides__warm__fold5 | lr=7.93e-04 | time=114.4s | tr_loss=0.0669 tr_acc=0.9751 | val_acc=0.9429 val_f1=0.9397 val_mAP=0.9881 val_mAUC=0.9840 | pat=0/12  [BEST]
+Epoch 008/100 | MeTDDI__twosides__warm__fold5 | lr=7.90e-04 | time=114.4s | tr_loss=0.0577 tr_acc=0.9787 | val_acc=0.9436 val_f1=0.9405 val_mAP=0.9889 val_mAUC=0.9850 | pat=0/12  [BEST]
+Epoch 009/100 | MeTDDI__twosides__warm__fold5 | lr=7.87e-04 | time=114.4s | tr_loss=0.0507 tr_acc=0.9814 | val_acc=0.9423 val_f1=0.9389 val_mAP=0.9888 val_mAUC=0.9846 | pat=1/12
+Epoch 010/100 | MeTDDI__twosides__warm__fold5 | lr=7.84e-04 | time=114.1s | tr_loss=0.0457 tr_acc=0.9834 | val_acc=0.9460 val_f1=0.9430 val_mAP=0.9893 val_mAUC=0.9854 | pat=0/12  [BEST]
+Epoch 011/100 | MeTDDI__twosides__warm__fold5 | lr=7.80e-04 | time=114.6s | tr_loss=0.0410 tr_acc=0.9851 | val_acc=0.9427 val_f1=0.9393 val_mAP=0.9889 val_mAUC=0.9844 | pat=1/12
+Epoch 012/100 | MeTDDI__twosides__warm__fold5 | lr=7.76e-04 | time=114.2s | tr_loss=0.0374 tr_acc=0.9865 | val_acc=0.9425 val_f1=0.9391 val_mAP=0.9896 val_mAUC=0.9855 | pat=2/12
+Epoch 013/100 | MeTDDI__twosides__warm__fold5 | lr=7.72e-04 | time=114.4s | tr_loss=0.0341 tr_acc=0.9876 | val_acc=0.9439 val_f1=0.9407 val_mAP=0.9901 val_mAUC=0.9863 | pat=3/12
+Epoch 014/100 | MeTDDI__twosides__warm__fold5 | lr=7.67e-04 | time=114.4s | tr_loss=0.0318 tr_acc=0.9885 | val_acc=0.9416 val_f1=0.9380 val_mAP=0.9900 val_mAUC=0.9862 | pat=4/12
+Epoch 015/100 | MeTDDI__twosides__warm__fold5 | lr=7.62e-04 | time=113.7s | tr_loss=0.0294 tr_acc=0.9895 | val_acc=0.9433 val_f1=0.9400 val_mAP=0.9900 val_mAUC=0.9862 | pat=5/12
+Epoch 016/100 | MeTDDI__twosides__warm__fold5 | lr=7.56e-04 | time=114.6s | tr_loss=0.0276 tr_acc=0.9902 | val_acc=0.9471 val_f1=0.9442 val_mAP=0.9904 val_mAUC=0.9867 | pat=0/12  [BEST]
+Epoch 017/100 | MeTDDI__twosides__warm__fold5 | lr=7.51e-04 | time=114.2s | tr_loss=0.0258 tr_acc=0.9908 | val_acc=0.9438 val_f1=0.9405 val_mAP=0.9905 val_mAUC=0.9869 | pat=1/12
+Epoch 018/100 | MeTDDI__twosides__warm__fold5 | lr=7.44e-04 | time=114.4s | tr_loss=0.0244 tr_acc=0.9913 | val_acc=0.9448 val_f1=0.9416 val_mAP=0.9905 val_mAUC=0.9868 | pat=2/12
+Epoch 019/100 | MeTDDI__twosides__warm__fold5 | lr=7.38e-04 | time=114.4s | tr_loss=0.0231 tr_acc=0.9918 | val_acc=0.9439 val_f1=0.9406 val_mAP=0.9907 val_mAUC=0.9870 | pat=3/12
+Epoch 020/100 | MeTDDI__twosides__warm__fold5 | lr=7.31e-04 | time=114.0s | tr_loss=0.0221 tr_acc=0.9921 | val_acc=0.9412 val_f1=0.9375 val_mAP=0.9908 val_mAUC=0.9871 | pat=4/12
+Epoch 021/100 | MeTDDI__twosides__warm__fold5 | lr=7.24e-04 | time=114.9s | tr_loss=0.0207 tr_acc=0.9927 | val_acc=0.9463 val_f1=0.9433 val_mAP=0.9907 val_mAUC=0.9870 | pat=5/12
+Epoch 022/100 | MeTDDI__twosides__warm__fold5 | lr=7.16e-04 | time=114.3s | tr_loss=0.0198 tr_acc=0.9930 | val_acc=0.9410 val_f1=0.9373 val_mAP=0.9906 val_mAUC=0.9869 | pat=6/12
+Epoch 023/100 | MeTDDI__twosides__warm__fold5 | lr=7.08e-04 | time=114.3s | tr_loss=0.0190 tr_acc=0.9932 | val_acc=0.9471 val_f1=0.9442 val_mAP=0.9908 val_mAUC=0.9871 | pat=7/12
+Epoch 024/100 | MeTDDI__twosides__warm__fold5 | lr=7.00e-04 | time=114.4s | tr_loss=0.0181 tr_acc=0.9935 | val_acc=0.9434 val_f1=0.9401 val_mAP=0.9905 val_mAUC=0.9865 | pat=8/12
+Epoch 025/100 | MeTDDI__twosides__warm__fold5 | lr=6.92e-04 | time=114.0s | tr_loss=0.0173 tr_acc=0.9939 | val_acc=0.9434 val_f1=0.9400 val_mAP=0.9912 val_mAUC=0.9877 | pat=9/12
+Epoch 026/100 | MeTDDI__twosides__warm__fold5 | lr=6.83e-04 | time=114.6s | tr_loss=0.0165 tr_acc=0.9941 | val_acc=0.9397 val_f1=0.9358 val_mAP=0.9910 val_mAUC=0.9874 | pat=10/12
+Epoch 027/100 | MeTDDI__twosides__warm__fold5 | lr=6.74e-04 | time=114.3s | tr_loss=0.0159 tr_acc=0.9944 | val_acc=0.9452 val_f1=0.9420 val_mAP=0.9912 val_mAUC=0.9875 | pat=11/12
+Epoch 028/100 | MeTDDI__twosides__warm__fold5 | lr=6.65e-04 | time=114.4s | tr_loss=0.0153 tr_acc=0.9946 | val_acc=0.9417 val_f1=0.9381 val_mAP=0.9911 val_mAUC=0.9873 | pat=12/12
+[MeTDDI__twosides__warm__fold5] Early stopping at epoch 28.
+[DONE] MeTDDI__twosides__warm__fold5 | best_epoch=16 | best_val_acc=0.9471 | saved=checkpoints/best_MeTDDI_twosides_warm_fold5.pth (+ checkpoints/best.pth)
+
+[TEST COMPLETE] [MeTDDI] twosides/warm fold=5 | best_epoch=16 | samples=1009812 | time=11.1s
+Stage           loss      acc       F1  macroAP  microAP macroAUC  patience
+Test          0.2853   0.9440   0.9407   0.9893   0.9885   0.9848        --
+[FINISHED] 2026-12-04 18:56:53 +0800 | Scope custom completed successfully.

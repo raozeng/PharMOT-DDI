@@ -1,0 +1,57 @@
+\begin{table}[H]
+\centering
+\caption{Complete 5-fold per-fold test breakdown of \textbf{PharMOT-DDI} (16.12M trainable parameters, zero external pretraining) across all four benchmarks alongside the \textbf{ChemBERTa-77M Variant} (16.51M trainable + 77M frozen parameters) and net gain ($\Delta$).}
+\label{tab:per_fold_breakdown}
+\renewcommand{\arraystretch}{1.16}
+\setlength{\aboverulesep}{2.5pt}
+\setlength{\belowrulesep}{2.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+\textbf{Benchmark / Fold} & \textbf{Best Epoch} & \textbf{Acc (\%)} & \textbf{F1 (\%)} & \textbf{Macro-AP (\%)} & \textbf{Micro-AP (\%)} & \textbf{Macro-AUC (\%)} & \textbf{BCE Loss} \\
+\midrule
+\multicolumn{8}{l}{\textit{DrugBank Warm-Start (S0)}} \\
+\quad Fold 1 & 51 & 98.42 & 98.41 & 99.02 & 99.63 & 98.74 & 0.0662 \\
+\quad Fold 2 & 41 & 98.47 & 98.46 & 99.40 & 99.67 & 98.99 & 0.0645 \\
+\quad Fold 3 & 47 & 98.59 & 98.59 & 99.22 & 99.66 & 98.96 & 0.0631 \\
+\quad Fold 4 & 40 & 98.48 & 98.47 & 99.66 & 99.74 & 99.55 & 0.0641 \\
+\quad Fold 5 & 39 & 98.44 & 98.43 & 99.29 & 99.68 & 98.81 & 0.0657 \\
+\quad ChemBERTa-77M Variant (Mean $\pm$ SD) & \textemdash{} & 98.42 $\pm$ 0.06 & 98.41 $\pm$ 0.06 & 99.35 $\pm$ 0.17 & 99.68 $\pm$ 0.04 & 99.17 $\pm$ 0.26 & 0.0602 $\pm$ 0.0017 \\
+\quad \textbf{PharMOT-DDI (Mean $\pm$ SD)} & \textbf{39--51} & \textbf{98.48 $\pm$ 0.07} & \textbf{98.47 $\pm$ 0.07} & \textbf{99.32 $\pm$ 0.23} & \textbf{99.68 $\pm$ 0.04} & \textbf{99.01 $\pm$ 0.32} & \textbf{0.0647 $\pm$ 0.0013} \\
+\quad $\Delta$ (PharMOT-DDI $-$ ChemBERTa-77M) & \textemdash{} & $+0.06$ & $+0.06$ & $-0.03$ & $+0.00$ & $-0.16$ & $+0.0045$ \\
+\midrule
+\multicolumn{8}{l}{\textit{DrugBank One-Cold (S1)}} \\
+\quad Fold 1 & 1 & 81.91 & 81.12 & 93.16 & 89.76 & 92.23 & 0.4270 \\
+\quad Fold 2 & 1 & 82.06 & 81.22 & 91.62 & 90.38 & 90.95 & 0.4120 \\
+\quad Fold 3 & 1 & 79.64 & 77.71 & 92.47 & 88.35 & 91.67 & 0.4844 \\
+\quad Fold 4 & 1 & 83.58 & 83.39 & 93.39 & 90.86 & 92.88 & 0.3958 \\
+\quad Fold 5 & 1 & 80.73 & 79.28 & 90.37 & 89.17 & 88.69 & 0.4448 \\
+\quad ChemBERTa-77M Variant (Mean $\pm$ SD) & \textemdash{} & 81.34 $\pm$ 1.27 & 80.37 $\pm$ 1.68 & 92.04 $\pm$ 1.17 & 89.57 $\pm$ 0.90 & 90.90 $\pm$ 1.39 & 0.4427 $\pm$ 0.0299 \\
+\quad \textbf{PharMOT-DDI (Mean $\pm$ SD)} & \textbf{1} & \textbf{81.58 $\pm$ 1.49} & \textbf{80.54 $\pm$ 2.15} & \textbf{92.20 $\pm$ 1.23} & \textbf{89.70 $\pm$ 0.99} & \textbf{91.28 $\pm$ 1.61} & \textbf{0.4328 $\pm$ 0.0340} \\
+\quad $\Delta$ (PharMOT-DDI $-$ ChemBERTa-77M) & \textemdash{} & $+0.24$ & $+0.17$ & $+0.16$ & $+0.13$ & $+0.38$ & $-0.0099$ \\
+\midrule
+\multicolumn{8}{l}{\textit{DrugBank Two-Cold (S2)}} \\
+\quad Fold 1 & 1 & 73.76 & 71.20 & 87.20 & 82.37 & 85.68 & 0.5659 \\
+\quad Fold 2 & 1 & 73.04 & 70.04 & 85.36 & 81.85 & 83.34 & 0.5527 \\
+\quad Fold 3 & 1 & 69.92 & 64.46 & 82.47 & 78.37 & 79.18 & 0.6546 \\
+\quad Fold 4 & 1 & 74.90 & 73.99 & 87.49 & 82.43 & 86.20 & 0.5352 \\
+\quad Fold 5 & 1 & 72.11 & 68.23 & 85.96 & 80.93 & 83.23 & 0.5759 \\
+\quad ChemBERTa-77M Variant (Mean $\pm$ SD) & \textemdash{} & 72.03 $\pm$ 1.65 & 67.71 $\pm$ 2.83 & 85.03 $\pm$ 2.00 & 80.90 $\pm$ 1.65 & 82.54 $\pm$ 2.54 & 0.6112 $\pm$ 0.0394 \\
+\quad \textbf{PharMOT-DDI (Mean $\pm$ SD)} & \textbf{1} & \textbf{72.75 $\pm$ 1.88} & \textbf{69.58 $\pm$ 3.54} & \textbf{85.70 $\pm$ 2.00} & \textbf{81.19 $\pm$ 1.69} & \textbf{83.53 $\pm$ 2.77} & \textbf{0.5769 $\pm$ 0.0460} \\
+\quad $\Delta$ (PharMOT-DDI $-$ ChemBERTa-77M) & \textemdash{} & $+0.72$ & $+1.87$ & $+0.67$ & $+0.29$ & $+0.99$ & $-0.0344$ \\
+\midrule
+\multicolumn{8}{l}{\textit{TWOSIDES Top-200 (Pair-Free)}} \\
+\quad Fold 1 & 4 & 95.30 & 95.08 & 99.18 & 99.09 & 98.84 & 0.1475 \\
+\quad Fold 2 & 3 & 95.57 & 95.38 & 99.19 & 99.12 & 98.89 & 0.1366 \\
+\quad Fold 3 & 5 & 95.48 & 95.27 & 99.30 & 99.21 & 99.00 & 0.1422 \\
+\quad Fold 4 & 12 & 95.29 & 95.06 & 99.27 & 99.16 & 98.89 & 0.1502 \\
+\quad Fold 5 & 4 & 95.13 & 94.89 & 99.21 & 99.12 & 98.89 & 0.1487 \\
+\quad ChemBERTa-77M Variant (Mean $\pm$ SD) & \textemdash{} & 95.30 $\pm$ 0.22 & 95.07 $\pm$ 0.23 & 99.27 $\pm$ 0.06 & 99.20 $\pm$ 0.06 & 98.98 $\pm$ 0.04 & 0.1410 $\pm$ 0.0039 \\
+\quad \textbf{PharMOT-DDI (Mean $\pm$ SD)} & \textbf{3--12} & \textbf{95.35 $\pm$ 0.17} & \textbf{95.13 $\pm$ 0.19} & \textbf{99.23 $\pm$ 0.05} & \textbf{99.14 $\pm$ 0.05} & \textbf{98.90 $\pm$ 0.06} & \textbf{0.1450 $\pm$ 0.0056} \\
+\quad $\Delta$ (PharMOT-DDI $-$ ChemBERTa-77M) & \textemdash{} & $+0.05$ & $+0.06$ & $-0.04$ & $-0.06$ & $-0.08$ & $+0.0041$ \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{3pt}
+\begin{minipage}{\textwidth}\footnotesize\textit{Notes:} All metrics except BCE Loss are reported in \%. Removing frozen ChemBERTa-77M-MTR reduces parameter overhead by 77.39M total parameters (0.39M trainable + 77M frozen) while improving Accuracy and F1 across all four benchmarks, with the largest cold-start gains on DrugBank S2 ($+0.72$ pp Acc, $+1.87$ pp F1, $-0.0344$ Loss).\end{minipage}
+\end{table}

@@ -1,0 +1,285 @@
+{
+  "ablation_code": "F4",
+  "ablation_slug": "F4_wo_spectral_rel_prior",
+  "table_group": "table1_features",
+  "paper_name": "w/o Spectral Rel-Prior",
+  "zh_desc": "去32d训练折关系文本TF-IDF+有向度分布+共现光谱先验",
+  "dataset": "drugbank",
+  "split": "one_cold",
+  "task": "task2_one_cold",
+  "folds": 5,
+  "complete": true,
+  "standard_deviation": "sample (ddof=1); fold variability, not a confidence interval",
+  "metrics": {
+    "loss": {
+      "mean": 0.43695808626209603,
+      "std": 0.035876971880673625
+    },
+    "accuracy": {
+      "mean": 0.8168262396947082,
+      "std": 0.014991077604291856
+    },
+    "f1": {
+      "mean": 0.8062420561244071,
+      "std": 0.02118222476434832
+    },
+    "macro_ap": {
+      "mean": 0.9199080534481383,
+      "std": 0.011137868454910415
+    },
+    "micro_ap": {
+      "mean": 0.8968479387088042,
+      "std": 0.0098008675188209
+    },
+    "macro_auc": {
+      "mean": 0.9098493630420553,
+      "std": 0.01439038836213046
+    },
+    "micro_auc": {
+      "mean": 0.88635489946449,
+      "std": 0.013986229416793342
+    }
+  },
+  "val_metrics": {
+    "loss": {
+      "mean": 0.45474196454376464,
+      "std": 0.021616451119790304
+    },
+    "accuracy": {
+      "mean": 0.8090270727639913,
+      "std": 0.00491300799766687
+    },
+    "f1": {
+      "mean": 0.7972364375972563,
+      "std": 0.007032351625314166
+    },
+    "macro_ap": {
+      "mean": 0.9253703473582238,
+      "std": 0.006561626375404587
+    },
+    "micro_ap": {
+      "mean": 0.8907596796140246,
+      "std": 0.005820444935993624
+    },
+    "macro_auc": {
+      "mean": 0.9116351991268223,
+      "std": 0.012648767218916829
+    },
+    "micro_auc": {
+      "mean": 0.8789708397631344,
+      "std": 0.009600903162633427
+    }
+  },
+  "fold_results": [
+    {
+      "loss": 0.42726957608503446,
+      "accuracy": 0.8226647859573706,
+      "f1": 0.8147922975295507,
+      "macro_ap": 0.9300712364258806,
+      "micro_ap": 0.8998193531522174,
+      "macro_auc": 0.9209629638987563,
+      "micro_auc": 0.8903117960854785,
+      "evaluated_relations": 85,
+      "samples": 89328,
+      "ablation_code": "F4",
+      "ablation_slug": "F4_wo_spectral_rel_prior",
+      "table_group": "table1_features",
+      "paper_name": "w/o Spectral Rel-Prior",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 1,
+      "seed": 42,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.4764641554174651,
+        "accuracy": 0.801519549257299,
+        "f1": 0.7873910828358306,
+        "macro_ap": 0.9147923383924421,
+        "micro_ap": 0.8830736724320968,
+        "macro_auc": 0.8920130050479246,
+        "micro_auc": 0.8688930189522076,
+        "evaluated_relations": 84,
+        "samples": 81998
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table1_features/F4_wo_spectral_rel_prior/best_fold_1.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold1_580cf773185734ac.npz",
+      "seconds": 20.098845720291138,
+      "test_checkpoint_sha256": "b2149a5eeab8e6307ea111db045b6808fc4a6833c5924fac7743f18b7e738058",
+      "test_protocol_sha256": "9523eecef1de72c4b366d65d293ca044c71f4aaef88eb6a4f0ac3bf55a3d50b7"
+    },
+    {
+      "loss": 0.41437879345792816,
+      "accuracy": 0.8217430639324488,
+      "f1": 0.8139771523283015,
+      "macro_ap": 0.9149363838334454,
+      "micro_ap": 0.9033744525058214,
+      "macro_auc": 0.9096946115233167,
+      "micro_auc": 0.8954240680408247,
+      "evaluated_relations": 81,
+      "samples": 99480,
+      "ablation_code": "F4",
+      "ablation_slug": "F4_wo_spectral_rel_prior",
+      "table_group": "table1_features",
+      "paper_name": "w/o Spectral Rel-Prior",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 2,
+      "seed": 43,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.4802120293310282,
+        "accuracy": 0.8070133140453802,
+        "f1": 0.7931668102210738,
+        "macro_ap": 0.9311951005104403,
+        "micro_ap": 0.8877381182106264,
+        "macro_auc": 0.9247352219042286,
+        "micro_auc": 0.8688244944671993,
+        "evaluated_relations": 76,
+        "samples": 74658
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table1_features/F4_wo_spectral_rel_prior/best_fold_2.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold2_407b7acb190b54a0.npz",
+      "seconds": 20.93795871734619,
+      "test_checkpoint_sha256": "8f466e8893d4a1e5876f8a083973b57116c5bc4c45cbe70e18a74696d3a5fd17",
+      "test_protocol_sha256": "25971fa502e4a913999a9a40ad7413573384ab49754747adf0313270a7b16f7b"
+    },
+    {
+      "loss": 0.49168439021276444,
+      "accuracy": 0.7980025773195877,
+      "f1": 0.7788311029784607,
+      "macro_ap": 0.9173863441576358,
+      "micro_ap": 0.8832523691853554,
+      "macro_auc": 0.9044797379683073,
+      "micro_auc": 0.8663107484518905,
+      "evaluated_relations": 83,
+      "samples": 99328,
+      "ablation_code": "F4",
+      "ablation_slug": "F4_wo_spectral_rel_prior",
+      "table_group": "table1_features",
+      "paper_name": "w/o Spectral Rel-Prior",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 3,
+      "seed": 44,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.4371618793152009,
+        "accuracy": 0.8129195067381237,
+        "f1": 0.7985375693393848,
+        "macro_ap": 0.9246885007503038,
+        "micro_ap": 0.898504813811931,
+        "macro_auc": 0.9119087902439218,
+        "micro_auc": 0.8899975470663679,
+        "evaluated_relations": 79,
+        "samples": 76876
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table1_features/F4_wo_spectral_rel_prior/best_fold_3.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold3_ab4decca529dea80.npz",
+      "seconds": 20.869677543640137,
+      "test_checkpoint_sha256": "d8611479dabe452d468e3bec75f994dea47073d91a299a628bec00ad7c60579b",
+      "test_protocol_sha256": "75c3d12baaa57c558797a109f78a316a5d1c2326c2dfbf873cf95ec37a46b83d"
+    },
+    {
+      "loss": 0.4002555529567317,
+      "accuracy": 0.8359233686667314,
+      "f1": 0.8324029005662065,
+      "macro_ap": 0.9319574280684518,
+      "micro_ap": 0.9072504557668604,
+      "macro_auc": 0.9252253927457045,
+      "micro_auc": 0.901225210998262,
+      "evaluated_relations": 84,
+      "samples": 102830,
+      "ablation_code": "F4",
+      "ablation_slug": "F4_wo_spectral_rel_prior",
+      "table_group": "table1_features",
+      "paper_name": "w/o Spectral Rel-Prior",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 4,
+      "seed": 45,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.4406452254821061,
+        "accuracy": 0.8102384609573692,
+        "f1": 0.8023033133083239,
+        "macro_ap": 0.9257254151473888,
+        "micro_ap": 0.8910303876580123,
+        "macro_auc": 0.9091147163212331,
+        "micro_auc": 0.8831735433967458,
+        "evaluated_relations": 79,
+        "samples": 79426
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table1_features/F4_wo_spectral_rel_prior/best_fold_4.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold4_5bb4e6a1154ab989.npz",
+      "seconds": 21.170214653015137,
+      "test_checkpoint_sha256": "7ee095c595f7f8d92c1095ae0b6c1abfc00280de279925bc7e22d70c3869b296",
+      "test_protocol_sha256": "29f8f729133bb675ae47218f40b7fa167ab9258740788a88ced23b2357f96f3c"
+    },
+    {
+      "loss": 0.45120211859802145,
+      "accuracy": 0.8057974025974026,
+      "f1": 0.7912068272195165,
+      "macro_ap": 0.9051888747552778,
+      "micro_ap": 0.8905430629337666,
+      "macro_auc": 0.8888841090741918,
+      "micro_auc": 0.8785026737459942,
+      "evaluated_relations": 82,
+      "samples": 96250,
+      "ablation_code": "F4",
+      "ablation_slug": "F4_wo_spectral_rel_prior",
+      "table_group": "table1_features",
+      "paper_name": "w/o Spectral Rel-Prior",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 5,
+      "seed": 46,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.4392265331730228,
+        "accuracy": 0.8134445328217845,
+        "f1": 0.804783412281668,
+        "macro_ap": 0.930450381990544,
+        "micro_ap": 0.8934514059574563,
+        "macro_auc": 0.9204042621168036,
+        "micro_auc": 0.8839655949331514,
+        "evaluated_relations": 83,
+        "samples": 85492
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table1_features/F4_wo_spectral_rel_prior/best_fold_5.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold5_4f0c09f909a3a2c9.npz",
+      "seconds": 20.55959439277649,
+      "test_checkpoint_sha256": "977e14905e8e0d8883f4b323ae6704e0c5b39fb9ad2795e22178834a692abc64",
+      "test_protocol_sha256": "9b85ff2e6927fc60ab76a7595a3d7479838e345a947586d1830389663aa91351"
+    }
+  ]
+}

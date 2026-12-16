@@ -1,0 +1,149 @@
+{
+  "format": "unified_cv_v9",
+  "dataset": "drugbank",
+  "tasks_scope": "all",
+  "exec_order": "warm_first",
+  "selected_tasks": [
+    "warm",
+    "one_cold",
+    "two_cold"
+  ],
+  "args": {
+    "data_dir": "/home/zeng/YjDDI-1-5/data",
+    "dataset": "drugbank",
+    "data_path": null,
+    "split": "warm",
+    "epochs": 80,
+    "batch_size": 128,
+    "num_workers": 0,
+    "hidden_dim": 256,
+    "layers": 3,
+    "relation_dim": 96,
+    "rank": 32,
+    "sinkhorn_iters": 8,
+    "num_prototypes": 32,
+    "dropout": 0.15,
+    "fp_dropout": 0.2,
+    "encoder_lr_scale": 0.35,
+    "lr": 0.0004,
+    "weight_decay": 0.0003,
+    "eta_min": 1e-06,
+    "patience": 12,
+    "label_smoothing": 0.02,
+    "ema_decay": 0.993,
+    "cold_evaluation": "single",
+    "negative_ratio": 1,
+    "split_seed": 42,
+    "eval_seed": 42,
+    "protocol_dir": "/home/zeng/YjDDI-1-5/protocols",
+    "fold": 1,
+    "val_fraction": 0.2,
+    "resume": null,
+    "max_positive": null,
+    "seed": 42,
+    "model_version": null,
+    "output_dir": "/home/zeng/YjDDI-1-5/model_v09_unified_pkpd_synergy/runs/drugbank/cv_all",
+    "artifact_suffix": null,
+    "device": "cuda"
+  },
+  "source_sha256": {
+    "dataset.py": "272deabbf47d1f97b35c88a875b9a98b5eb1ac466cabc97c6c579bcd95b55155",
+    "model.py": "a7411a6cb9bd174ee15ba85d3116c5744b1ef2f6b49b31fb7bb28b959dd51d2f",
+    "train.py": "d461e2fb34cb9884dadd22eeea6c344af895c5f7cc6e0c16849ff6798b883d86",
+    "test.py": "44032825acec5b4df1d1aeb2b66e3d6bb36026fa3080de9c39c4db1da3404e39",
+    "run.py": "8c5e2e9e02a8aa235e31389b0c2c739d4a9cd8761b780ceb88c3a2782b8b004f"
+  },
+  "complete": true,
+  "summaries": {
+    "warm": {
+      "loss": {
+        "mean": 0.06024289107353507,
+        "std": 0.0017314476526998444
+      },
+      "accuracy": {
+        "mean": 0.9841974142377868,
+        "std": 0.0005599600391197535
+      },
+      "f1": {
+        "mean": 0.984121365252559,
+        "std": 0.0005617957212596998
+      },
+      "macro_ap": {
+        "mean": 0.9935479828461795,
+        "std": 0.0017166144036164614
+      },
+      "micro_ap": {
+        "mean": 0.996781316141187,
+        "std": 0.00037478152992643073
+      },
+      "macro_auc": {
+        "mean": 0.9917127859395095,
+        "std": 0.002634137902627796
+      },
+      "micro_auc": {
+        "mean": 0.9965091365523783,
+        "std": 0.00027687797958530005
+      }
+    },
+    "one_cold": {
+      "loss": {
+        "mean": 0.44269546895033185,
+        "std": 0.029901682619266325
+      },
+      "accuracy": {
+        "mean": 0.8133613693603197,
+        "std": 0.012698089745361364
+      },
+      "f1": {
+        "mean": 0.8036599089143391,
+        "std": 0.016819495456068465
+      },
+      "macro_ap": {
+        "mean": 0.9203687714733267,
+        "std": 0.011710352822980885
+      },
+      "micro_ap": {
+        "mean": 0.8957166742948106,
+        "std": 0.009010902872657782
+      },
+      "macro_auc": {
+        "mean": 0.9090167594687327,
+        "std": 0.01387955894584004
+      },
+      "micro_auc": {
+        "mean": 0.8851261856693262,
+        "std": 0.012995353636430472
+      }
+    },
+    "two_cold": {
+      "loss": {
+        "mean": 0.611228577757527,
+        "std": 0.0394173291495119
+      },
+      "accuracy": {
+        "mean": 0.7202876122903051,
+        "std": 0.016497455778512596
+      },
+      "f1": {
+        "mean": 0.6771053199624815,
+        "std": 0.028291388533538905
+      },
+      "macro_ap": {
+        "mean": 0.8502983484576081,
+        "std": 0.020034974644600485
+      },
+      "micro_ap": {
+        "mean": 0.8090271965632364,
+        "std": 0.01651894062164318
+      },
+      "macro_auc": {
+        "mean": 0.8253967914177167,
+        "std": 0.025353063556671614
+      },
+      "micro_auc": {
+        "mean": 0.7938650474202747,
+        "std": 0.02063834443775527
+      }
+    }
+  }
+}

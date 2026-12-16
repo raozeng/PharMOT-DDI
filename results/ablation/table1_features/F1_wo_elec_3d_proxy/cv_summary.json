@@ -1,0 +1,285 @@
+{
+  "ablation_code": "F1",
+  "ablation_slug": "F1_wo_elec_3d_proxy",
+  "table_group": "table1_features",
+  "paper_name": "w/o Elec & 3D-Proxy",
+  "zh_desc": "去原子10d偏电荷/溶剂化/电拓扑态、键4d偶极差及20d全局理化描述符",
+  "dataset": "drugbank",
+  "split": "one_cold",
+  "task": "task2_one_cold",
+  "folds": 5,
+  "complete": true,
+  "standard_deviation": "sample (ddof=1); fold variability, not a confidence interval",
+  "metrics": {
+    "loss": {
+      "mean": 0.43209490083590496,
+      "std": 0.03249925603805251
+    },
+    "accuracy": {
+      "mean": 0.8168532055879986,
+      "std": 0.014770511910796365
+    },
+    "f1": {
+      "mean": 0.8073101961480833,
+      "std": 0.020275246515136125
+    },
+    "macro_ap": {
+      "mean": 0.9205017991158931,
+      "std": 0.012311522661380516
+    },
+    "micro_ap": {
+      "mean": 0.8964500825853894,
+      "std": 0.009725694399416814
+    },
+    "macro_auc": {
+      "mean": 0.9093799043426961,
+      "std": 0.015599175857250338
+    },
+    "micro_auc": {
+      "mean": 0.8868829484662808,
+      "std": 0.01365825080497325
+    }
+  },
+  "val_metrics": {
+    "loss": {
+      "mean": 0.4484725249198239,
+      "std": 0.02182066407729692
+    },
+    "accuracy": {
+      "mean": 0.8095504114724035,
+      "std": 0.005911906097132638
+    },
+    "f1": {
+      "mean": 0.7989566716689172,
+      "std": 0.007831723084122213
+    },
+    "macro_ap": {
+      "mean": 0.9289457388127687,
+      "std": 0.006114051167118765
+    },
+    "micro_ap": {
+      "mean": 0.8907778558679736,
+      "std": 0.0056171675430093
+    },
+    "macro_auc": {
+      "mean": 0.9181624709374965,
+      "std": 0.009288979606957256
+    },
+    "micro_auc": {
+      "mean": 0.8795778748339779,
+      "std": 0.009692095244593224
+    }
+  },
+  "fold_results": [
+    {
+      "loss": 0.42402745094187005,
+      "accuracy": 0.8228439011284255,
+      "f1": 0.8163364785348699,
+      "macro_ap": 0.930829189003838,
+      "micro_ap": 0.8984842811325775,
+      "macro_auc": 0.9204269193296492,
+      "micro_auc": 0.8904096938013639,
+      "evaluated_relations": 85,
+      "samples": 89328,
+      "ablation_code": "F1",
+      "ablation_slug": "F1_wo_elec_3d_proxy",
+      "table_group": "table1_features",
+      "paper_name": "w/o Elec & 3D-Proxy",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 1,
+      "seed": 42,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.46611663587424995,
+        "accuracy": 0.7995682821532233,
+        "f1": 0.7864835721616671,
+        "macro_ap": 0.9202119126352186,
+        "micro_ap": 0.8833102269944058,
+        "macro_auc": 0.904444628076873,
+        "micro_auc": 0.8713623505897596,
+        "evaluated_relations": 84,
+        "samples": 81998
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table1_features/F1_wo_elec_3d_proxy/best_fold_1.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold1_580cf773185734ac.npz",
+      "seconds": 17.23147416114807,
+      "test_checkpoint_sha256": "9a82f820a3f33973f199643e19b08015e132644e2143f11b7f02b05c1338e13b",
+      "test_protocol_sha256": "9523eecef1de72c4b366d65d293ca044c71f4aaef88eb6a4f0ac3bf55a3d50b7"
+    },
+    {
+      "loss": 0.4152090176945956,
+      "accuracy": 0.8221954161640531,
+      "f1": 0.8140258647881401,
+      "macro_ap": 0.9133177387888882,
+      "micro_ap": 0.9023552635281816,
+      "macro_auc": 0.9066136750033615,
+      "micro_auc": 0.8937980176855314,
+      "evaluated_relations": 81,
+      "samples": 99480,
+      "ablation_code": "F1",
+      "ablation_slug": "F1_wo_elec_3d_proxy",
+      "table_group": "table1_features",
+      "paper_name": "w/o Elec & 3D-Proxy",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 2,
+      "seed": 43,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.47751636141022713,
+        "accuracy": 0.8103351281845215,
+        "f1": 0.7972334392989089,
+        "macro_ap": 0.9277519051987042,
+        "micro_ap": 0.8876986788493667,
+        "macro_auc": 0.9189899631832074,
+        "micro_auc": 0.8675090910287021,
+        "evaluated_relations": 76,
+        "samples": 74658
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table1_features/F1_wo_elec_3d_proxy/best_fold_2.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold2_407b7acb190b54a0.npz",
+      "seconds": 18.06955361366272,
+      "test_checkpoint_sha256": "149e63513543d6608bb5ae5c7e477b8823afc78eec1b03c9f753105c8c5cd7bd",
+      "test_protocol_sha256": "25971fa502e4a913999a9a40ad7413573384ab49754747adf0313270a7b16f7b"
+    },
+    {
+      "loss": 0.47921576018723633,
+      "accuracy": 0.7997442815721649,
+      "f1": 0.7839648974183528,
+      "macro_ap": 0.9189476682071329,
+      "micro_ap": 0.8830872518002478,
+      "macro_auc": 0.9062078480732941,
+      "micro_auc": 0.8677104374645037,
+      "evaluated_relations": 83,
+      "samples": 99328,
+      "ablation_code": "F1",
+      "ablation_slug": "F1_wo_elec_3d_proxy",
+      "table_group": "table1_features",
+      "paper_name": "w/o Elec & 3D-Proxy",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 3,
+      "seed": 44,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.4289902554828534,
+        "accuracy": 0.8124642281076019,
+        "f1": 0.8006140484323786,
+        "macro_ap": 0.9306806141699414,
+        "micro_ap": 0.8974080411389633,
+        "macro_auc": 0.91902187852035,
+        "micro_auc": 0.8904158722316892,
+        "evaluated_relations": 79,
+        "samples": 76876
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table1_features/F1_wo_elec_3d_proxy/best_fold_3.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold3_ab4decca529dea80.npz",
+      "seconds": 17.86629843711853,
+      "test_checkpoint_sha256": "a4b378e92ab105305b3b75b9b85a254bfcfadc3347c935525e946717dc8753ed",
+      "test_protocol_sha256": "75c3d12baaa57c558797a109f78a316a5d1c2326c2dfbf873cf95ec37a46b83d"
+    },
+    {
+      "loss": 0.3944732894478843,
+      "accuracy": 0.8355343771272975,
+      "f1": 0.8328358208955224,
+      "macro_ap": 0.9346127450201438,
+      "micro_ap": 0.9077080132954252,
+      "macro_auc": 0.9270806264951167,
+      "micro_auc": 0.90308547196324,
+      "evaluated_relations": 84,
+      "samples": 102830,
+      "ablation_code": "F1",
+      "ablation_slug": "F1_wo_elec_3d_proxy",
+      "table_group": "table1_features",
+      "paper_name": "w/o Elec & 3D-Proxy",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 4,
+      "seed": 45,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.43506093613839597,
+        "accuracy": 0.8103140029713192,
+        "f1": 0.8035774816823551,
+        "macro_ap": 0.9288438648760091,
+        "micro_ap": 0.8905758239085901,
+        "macro_auc": 0.917729445114044,
+        "micro_auc": 0.883792168824409,
+        "evaluated_relations": 79,
+        "samples": 79426
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table1_features/F1_wo_elec_3d_proxy/best_fold_4.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold4_5bb4e6a1154ab989.npz",
+      "seconds": 18.02449679374695,
+      "test_checkpoint_sha256": "4787e22656939f5071296b9987cbaf21c92ff16482a3bad79eb630c866cf5661",
+      "test_protocol_sha256": "29f8f729133bb675ae47218f40b7fa167ab9258740788a88ced23b2357f96f3c"
+    },
+    {
+      "loss": 0.44754898590793857,
+      "accuracy": 0.803948051948052,
+      "f1": 0.7893879191035315,
+      "macro_ap": 0.9048016545594625,
+      "micro_ap": 0.8906156031705146,
+      "macro_auc": 0.886570452812059,
+      "micro_auc": 0.879411121416765,
+      "evaluated_relations": 82,
+      "samples": 96250,
+      "ablation_code": "F1",
+      "ablation_slug": "F1_wo_elec_3d_proxy",
+      "table_group": "table1_features",
+      "paper_name": "w/o Elec & 3D-Proxy",
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "task": "task2_one_cold",
+      "negative_ratio": 1,
+      "threshold": 0.5,
+      "fold": 5,
+      "seed": 46,
+      "best_epoch": 1,
+      "split_seed": 42,
+      "eval_seed": 42,
+      "val_fraction": 0.2,
+      "val": {
+        "loss": 0.4346784356933932,
+        "accuracy": 0.8150704159453516,
+        "f1": 0.8068748167692759,
+        "macro_ap": 0.93724039718397,
+        "micro_ap": 0.8948965084485424,
+        "macro_auc": 0.9306264397930079,
+        "micro_auc": 0.8848098914953295,
+        "evaluated_relations": 83,
+        "samples": 85492
+      },
+      "checkpoint": "/home/zeng/YjDDI-1-5/model_v10_ablation/runs/table1_features/F1_wo_elec_3d_proxy/best_fold_5.pt",
+      "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold5_4f0c09f909a3a2c9.npz",
+      "seconds": 17.49277377128601,
+      "test_checkpoint_sha256": "c841c689db166cd22330b5b8872b641381a68fb1e7d4356c380eb8bf64203d20",
+      "test_protocol_sha256": "9b85ff2e6927fc60ab76a7595a3d7479838e345a947586d1830389663aa91351"
+    }
+  ]
+}

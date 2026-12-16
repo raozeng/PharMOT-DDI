@@ -1,0 +1,22 @@
+\begin{table}[H]
+\centering
+\caption{Held-out Fold-1 cold-start clinical case studies comparing \textbf{PharMOT-DDI} against five representative state-of-the-art baselines spanning substructure GNNs, motif transformers, and KG/DDI graph models.}
+\label{tab:case_studies}
+\renewcommand{\arraystretch}{1.18}
+\setlength{\aboverulesep}{2.5pt}
+\setlength{\belowrulesep}{2.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccccccc}
+\toprule
+\textbf{Drug Pair \& Regime} & \textbf{Clinical Mechanism} & \textbf{PharMOT-DDI (Forward / Reverse)} & \textbf{$\gamma$ / Dustbin (\%)} & \textbf{DSN-DDI} & \textbf{SA-DDI} & \textbf{MeTDDI} & \textbf{MRCGNN} & \textbf{TIGER} \\
+\midrule
+Ciprofloxacin $\leftrightarrow$ Haloperidol (S1) & Symmetric PD: QTc / hERG & 0.952 / 0.953 & 0.774 / 29.5\% & 0.280 & 0.212 & 0.927 & 0.002 & 0.000 \\
+Rifampin $\rightarrow$ Lovastatin (S1) & Directed PK: CYP3A4 induction & 0.959 / 0.310 & 0.935 / 6.6\% & 0.962 & 0.933 & 0.918 & 0.031 & 0.000 \\
+Rifampin $\rightarrow$ Haloperidol (S1) & Directed PK: CYP3A4 induction & 0.900 / 0.154 & 0.938 / 6.3\% & 0.943 & 0.517 & 0.514 & 0.002 & 0.288 \\
+Fentanyl $\leftrightarrow$ Metoprolol (S2) & Symmetric PD: Bradycardia & 0.955 / 0.926 & 0.690 / 31.2\% & 0.860 & 0.813 & 0.472 & 0.001 & 0.476 \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{3pt}
+\begin{minipage}{\textwidth}\footnotesize\textit{Notes:} All four pairs are held-out Fold-1 positive interactions involving one unseen drug (S1: Haloperidol, Lovastatin) or two mutually unseen drugs (S2: Fentanyl and Metoprolol). Baseline columns list Fold-1 forward probabilities ($p \ge 0.50$ indicates positive recall); PharMOT-DDI is the only framework to recover all four cold-start clinical mechanisms with correct symmetric PD parity and asymmetric PK perpetrator--victim directionality.\end{minipage}
+\end{table}

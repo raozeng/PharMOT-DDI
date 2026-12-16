@@ -1,0 +1,768 @@
+{
+  "dataset": "drugbank",
+  "complete": true,
+  "tasks": {
+    "warm": {
+      "dataset": "drugbank",
+      "split": "warm",
+      "folds": 5,
+      "complete": true,
+      "standard_deviation": "sample (ddof=1); fold variability, not a confidence interval",
+      "metrics": {
+        "loss": {
+          "mean": 0.06024289107353507,
+          "std": 0.0017314476526998444
+        },
+        "accuracy": {
+          "mean": 0.9841974142377868,
+          "std": 0.0005599600391197535
+        },
+        "f1": {
+          "mean": 0.984121365252559,
+          "std": 0.0005617957212596998
+        },
+        "macro_ap": {
+          "mean": 0.9935479828461795,
+          "std": 0.0017166144036164614
+        },
+        "micro_ap": {
+          "mean": 0.996781316141187,
+          "std": 0.00037478152992643073
+        },
+        "macro_auc": {
+          "mean": 0.9917127859395095,
+          "std": 0.002634137902627796
+        },
+        "micro_auc": {
+          "mean": 0.9965091365523783,
+          "std": 0.00027687797958530005
+        }
+      },
+      "fold_results": [
+        {
+          "loss": 0.06125383496533025,
+          "accuracy": 0.9838293210923033,
+          "f1": 0.9837470836500904,
+          "macro_ap": 0.9935411494063715,
+          "micro_ap": 0.9965035355390728,
+          "macro_auc": 0.9914113962469336,
+          "micro_auc": 0.9961535504539033,
+          "evaluated_relations": 83,
+          "samples": 76682,
+          "dataset": "drugbank",
+          "split": "warm",
+          "negative_ratio": 1,
+          "threshold": 0.5,
+          "fold": 1,
+          "seed": 42,
+          "best_epoch": 42,
+          "split_seed": 42,
+          "eval_seed": 42,
+          "val_fraction": 0.2,
+          "checkpoint": "/home/zeng/YjDDI-1-5/model_v09_unified_pkpd_synergy/runs/drugbank/cv_all/task1_warm/best_fold_1.pt",
+          "seconds": 20.583702564239502,
+          "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_warm_fold1_0ff3d3307873b93b.npz",
+          "val": {
+            "loss": 0.06074752642670583,
+            "accuracy": 0.9839593114241002,
+            "f1": 0.983869910169825,
+            "macro_ap": 0.9927459844057175,
+            "micro_ap": 0.9968400196569296,
+            "macro_auc": 0.988917474246625,
+            "micro_auc": 0.996341305840292,
+            "evaluated_relations": 83,
+            "samples": 61344
+          },
+          "test_checkpoint_sha256": "331500ef6fa2a40212c9056599302f9827c8c21bb04ffdcaae48d8b27aa05dd9",
+          "test_protocol_sha256": "2e97741e9ca59e632001a9155301bfa28ad7550972db51543eb97551909e1fdf"
+        },
+        {
+          "loss": 0.059390644151036266,
+          "accuracy": 0.9845062340236841,
+          "f1": 0.9844433386585654,
+          "macro_ap": 0.9963218555786115,
+          "micro_ap": 0.9968001550665794,
+          "macro_auc": 0.9956875246021669,
+          "micro_auc": 0.9965949562123543,
+          "evaluated_relations": 85,
+          "samples": 76676,
+          "dataset": "drugbank",
+          "split": "warm",
+          "negative_ratio": 1,
+          "threshold": 0.5,
+          "fold": 2,
+          "seed": 43,
+          "best_epoch": 37,
+          "split_seed": 42,
+          "eval_seed": 42,
+          "val_fraction": 0.2,
+          "checkpoint": "/home/zeng/YjDDI-1-5/model_v09_unified_pkpd_synergy/runs/drugbank/cv_all/task1_warm/best_fold_2.pt",
+          "seconds": 20.611942768096924,
+          "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_warm_fold2_fbd5f947b9264d21.npz",
+          "val": {
+            "loss": 0.06006239335781121,
+            "accuracy": 0.9842007434944238,
+            "f1": 0.9841264640838725,
+            "macro_ap": 0.9961448412786785,
+            "micro_ap": 0.9968535700213043,
+            "macro_auc": 0.9954007770408771,
+            "micro_auc": 0.9963517587974753,
+            "evaluated_relations": 83,
+            "samples": 61332
+          },
+          "test_checkpoint_sha256": "8ec71ad2a25ad19f6ee152b19b3018f4df82ed1c4f948fe6fcdc1e843ee0ec2c",
+          "test_protocol_sha256": "ddacf6139f195f59f520dabfa543e4d2b17aa02d41f84993cc864a0900847a21"
+        },
+        {
+          "loss": 0.06111335514264135,
+          "accuracy": 0.9839614030512452,
+          "f1": 0.9838925119823996,
+          "macro_ap": 0.9934854113462861,
+          "micro_ap": 0.9964701247427001,
+          "macro_auc": 0.992677603100276,
+          "micro_auc": 0.9966085583561247,
+          "evaluated_relations": 85,
+          "samples": 76690,
+          "dataset": "drugbank",
+          "split": "warm",
+          "negative_ratio": 1,
+          "threshold": 0.5,
+          "fold": 3,
+          "seed": 44,
+          "best_epoch": 34,
+          "split_seed": 42,
+          "eval_seed": 42,
+          "val_fraction": 0.2,
+          "checkpoint": "/home/zeng/YjDDI-1-5/model_v09_unified_pkpd_synergy/runs/drugbank/cv_all/task1_warm/best_fold_3.pt",
+          "seconds": 20.52367115020752,
+          "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_warm_fold3_52e490d071e0a70a.npz",
+          "val": {
+            "loss": 0.058902343026714245,
+            "accuracy": 0.985016467212313,
+            "f1": 0.9849681862047532,
+            "macro_ap": 0.9968461508000964,
+            "micro_ap": 0.9969636849075425,
+            "macro_auc": 0.9957181606071764,
+            "micro_auc": 0.9967944215299674,
+            "evaluated_relations": 86,
+            "samples": 61334
+          },
+          "test_checkpoint_sha256": "9b18eea56184950fefaa4e9a120db18c3ac5b42b38e6c7a154bf191d1a31bfd7",
+          "test_protocol_sha256": "11d908cf17f1f27f86b79ee62b1069236a9484c643ef1c502b9888f64a63493c"
+        },
+        {
+          "loss": 0.057612179933388456,
+          "accuracy": 0.9850247847638925,
+          "f1": 0.984942682510952,
+          "macro_ap": 0.9926603214401891,
+          "micro_ap": 0.9974017644496581,
+          "macro_auc": 0.9896921841085424,
+          "micro_auc": 0.9968667477000405,
+          "evaluated_relations": 83,
+          "samples": 76660,
+          "dataset": "drugbank",
+          "split": "warm",
+          "negative_ratio": 1,
+          "threshold": 0.5,
+          "fold": 4,
+          "seed": 45,
+          "best_epoch": 39,
+          "split_seed": 42,
+          "eval_seed": 42,
+          "val_fraction": 0.2,
+          "checkpoint": "/home/zeng/YjDDI-1-5/model_v09_unified_pkpd_synergy/runs/drugbank/cv_all/task1_warm/best_fold_4.pt",
+          "seconds": 24.0365571975708,
+          "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_warm_fold4_dfbf6bf4436ea7ba.npz",
+          "val": {
+            "loss": 0.05998245316259285,
+            "accuracy": 0.9846188939941996,
+            "f1": 0.9845382775903299,
+            "macro_ap": 0.9874762268035534,
+            "micro_ap": 0.9965831095870566,
+            "macro_auc": 0.9830379653925958,
+            "micro_auc": 0.9965314459424895,
+            "evaluated_relations": 84,
+            "samples": 61374
+          },
+          "test_checkpoint_sha256": "e88136cfa4600c68df72b3ede911761fb707cd3877084ce0070a28785e8a1914",
+          "test_protocol_sha256": "2b81daa2ba7050c7e8449b1c1d24c9a8c471ea7061f6d08012977437aaa832c2"
+        },
+        {
+          "loss": 0.06184444117527899,
+          "accuracy": 0.9836653282578088,
+          "f1": 0.9835812094607875,
+          "macro_ap": 0.9917311764594391,
+          "micro_ap": 0.9967310009079248,
+          "macro_auc": 0.9890952216396288,
+          "micro_auc": 0.9963218700394684,
+          "evaluated_relations": 83,
+          "samples": 76708,
+          "dataset": "drugbank",
+          "split": "warm",
+          "negative_ratio": 1,
+          "threshold": 0.5,
+          "fold": 5,
+          "seed": 46,
+          "best_epoch": 38,
+          "split_seed": 42,
+          "eval_seed": 42,
+          "val_fraction": 0.2,
+          "checkpoint": "/home/zeng/YjDDI-1-5/model_v09_unified_pkpd_synergy/runs/drugbank/cv_all/task1_warm/best_fold_5.pt",
+          "seconds": 25.047227382659912,
+          "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_warm_fold5_c9ae379f3e2aeae1.npz",
+          "val": {
+            "loss": 0.06145789823673222,
+            "accuracy": 0.983879380603097,
+            "f1": 0.9837924648891365,
+            "macro_ap": 0.9965829248362971,
+            "micro_ap": 0.9971834514400771,
+            "macro_auc": 0.9957145520991677,
+            "micro_auc": 0.9967489423318979,
+            "evaluated_relations": 83,
+            "samples": 61350
+          },
+          "test_checkpoint_sha256": "42841b76317ceda72f9eff81f16afdb838ccf03e6dc0116013b743615c8cba0b",
+          "test_protocol_sha256": "dd546bd5b48eeaf195d532c5d7dd89b75d0e8baced0e428e9a043b28922af891"
+        }
+      ],
+      "val_metrics": {
+        "loss": {
+          "mean": 0.06023052284211127,
+          "std": 0.0009523143883744507
+        },
+        "accuracy": {
+          "mean": 0.9843349593456266,
+          "std": 0.00047742777027569674
+        },
+        "f1": {
+          "mean": 0.9842590605875834,
+          "std": 0.000491821284054555
+        },
+        "macro_ap": {
+          "mean": 0.9939592256248686,
+          "std": 0.003984227600132021
+        },
+        "micro_ap": {
+          "mean": 0.996884767122582,
+          "std": 0.00021760813510200282
+        },
+        "macro_auc": {
+          "mean": 0.9917577858772885,
+          "std": 0.005672622651787108
+        },
+        "micro_auc": {
+          "mean": 0.9965535748884244,
+          "std": 0.00021357265527282738
+        }
+      }
+    },
+    "one_cold": {
+      "dataset": "drugbank",
+      "split": "one_cold",
+      "folds": 5,
+      "complete": true,
+      "standard_deviation": "sample (ddof=1); fold variability, not a confidence interval",
+      "metrics": {
+        "loss": {
+          "mean": 0.44269546895033185,
+          "std": 0.029901682619266325
+        },
+        "accuracy": {
+          "mean": 0.8133613693603197,
+          "std": 0.012698089745361364
+        },
+        "f1": {
+          "mean": 0.8036599089143391,
+          "std": 0.016819495456068465
+        },
+        "macro_ap": {
+          "mean": 0.9203687714733267,
+          "std": 0.011710352822980885
+        },
+        "micro_ap": {
+          "mean": 0.8957166742948106,
+          "std": 0.009010902872657782
+        },
+        "macro_auc": {
+          "mean": 0.9090167594687327,
+          "std": 0.01387955894584004
+        },
+        "micro_auc": {
+          "mean": 0.8851261856693262,
+          "std": 0.012995353636430472
+        }
+      },
+      "fold_results": [
+        {
+          "loss": 0.44922557934390034,
+          "accuracy": 0.8145934085617051,
+          "f1": 0.8046611468874578,
+          "macro_ap": 0.9373979479617944,
+          "micro_ap": 0.8960802887957832,
+          "macro_auc": 0.9283875098309445,
+          "micro_auc": 0.8835540006254112,
+          "evaluated_relations": 85,
+          "samples": 89328,
+          "dataset": "drugbank",
+          "split": "one_cold",
+          "negative_ratio": 1,
+          "threshold": 0.5,
+          "fold": 1,
+          "seed": 42,
+          "best_epoch": 1,
+          "split_seed": 42,
+          "eval_seed": 42,
+          "val_fraction": 0.2,
+          "checkpoint": "/home/zeng/YjDDI-1-5/model_v09_unified_pkpd_synergy/runs/drugbank/cv_all/task23_shared/best_task2_fold_1.pt",
+          "seconds": 15.979419946670532,
+          "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold1_580cf773185734ac.npz",
+          "val": {
+            "loss": 0.4738448134555843,
+            "accuracy": 0.7989829020220005,
+            "f1": 0.784752601956201,
+            "macro_ap": 0.9304437734105695,
+            "micro_ap": 0.8846249709250583,
+            "macro_auc": 0.9210143870431816,
+            "micro_auc": 0.8723930430441027,
+            "evaluated_relations": 84,
+            "samples": 81998
+          },
+          "test_checkpoint_sha256": "889aa115dd7cad62d1873aacb87e6bb2fb4a4ad0dc0719c18fa760372d31407b",
+          "test_protocol_sha256": "ba6131a705ab003206ebca7a6cbb7aa5e6c3009fe17e953dd08ccee131808a37"
+        },
+        {
+          "loss": 0.4264194633630466,
+          "accuracy": 0.8151286690792119,
+          "f1": 0.8035128580433551,
+          "macro_ap": 0.9083922392273575,
+          "micro_ap": 0.9016156116175532,
+          "macro_auc": 0.8988505299696655,
+          "micro_auc": 0.8940679286612864,
+          "evaluated_relations": 81,
+          "samples": 99480,
+          "dataset": "drugbank",
+          "split": "one_cold",
+          "negative_ratio": 1,
+          "threshold": 0.5,
+          "fold": 2,
+          "seed": 43,
+          "best_epoch": 1,
+          "split_seed": 42,
+          "eval_seed": 42,
+          "val_fraction": 0.2,
+          "checkpoint": "/home/zeng/YjDDI-1-5/model_v09_unified_pkpd_synergy/runs/drugbank/cv_all/task23_shared/best_task2_fold_2.pt",
+          "seconds": 16.497905015945435,
+          "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold2_407b7acb190b54a0.npz",
+          "val": {
+            "loss": 0.4794045129220617,
+            "accuracy": 0.807575879343138,
+            "f1": 0.7920382165605095,
+            "macro_ap": 0.9255882884120472,
+            "micro_ap": 0.8910682495674441,
+            "macro_auc": 0.9177592665729142,
+            "micro_auc": 0.8742494268241995,
+            "evaluated_relations": 76,
+            "samples": 74658
+          },
+          "test_checkpoint_sha256": "e41f8d3a2fbf3686255f2451881b3f1ca518d9590c91ed6499567f3dc377abc2",
+          "test_protocol_sha256": "25971fa502e4a913999a9a40ad7413573384ab49754747adf0313270a7b16f7b"
+        },
+        {
+          "loss": 0.4825102218532378,
+          "accuracy": 0.798485824742268,
+          "f1": 0.7866325551646945,
+          "macro_ap": 0.9163175097229495,
+          "micro_ap": 0.8828080925299868,
+          "macro_auc": 0.9040144662964826,
+          "micro_auc": 0.8677792305368105,
+          "evaluated_relations": 83,
+          "samples": 99328,
+          "dataset": "drugbank",
+          "split": "one_cold",
+          "negative_ratio": 1,
+          "threshold": 0.5,
+          "fold": 3,
+          "seed": 44,
+          "best_epoch": 1,
+          "split_seed": 42,
+          "eval_seed": 42,
+          "val_fraction": 0.2,
+          "checkpoint": "/home/zeng/YjDDI-1-5/model_v09_unified_pkpd_synergy/runs/drugbank/cv_all/task23_shared/best_task2_fold_3.pt",
+          "seconds": 17.851914644241333,
+          "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold3_ab4decca529dea80.npz",
+          "val": {
+            "loss": 0.43543452245042613,
+            "accuracy": 0.8068057651282585,
+            "f1": 0.7956128037871907,
+            "macro_ap": 0.9362388423799608,
+            "micro_ap": 0.895437834141805,
+            "macro_auc": 0.9324738800664177,
+            "micro_auc": 0.8892260048997325,
+            "evaluated_relations": 79,
+            "samples": 76876
+          },
+          "test_checkpoint_sha256": "4b891d2032b11e8735d6289f6390b491aea22518480df7200639d749b1cab634",
+          "test_protocol_sha256": "75c3d12baaa57c558797a109f78a316a5d1c2326c2dfbf873cf95ec37a46b83d"
+        },
+        {
+          "loss": 0.402845630129986,
+          "accuracy": 0.8325002431197122,
+          "f1": 0.8305858283825786,
+          "macro_ap": 0.9268746903642309,
+          "micro_ap": 0.9061509291400537,
+          "macro_auc": 0.9182765025130002,
+          "micro_auc": 0.9011239544161912,
+          "evaluated_relations": 84,
+          "samples": 102830,
+          "dataset": "drugbank",
+          "split": "one_cold",
+          "negative_ratio": 1,
+          "threshold": 0.5,
+          "fold": 4,
+          "seed": 45,
+          "best_epoch": 1,
+          "split_seed": 42,
+          "eval_seed": 42,
+          "val_fraction": 0.2,
+          "checkpoint": "/home/zeng/YjDDI-1-5/model_v09_unified_pkpd_synergy/runs/drugbank/cv_all/task23_shared/best_task2_fold_4.pt",
+          "seconds": 20.05081534385681,
+          "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold4_5bb4e6a1154ab989.npz",
+          "val": {
+            "loss": 0.44952067469255574,
+            "accuracy": 0.805794072469972,
+            "f1": 0.8001088548213615,
+            "macro_ap": 0.9346222610123771,
+            "micro_ap": 0.8864264123192319,
+            "macro_auc": 0.927267630289666,
+            "micro_auc": 0.8794606685335778,
+            "evaluated_relations": 79,
+            "samples": 79426
+          },
+          "test_checkpoint_sha256": "553b22cd29ceb1950ac38316918ca9287dc84706120ea20234dda60c4a62dbb0",
+          "test_protocol_sha256": "29f8f729133bb675ae47218f40b7fa167ab9258740788a88ced23b2357f96f3c"
+        },
+        {
+          "loss": 0.45247645006148846,
+          "accuracy": 0.8060987012987013,
+          "f1": 0.7929071560936095,
+          "macro_ap": 0.9128614700903017,
+          "micro_ap": 0.891928449390676,
+          "macro_auc": 0.8955547887335706,
+          "micro_auc": 0.879105814106932,
+          "evaluated_relations": 82,
+          "samples": 96250,
+          "dataset": "drugbank",
+          "split": "one_cold",
+          "negative_ratio": 1,
+          "threshold": 0.5,
+          "fold": 5,
+          "seed": 46,
+          "best_epoch": 1,
+          "split_seed": 42,
+          "eval_seed": 42,
+          "val_fraction": 0.2,
+          "checkpoint": "/home/zeng/YjDDI-1-5/model_v09_unified_pkpd_synergy/runs/drugbank/cv_all/task23_shared/best_task2_fold_5.pt",
+          "seconds": 17.057076692581177,
+          "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_one_cold_fold5_4f0c09f909a3a2c9.npz",
+          "val": {
+            "loss": 0.44450041118998623,
+            "accuracy": 0.8064380292892902,
+            "f1": 0.7979487179487179,
+            "macro_ap": 0.9283212487208755,
+            "micro_ap": 0.8923156755403405,
+            "macro_auc": 0.9148725875710717,
+            "micro_auc": 0.8836397201989384,
+            "evaluated_relations": 83,
+            "samples": 85492
+          },
+          "test_checkpoint_sha256": "24a33b371121a401022fa318a1177875d4e0c6721e392ed31bb3701730ef9fc4",
+          "test_protocol_sha256": "9b85ff2e6927fc60ab76a7595a3d7479838e345a947586d1830389663aa91351"
+        }
+      ],
+      "val_metrics": {
+        "loss": {
+          "mean": 0.4565409869421228,
+          "std": 0.019117441801316724
+        },
+        "accuracy": {
+          "mean": 0.8051193296505319,
+          "std": 0.003490296966685963
+        },
+        "f1": {
+          "mean": 0.7940922390147961,
+          "std": 0.006017309228127618
+        },
+        "macro_ap": {
+          "mean": 0.9310428827871661,
+          "std": 0.004396838875887653
+        },
+        "micro_ap": {
+          "mean": 0.889974628498776,
+          "std": 0.004408281933006614
+        },
+        "macro_auc": {
+          "mean": 0.9226775503086503,
+          "std": 0.007157338563370499
+        },
+        "micro_auc": {
+          "mean": 0.8797937727001102,
+          "std": 0.006880767498072664
+        }
+      }
+    },
+    "two_cold": {
+      "dataset": "drugbank",
+      "split": "two_cold",
+      "folds": 5,
+      "complete": true,
+      "standard_deviation": "sample (ddof=1); fold variability, not a confidence interval",
+      "metrics": {
+        "loss": {
+          "mean": 0.611228577757527,
+          "std": 0.0394173291495119
+        },
+        "accuracy": {
+          "mean": 0.7202876122903051,
+          "std": 0.016497455778512596
+        },
+        "f1": {
+          "mean": 0.6771053199624815,
+          "std": 0.028291388533538905
+        },
+        "macro_ap": {
+          "mean": 0.8502983484576081,
+          "std": 0.020034974644600485
+        },
+        "micro_ap": {
+          "mean": 0.8090271965632364,
+          "std": 0.01651894062164318
+        },
+        "macro_auc": {
+          "mean": 0.8253967914177167,
+          "std": 0.025353063556671614
+        },
+        "micro_auc": {
+          "mean": 0.7938650474202747,
+          "std": 0.02063834443775527
+        }
+      },
+      "fold_results": [
+        {
+          "loss": 0.6197258015913202,
+          "accuracy": 0.7280040221216691,
+          "f1": 0.68306971294669,
+          "macro_ap": 0.8642170525638053,
+          "micro_ap": 0.8211070452805069,
+          "macro_auc": 0.8383335191473317,
+          "micro_auc": 0.7967244232980291,
+          "evaluated_relations": 57,
+          "samples": 11934,
+          "dataset": "drugbank",
+          "split": "two_cold",
+          "negative_ratio": 1,
+          "threshold": 0.5,
+          "fold": 1,
+          "seed": 42,
+          "best_epoch": 1,
+          "split_seed": 42,
+          "eval_seed": 42,
+          "val_fraction": 0.2,
+          "checkpoint": "/home/zeng/YjDDI-1-5/model_v09_unified_pkpd_synergy/runs/drugbank/cv_all/task23_shared/best_task3_fold_1.pt",
+          "seconds": 11.716814041137695,
+          "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_two_cold_fold1_e0f1c4e7ca63b00c.npz",
+          "val": {
+            "loss": 0.6757356253537264,
+            "accuracy": 0.6920657467532467,
+            "f1": 0.6263695678936354,
+            "macro_ap": 0.8474972446133281,
+            "micro_ap": 0.7850739757860352,
+            "macro_auc": 0.8115066363713498,
+            "micro_auc": 0.7720506667769123,
+            "evaluated_relations": 51,
+            "samples": 9856
+          },
+          "test_checkpoint_sha256": "e5494d3223231dbac0c804b0d363b0d3b0f7f276c933ed623cc37ed287422bc0",
+          "test_protocol_sha256": "b763b45d9cd98845f3761a2800450fe002d0e2c2233a985389cb66060e605076"
+        },
+        {
+          "loss": 0.6001055942320261,
+          "accuracy": 0.7174410774410774,
+          "f1": 0.6670369782574195,
+          "macro_ap": 0.8328988425692778,
+          "micro_ap": 0.8168522040857759,
+          "macro_auc": 0.8050320064605263,
+          "micro_auc": 0.8088429616025575,
+          "evaluated_relations": 57,
+          "samples": 14850,
+          "dataset": "drugbank",
+          "split": "two_cold",
+          "negative_ratio": 1,
+          "threshold": 0.5,
+          "fold": 2,
+          "seed": 43,
+          "best_epoch": 1,
+          "split_seed": 42,
+          "eval_seed": 42,
+          "val_fraction": 0.2,
+          "checkpoint": "/home/zeng/YjDDI-1-5/model_v09_unified_pkpd_synergy/runs/drugbank/cv_all/task23_shared/best_task3_fold_2.pt",
+          "seconds": 10.510908126831055,
+          "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_two_cold_fold2_2c7da7ef7358ab6a.npz",
+          "val": {
+            "loss": 0.6718084820192343,
+            "accuracy": 0.7081758034026465,
+            "f1": 0.6456241032998565,
+            "macro_ap": 0.8772936047089561,
+            "micro_ap": 0.8058084172822173,
+            "macro_auc": 0.8614180306871663,
+            "micro_auc": 0.7857239412291266,
+            "evaluated_relations": 51,
+            "samples": 8464
+          },
+          "test_checkpoint_sha256": "52f6143786eb8f003c68ac02ecd063c5e3ef174c14e7ec404d1899ca4d2b8187",
+          "test_protocol_sha256": "80c14a2572dae243cecd4c74315028fd1e56502f6fc8fba791a6355fc6723062"
+        },
+        {
+          "loss": 0.6667248645121729,
+          "accuracy": 0.699847055824624,
+          "f1": 0.6517302573203194,
+          "macro_ap": 0.8371464367596245,
+          "micro_ap": 0.781152943263078,
+          "macro_auc": 0.808664872950963,
+          "micro_auc": 0.7610126157826979,
+          "evaluated_relations": 60,
+          "samples": 15692,
+          "dataset": "drugbank",
+          "split": "two_cold",
+          "negative_ratio": 1,
+          "threshold": 0.5,
+          "fold": 3,
+          "seed": 44,
+          "best_epoch": 1,
+          "split_seed": 42,
+          "eval_seed": 42,
+          "val_fraction": 0.2,
+          "checkpoint": "/home/zeng/YjDDI-1-5/model_v09_unified_pkpd_synergy/runs/drugbank/cv_all/task23_shared/best_task3_fold_3.pt",
+          "seconds": 13.553686141967773,
+          "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_two_cold_fold3_23ecde38cd5a2ea9.npz",
+          "val": {
+            "loss": 0.6179124080805891,
+            "accuracy": 0.7046124684077506,
+            "f1": 0.6515095042862468,
+            "macro_ap": 0.8641310156394066,
+            "micro_ap": 0.7985868188597118,
+            "macro_auc": 0.8492984671376953,
+            "micro_auc": 0.7919451874029876,
+            "evaluated_relations": 49,
+            "samples": 9496
+          },
+          "test_checkpoint_sha256": "9d3cdf5a0bce3301eeba96e4e8d660285aec15d979f8df1439863af8f855e4c6",
+          "test_protocol_sha256": "17d05b585230f7034a34c4e50105950f00d82b6ff67a4f105591a981219e12bd"
+        },
+        {
+          "loss": 0.5570309690961579,
+          "accuracy": 0.7435967901505991,
+          "f1": 0.7233588329478741,
+          "macro_ap": 0.8785875786353798,
+          "micro_ap": 0.8191608164415585,
+          "macro_auc": 0.8640964959029143,
+          "micro_auc": 0.813188742744296,
+          "evaluated_relations": 59,
+          "samples": 18194,
+          "dataset": "drugbank",
+          "split": "two_cold",
+          "negative_ratio": 1,
+          "threshold": 0.5,
+          "fold": 4,
+          "seed": 45,
+          "best_epoch": 1,
+          "split_seed": 42,
+          "eval_seed": 42,
+          "val_fraction": 0.2,
+          "checkpoint": "/home/zeng/YjDDI-1-5/model_v09_unified_pkpd_synergy/runs/drugbank/cv_all/task23_shared/best_task3_fold_4.pt",
+          "seconds": 15.210937023162842,
+          "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_two_cold_fold4_3bc27a79a62d6b13.npz",
+          "val": {
+            "loss": 0.6220806187266695,
+            "accuracy": 0.7059955995599559,
+            "f1": 0.6706377734415118,
+            "macro_ap": 0.8287988476403191,
+            "micro_ap": 0.7837035298451679,
+            "macro_auc": 0.8102608446488161,
+            "micro_auc": 0.7753271216988463,
+            "evaluated_relations": 51,
+            "samples": 10908
+          },
+          "test_checkpoint_sha256": "9239e327b7c09b2de012c27e70cbeb82c22d38d1617fdcce86ca45ce0cd64b2b",
+          "test_protocol_sha256": "5fda7a4e0029b2f1adc7dcc9725b45e803b7c193e7e888d63693b2dfc4fe01f8"
+        },
+        {
+          "loss": 0.612555659355958,
+          "accuracy": 0.712549115913556,
+          "f1": 0.6603308183401044,
+          "macro_ap": 0.8386418317599528,
+          "micro_ap": 0.8068629737452626,
+          "macro_auc": 0.8108570626268482,
+          "micro_auc": 0.7895564936737931,
+          "evaluated_relations": 60,
+          "samples": 16288,
+          "dataset": "drugbank",
+          "split": "two_cold",
+          "negative_ratio": 1,
+          "threshold": 0.5,
+          "fold": 5,
+          "seed": 46,
+          "best_epoch": 1,
+          "split_seed": 42,
+          "eval_seed": 42,
+          "val_fraction": 0.2,
+          "checkpoint": "/home/zeng/YjDDI-1-5/model_v09_unified_pkpd_synergy/runs/drugbank/cv_all/task23_shared/best_task3_fold_5.pt",
+          "seconds": 10.259815454483032,
+          "protocol_file": "/home/zeng/YjDDI-1-5/protocols/drugbank_two_cold_fold5_656b4ce2c9e222b0.npz",
+          "val": {
+            "loss": 0.6268287900583671,
+            "accuracy": 0.7047740699345362,
+            "f1": 0.6624680540343191,
+            "macro_ap": 0.8670781822416228,
+            "micro_ap": 0.7937027752118365,
+            "macro_auc": 0.8466687304095972,
+            "micro_auc": 0.7763343224856469,
+            "evaluated_relations": 56,
+            "samples": 12526
+          },
+          "test_checkpoint_sha256": "2f3266a4e3c2e066ae92d277ca6bd4588f7c150e3ff9409c8657655ee4cbf4c6",
+          "test_protocol_sha256": "cc6eda5d08247b793489f834af6ad9176008c92c2c9b009644459ef3883067b4"
+        }
+      ],
+      "val_metrics": {
+        "loss": {
+          "mean": 0.6428731848477173,
+          "std": 0.02841647939703327
+        },
+        "accuracy": {
+          "mean": 0.7031247376116272,
+          "std": 0.006344092385645814
+        },
+        "f1": {
+          "mean": 0.6513218005911139,
+          "std": 0.01697394088497537
+        },
+        "macro_ap": {
+          "mean": 0.8569597789687265,
+          "std": 0.019038453187721585
+        },
+        "micro_ap": {
+          "mean": 0.7933751033969938,
+          "std": 0.009277724608341012
+        },
+        "macro_auc": {
+          "mean": 0.835830541850925,
+          "std": 0.02344692261521209
+        },
+        "micro_auc": {
+          "mean": 0.780276247918704,
+          "std": 0.00826943653873044
+        }
+      }
+    }
+  }
+}
